@@ -1,0 +1,3 @@
+# exercises/
+The proof of each exercise, named with its number: `01-personal-statement.md`, `04-cleaning-report.pdf`, `07-log-of-tests.pdf`, `11-accessibility-report.pdf`, …
+Each proof is linked from section 8 «Exercises» of the PDF.
