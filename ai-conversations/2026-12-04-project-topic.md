@@ -193,4 +193,4 @@ Questo non è un problema. Il regolamento chiede dati che rispondano alla tua do
 
 Tieni conto dei tempi: per l'appello del 22 gennaio la bozza va mandata entro i primi di gennaio, per avere i 7 giorni di feedback. Tutti i materiali escono entro il 23 dicembre, quindi portarti avanti adesso ti lascia respiro.
 
-*Claude splits the export into this file and [`2026-12-03-course-summary.md`](2026-12-03-course-summary.md), and opens a new pull request.*
+*Claude create the export into this file and (2026-12-03-course-summary.md), and opens a new pull request.*
