@@ -11,8 +11,9 @@ For each data source, the check of its licence and terms of use (course rules, s
   - Credit line required by ECDC: «Dataset provided by ECDC based on data provided by public health authorities, scientific institutes or health care providers in the relevant reporting countries and/or by WHO.»
   - Changes must be stated «at a suitably prominent place of the work»: see `raw/README.md` and `transformations/CLEANING-LOG.md`.
   - The data are provided «as is»; ECDC is not responsible for the analysis or the conclusions; nothing should be read as ECDC advice.
-  - **Open point**: the Atlas disclaimer asks the recipient to «refrain from distributing or selling the datasets to any other individual, institution, or organization without the written consent of ECDC». The general notice says the data may be reproduced «except where otherwise stated». The two texts do not agree on publishing the dataset itself (as in `raw/`); publishing charts and results with the credit line is allowed by both.
-- **Written permission needed**: to be decided (see the open point). If one is obtained, a copy goes in `permissions/`.
+  - **Restriction**: the Atlas disclaimer asks the recipient to «refrain from distributing or selling the datasets to any other individual, institution, or organization without the written consent of ECDC». The general notice says the data may be reproduced «except where otherwise stated». The two texts do not agree on publishing the dataset itself (as in `raw/`); publishing charts and results with the credit line is allowed by both.
+- **Decision** (6 December 2026): I do not ask ECDC for a permission; the EARS-Net data are **not published** in this repository (neither the raw file nor the cleaned `ears_net_tidy.csv`). `raw/README.md` gives the steps to download them. Charts, results and the small table of each chart are published with the ECDC credit line.
+- **Written permission needed**: no, because the dataset is not distributed.
 
 ## Source 2 · ECDC Antimicrobial consumption dashboard (ESAC-Net)
 - **Publisher**: ECDC. Data reported by EU/EEA countries to the European Surveillance of Antimicrobial Consumption Network (ESAC-Net).
