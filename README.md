@@ -6,10 +6,10 @@ It gives access to my methodology, my raw data and the transformations I applied
 > Work in progress: the structure is ready, the content is added step by step.
 
 ## Research questions
-Draft, to be confirmed:
-- **Q1** (primary): Do EU/EEA countries that use more antibiotics have more resistant bacteria? Hypothesis: the higher the consumption of antibiotics (ATC J01, DDD per 1 000 inhabitants per day), the higher the share of resistant isolates of *E. coli* (third-generation cephalosporins) and *K. pneumoniae* (carbapenems). Independent variable: consumption; dependent variable: % resistant isolates.
-- **Q2**: How has resistance changed from 2016 to 2025 (including MRSA)?
-- **Q3**: Where does Italy stand, and for which bacteria is it worse?
+Draft, to be confirmed (full text, variables and audience: [`project-work/01-research-questions.md`](project-work/01-research-questions.md)):
+- **Q1** (primary): Do EU/EEA countries that use more antibiotics have a higher share of antibiotic-resistant bacteria? Hypothesis: in 2025, the higher a country's antibiotic consumption (independent variable), the higher its share of resistant isolates (dependent variable).
+- **Q2**: How has the share of resistant bacteria changed in the EU/EEA from 2016 to 2025: which resistances are falling and which are rising?
+- **Q3**: Where does Italy stand among EU/EEA countries in 2025, and has it improved since 2016?
 
 ## Structure
 
@@ -20,6 +20,7 @@ Draft, to be confirmed:
 | [`charts/`](charts/) | The data of each chart and the charts themselves (one data file per chart). |
 | [`sources/`](sources/) | `README.md` with, for each source: who publishes it, link to the data, licence, link to the terms of use and what I checked in them. |
 | [`permissions/`](permissions/) | Written permissions from authors, if a licence does not allow reuse (without the signer's personal data). |
+| [`project-work/`](project-work/) | The text of each section of the project work PDF, in draft. |
 | [`exercises/`](exercises/) | The proof of each exercise (e.g. `01-personal-statement.md`, `04-cleaning-report.pdf`). |
 | [`ai-conversations/`](ai-conversations/) | Exports of (or links to) the complete conversations with generative AI tools, one file per row of Appendix A. |
 
