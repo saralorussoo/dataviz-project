@@ -6,9 +6,10 @@ It gives access to my methodology, my raw data and the transformations I applied
 > Work in progress: the structure is ready, the content is added step by step.
 
 ## Research questions
-- **Q1** (primary): _to be written_
-- **Q2**: _to be written_
-- **Q3**: _to be written_
+Draft, to be confirmed:
+- **Q1** (primary): Do EU/EEA countries that use more antibiotics have more resistant bacteria? Hypothesis: the higher the consumption of antibiotics (ATC J01, DDD per 1 000 inhabitants per day), the higher the share of resistant isolates of *E. coli* (third-generation cephalosporins) and *K. pneumoniae* (carbapenems). Independent variable: consumption; dependent variable: % resistant isolates.
+- **Q2**: How has resistance changed from 2016 to 2025 (including MRSA)?
+- **Q3**: Where does Italy stand, and for which bacteria is it worse?
 
 ## Structure
 
@@ -23,9 +24,9 @@ It gives access to my methodology, my raw data and the transformations I applied
 | [`ai-conversations/`](ai-conversations/) | Exports of (or links to) the complete conversations with generative AI tools, one file per row of Appendix A. |
 
 ## Method
-1. **Collection**: _how I got the data, with tools and versions_
-2. **Transformations**: _the steps, in order_ (see `transformations/`)
-3. **Charts**: _tools used (at least two different visualization tools)_ (see `charts/`)
+1. **Collection**: EARS-Net data exported from the ECDC Surveillance Atlas as CSV text on 6 December 2026 (see `raw/README.md`). ESAC-Net consumption data (J01, total care, 2016-2025) copied from the ECDC AMC dashboard on the same day.
+2. **Transformations**: the steps, in order, and the cleaning log are in `transformations/` (`01_tidy_ears_net.py`, `02_merge_consumption_resistance.py`, Python 3 + pandas; `CLEANING-LOG.md`).
+3. **Charts**: exploratory charts in `charts/exploratory/` (Python 3 + matplotlib). Final charts: to do (at least two different visualization tools).
 
 ## Exercises
 | # | Exercise | Mandatory / optional | Proof |
