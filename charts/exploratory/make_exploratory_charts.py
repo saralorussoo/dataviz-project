@@ -75,3 +75,25 @@ fig.suptitle("Q3 · Where Italy stands in 2025 (blue), EU/EEA countries sorted b
 fig.text(0.01, 0.005, SRC + " 95% CI: Wilson score interval, computed by me.", color=INK2, fontsize=7)
 fig.tight_layout(rect=(0, 0.02, 1, 1)); fig.savefig("charts/exploratory/q3-italy-2025.png", dpi=150)
 print("ok")
+
+# 4 · Q1: consumption vs resistance, 2025, one dot per country
+q1 = pd.read_csv("transformations/q1_consumption_resistance_2025.csv")
+fig, axes = plt.subplots(2, 2, figsize=(10, 8))
+for ax, bd in zip(axes.flat, ORDER):
+    d = q1.dropna(subset=[bd])
+    rho = d["consumption_ddd"].rank().corr(d[bd].rank())
+    ax.scatter(d.consumption_ddd, d[bd], s=22, color=INK2, zorder=3)
+    it = d[d.country == "Italy"]
+    ax.scatter(it.consumption_ddd, it[bd], s=40, color=HL, zorder=4)
+    for _, r in d.iterrows():
+        ax.annotate(r.country, (r.consumption_ddd, r[bd]), xytext=(3, 2), textcoords="offset points",
+                    fontsize=6.5, color=HL if r.country == "Italy" else INK2)
+    ax.set_title(f"{bd}  (Spearman ρ = {rho:.2f}, {len(d)} countries)", loc="left", color=INK, fontsize=9)
+    ax.set_xlim(5, 35); ax.set_ylim(0, 100); ax.grid(color="#eeeeee")
+    ax.set_xlabel("Antibiotic consumption, J01, DDD per 1 000 inhabitants per day")
+    ax.set_ylabel("% resistant isolates")
+fig.suptitle("Q1 · Antibiotic consumption and resistance in EU/EEA countries, 2025 (Italy in blue)", x=0.01, ha="left", color=INK)
+fig.text(0.01, 0.005, "Sources: ECDC, ESAC-Net (AMC dashboard, total care sector) and EARS-Net (Surveillance Atlas), 2025. "
+         "Sweden has no consumption data for 2025. Correlation is not causation.", color=INK2, fontsize=7)
+fig.tight_layout(rect=(0, 0.02, 1, 1)); fig.savefig("charts/exploratory/q1-consumption-vs-resistance-2025.png", dpi=150)
+print("q1 ok")

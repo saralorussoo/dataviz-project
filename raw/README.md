@@ -15,6 +15,8 @@ If a source may not be redistributed, put here only the link and the steps to do
 - **Differences from the export (declared, as the ECDC terms ask):** rows filtered as above; percentages rounded to 4 decimals (counts unchanged); `NaN` percentages (0 tested isolates) left empty. A check in `transformations/01_tidy_ears_net.py` recomputes every percentage from the counts and finds no difference above 0.01 points.
 - **Full export:** not stored here yet. To store it, repeat the steps above with *CSV file* and save it in this folder as `ecdc-ears-net-atlas-full_<date>.csv`.
 
-### Antimicrobial consumption (ESAC-Net) · **to do**
-- **Source:** ECDC, Antimicrobial consumption dashboard, https://amc.ecdc.europa.eu/ (moved to a Power BI dashboard in November 2026).
-- **Needed:** consumption of antibacterials for systemic use (ATC J01), total care (community + hospital), DDD per 1 000 inhabitants per day, by country, 2016-2025.
+### `ecdc-esac-net-j01-total-care_2026-12-06.csv` · antibiotic consumption (ESAC-Net)
+- **Source:** ECDC, Antimicrobial consumption (AMC) dashboard, https://amc.ecdc.europa.eu/ (Power BI, since November 2026).
+- **Retrieved:** 6 December 2026. Page *EU/EEA overview*, filters: start year 2016, end year 2025, metric *DDD/1 000 inhabitants/day*, sector *Total care* (community + hospital), ATC code *J01* (antibacterials for systemic use), route *All*; *View as: Data*.
+- **How:** the dashboard has no download that Claude could reach, so the table «Consumption of antimicrobials from ATC Code(s): J01 … Total care sector, 2016-2025» was **copied by reading it on screen** (values with 2 decimals, as shown). Check: the sum of the 2025 values is 517.81, the dashboard's 2025 table shows a total of 517.82 (difference from rounding).
+- **Differences from the dashboard:** decimal comma turned into decimal point; empty cells = no value shown for that year (total care not reported: Austria and Czechia before 2019, Germany before 2023, Cyprus 2023, Iceland 2016, Sweden 2022-2025). Liechtenstein is not in the table.
