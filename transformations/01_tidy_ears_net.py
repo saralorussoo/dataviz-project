@@ -1,6 +1,6 @@
 """Step 1 · Tidy the EARS-Net extract (raw/) into one row per country, bug-drug pair and year.
 
-Input : raw/ecdc-ears-net-atlas-extract_2026-12-06.csv  (long format, as exported by the ECDC Surveillance Atlas)
+Input : raw/antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv  (long format, as exported by the ECDC Surveillance Atlas)
 Output: transformations/ears_net_tidy.csv
 
 What it does (see CLEANING-LOG.md for the reasons):
@@ -13,7 +13,7 @@ Run from the repository root:  python transformations/01_tidy_ears_net.py
 import math
 import pandas as pd
 
-RAW = "raw/ecdc-ears-net-atlas-extract_2026-12-06.csv"
+RAW = "raw/antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv"
 OUT = "transformations/ears_net_tidy.csv"
 
 SHORT = {
@@ -36,7 +36,7 @@ def wilson(r, n, z=1.96):
     return (100 * max(0, centre - half), 100 * min(1, centre + half))
 
 
-raw = pd.read_csv(RAW, dtype={"NumValue": float})
+raw = pd.read_csv(RAW, dtype={"NumValue": float}, comment="#")
 raw["measure"] = raw["Indicator"].str.strip().map(IND)
 wide = (raw.pivot_table(index=["RegionCode", "RegionName", "Population", "Time"],
                         columns="measure", values="NumValue", aggfunc="first")

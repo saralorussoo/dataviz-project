@@ -1,3 +1,9 @@
+# ANTIBIOTIC RESISTANCE IN EU/EEA COUNTRIES, 2016-2025
+# What: for each country and year, how many bacteria isolated from patients' blood or cerebrospinal fluid (invasive isolates) were tested, how many were resistant, and the % resistant.
+# Bacteria and antibiotics: Escherichia coli resistant to third-generation cephalosporins; Klebsiella pneumoniae resistant to carbapenems and to third-generation cephalosporins; Staphylococcus aureus resistant to meticillin (MRSA).
+# Columns: Population = bacterium|antibiotic; Indicator = what is counted; Unit = N (number) or %; Time = year; RegionCode / RegionName = country; NumValue = value; TxtValue = note (empty).
+# Source: ECDC, Surveillance Atlas of Infectious Diseases (EARS-Net), https://atlas.ecdc.europa.eu/public/index.aspx, exported 6 December 2026. Reuse allowed citing ECDC (https://www.ecdc.europa.eu/en/copyright).
+# Changes from the ECDC export: only these rows kept, percentages rounded to 4 decimals, these comment lines added. Details in raw/README.md.
 "HealthTopic","Population","Indicator","Unit","Time","RegionCode","RegionName","NumValue","TxtValue"
 "Antimicrobial resistance","Escherichia coli|Third-generation cephalosporins","R - resistant isolates","N","2016","AT","Austria","527",""
 "Antimicrobial resistance","Escherichia coli|Third-generation cephalosporins","R - resistant isolates","N","2017","AT","Austria","494",""
