@@ -36,7 +36,7 @@ def wilson(r, n, z=1.96):
     return (100 * max(0, centre - half), 100 * min(1, centre + half))
 
 
-raw = pd.read_csv(RAW, dtype={"NumValue": float}, comment="#")
+raw = pd.read_csv(RAW, dtype={"NumValue": float})
 raw["measure"] = raw["Indicator"].str.strip().map(IND)
 wide = (raw.pivot_table(index=["RegionCode", "RegionName", "Population", "Time"],
                         columns="measure", values="NumValue", aggfunc="first")

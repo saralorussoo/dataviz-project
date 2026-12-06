@@ -9,7 +9,7 @@ Run from the repository root:  python transformations/02_merge_consumption_resis
 import pandas as pd
 
 YEAR = 2025
-cons = pd.read_csv("raw/antibiotic-consumption_ecdc-esac-net_2016-2025_downloaded-2026-12-06.csv", comment="#")
+cons = pd.read_csv("raw/antibiotic-consumption_ecdc-esac-net_2016-2025_downloaded-2026-12-06.csv")
 cons = cons[cons.country != "EU/EEA median"][["country", str(YEAR)]]
 cons = cons.rename(columns={str(YEAR): "consumption_ddd"}).dropna()
 
