@@ -1,6 +1,6 @@
 # Antibiotic resistance in EU/EEA countries, 2016-2025
 
-Description of the data file [`antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv`](antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv).
+Description of the data file `antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv`. **The file is not published in this repository** (the ECDC Atlas disclaimer asks for written consent to distribute the datasets): the steps to download it are in [`README.md`](README.md).
 
 - **What:** for each country and year, how many bacteria isolated from patients' blood or cerebrospinal fluid (invasive isolates) were tested, how many were resistant, and the % resistant.
 - **Bacteria and antibiotics:** Escherichia coli resistant to third-generation cephalosporins; Klebsiella pneumoniae resistant to carbapenems and to third-generation cephalosporins; Staphylococcus aureus resistant to meticillin (MRSA).
