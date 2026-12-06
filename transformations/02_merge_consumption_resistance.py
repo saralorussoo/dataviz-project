@@ -1,6 +1,6 @@
 """Step 2 · Join antibiotic consumption (ESAC-Net) and resistance (EARS-Net), year 2025.
 
-Input : raw/ecdc-esac-net-j01-total-care_2026-12-06.csv  (DDD per 1 000 inhabitants per day, ATC J01, total care)
+Input : raw/antibiotic-consumption_ecdc-esac-net_2016-2025_downloaded-2026-12-06.csv  (DDD per 1 000 inhabitants per day, ATC J01, total care)
         transformations/ears_net_tidy.csv                (from step 1)
 Output: transformations/q1_consumption_resistance_2025.csv
 Key   : country name (the two ECDC sources use the same English names).
@@ -9,7 +9,7 @@ Run from the repository root:  python transformations/02_merge_consumption_resis
 import pandas as pd
 
 YEAR = 2025
-cons = pd.read_csv("raw/ecdc-esac-net-j01-total-care_2026-12-06.csv")
+cons = pd.read_csv("raw/antibiotic-consumption_ecdc-esac-net_2016-2025_downloaded-2026-12-06.csv", comment="#")
 cons = cons[cons.country != "EU/EEA median"][["country", str(YEAR)]]
 cons = cons.rename(columns={str(YEAR): "consumption_ddd"}).dropna()
 

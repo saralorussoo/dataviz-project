@@ -1,7 +1,7 @@
 # Cleaning log
 
 ## Step 1 · `01_tidy_ears_net.py` → `ears_net_tidy.csv`
-Input: `raw/ecdc-ears-net-atlas-extract_2026-12-06.csv` (3,552 rows). Output: 1,184 rows, one per country × bacteria/antibiotic × year.
+Input: `raw/antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv` (3,552 rows). Output: 1,184 rows, one per country × bacteria/antibiotic × year.
 
 | What | Why |
 |---|---|
