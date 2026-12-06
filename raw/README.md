@@ -7,6 +7,7 @@ If a source may not be redistributed, put here only the link and the steps to do
 Each data file has a companion `.md` file with the same name: a short description of the data, the columns, the unit, the source and the changes. The CSV files themselves contain only the table, so GitHub shows them as tables and any program can open them.
 
 ### `antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv` · antimicrobial resistance (EARS-Net)
+> **Not published in this repository.** The data disclaimer of the ECDC Surveillance Atlas asks the recipient to «refrain from distributing or selling the datasets […] without the written consent of ECDC» (https://atlas.ecdc.europa.eu/public/disclaimer.htm; see `sources/README.md`). To reproduce my work, download the data with the steps below, keep only the rows listed under «What this file keeps», and save the file in this folder with this name: the scripts in `transformations/` then run as they are. The file I used has 3,552 rows.
 - **Source:** ECDC, Surveillance Atlas of Infectious Diseases, https://atlas.ecdc.europa.eu/public/index.aspx
 - **Retrieved:** 6 December 2026, with the help of Claude (see `ai-conversations/2026-12-06-data-collection.md`).
 - **How:** Health topic *Antimicrobial resistance* → any subpopulation and indicator → *Load data* → download icon → *Export options*: All time periods, All regions, **All indicators**, format *CSV text*. The full export has 94,868 rows (13.8 MB, years 2000-2025, all bacteria and antibiotics).

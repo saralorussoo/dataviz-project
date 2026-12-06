@@ -4,3 +4,8 @@ Thumbs.db
 .ipynb_checkpoints/
 __pycache__/
 .Rhistory
+
+# ECDC EARS-Net data: not published here. The Surveillance Atlas data disclaimer asks for ECDC's
+# written consent to distribute the datasets (see sources/README.md). Download them with the steps in raw/README.md.
+raw/antibiotic-resistance_ecdc-ears-net_*.csv
+transformations/ears_net_tidy.csv
