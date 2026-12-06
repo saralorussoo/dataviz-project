@@ -4,7 +4,7 @@ If a source may not be redistributed, put here only the link and the steps to do
 
 ## Files
 
-Each file starts with a few lines beginning with `#`: a short description of the data, the source and the changes. Programs skip them (in pandas: `pd.read_csv(file, comment="#")`); in a spreadsheet, delete those lines or start the import from the first row without `#`.
+Each data file has a companion `.md` file with the same name: a short description of the data, the columns, the unit, the source and the changes. The CSV files themselves contain only the table, so GitHub shows them as tables and any program can open them.
 
 ### `antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv` · antimicrobial resistance (EARS-Net)
 - **Source:** ECDC, Surveillance Atlas of Infectious Diseases, https://atlas.ecdc.europa.eu/public/index.aspx
