@@ -24,8 +24,8 @@ Draft, to be confirmed:
 | [`ai-conversations/`](ai-conversations/) | Exports of (or links to) the complete conversations with generative AI tools, one file per row of Appendix A. |
 
 ## Method
-1. **Collection**: EARS-Net data exported from the ECDC Surveillance Atlas as CSV text on 6 December 2026 (see `raw/README.md`). ESAC-Net consumption data: to do.
-2. **Transformations**: the steps, in order, and the cleaning log are in `transformations/` (`01_tidy_ears_net.py`, Python 3 + pandas; `CLEANING-LOG.md`).
+1. **Collection**: EARS-Net data exported from the ECDC Surveillance Atlas as CSV text on 6 December 2026 (see `raw/README.md`). ESAC-Net consumption data (J01, total care, 2016-2025) copied from the ECDC AMC dashboard on the same day.
+2. **Transformations**: the steps, in order, and the cleaning log are in `transformations/` (`01_tidy_ears_net.py`, `02_merge_consumption_resistance.py`, Python 3 + pandas; `CLEANING-LOG.md`).
 3. **Charts**: exploratory charts in `charts/exploratory/` (Python 3 + matplotlib). Final charts: to do (at least two different visualization tools).
 
 ## Exercises

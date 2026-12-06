@@ -17,4 +17,4 @@ For each data source, the check of its licence and terms of use (course rules, s
 - **Terms of use** (link): https://www.ecdc.europa.eu/en/copyright
 - **What I checked in the terms of use** (4 December 2026): as for source 1.
 - **Written permission needed**: no
-- **Status**: data not downloaded yet (see `raw/README.md`).
+- **Status**: table 2016-2025 copied from the dashboard on 6 December 2026 (see `raw/README.md`).

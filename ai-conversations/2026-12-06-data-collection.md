@@ -7,7 +7,7 @@
   - Find · asking AI to retrieve the ECDC data (level Allowed)
   - Clean · asking AI to tidy the data, check them and write the cleaning log (level Allowed)
   - Analyze / Visualize · asking AI to make exploratory charts (level Allowed)
-- **Outcome:** EARS-Net data 2016-2025 for four bacteria/antibiotics in `raw/`, tidy file and cleaning log in `transformations/`, three exploratory charts in `charts/exploratory/`. ESAC-Net consumption data not retrieved yet.
+- **Outcome:** EARS-Net data 2016-2025 for four bacteria/antibiotics in `raw/`, tidy file and cleaning log in `transformations/`, three exploratory charts in `charts/exploratory/`. ESAC-Net consumption data copied from the ECDC dashboard, merged with resistance for 2025, and a fourth exploratory chart for Q1.
 - **What I gave to the AI:** the three course files and my two messages below. Claude used a browser on my computer to export the data from the ECDC Surveillance Atlas.
 
 Summary of the conversation (the conversation is in Italian). My messages are quoted unchanged.
@@ -20,4 +20,8 @@ Summary of the conversation (the conversation is in Italian). My messages are qu
 
 **Sara (21:44):** vai procedi
 
-**Claude:** exported the EARS-Net data from the ECDC Surveillance Atlas, kept the rows needed, checked them, wrote the transformation script, the cleaning log and three exploratory charts, and opened a pull request. The ESAC-Net dashboard (Power BI) could not be read automatically.
+**Claude:** exported the EARS-Net data from the ECDC Surveillance Atlas, kept the rows needed, checked them, wrote the transformation script, the cleaning log and three exploratory charts, and opened a pull request. The ESAC-Net dashboard (Power BI) could not be read automatically, and Claude asked me to switch it to the table view.
+
+**Sara (22:04):** ho cliccato su View as: Data, ora puoi leggere?
+
+**Claude:** read the consumption table on screen (2016-2025, 30 countries), checked it against the dashboard's 2025 total, joined it with the resistance data for 2025, computed the correlations and made the Q1 exploratory chart.
