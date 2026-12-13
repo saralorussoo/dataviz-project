@@ -15,7 +15,7 @@ Each data file has a companion `.md` file with the same name: a short descriptio
   - bacteria × antibiotic: *E. coli* | third-generation cephalosporins; *K. pneumoniae* | carbapenems; *K. pneumoniae* | third-generation cephalosporins; *S. aureus* | meticillin (MRSA);
   - indicators: *Total tested isolates*, *R - resistant isolates*, *R - resistant isolates, percentage*;
   - years 2016-2025; all 31 countries in the export (EU/EEA + United Kingdom until 2019).
-- **Differences from the export (declared, as the ECDC terms ask):** rows filtered as above; percentages rounded to 4 decimals (counts unchanged); `NaN` percentages (0 tested isolates) left empty. A check in `transformations/01_tidy_ears_net.py` recomputes every percentage from the counts and finds no difference above 0.01 points.
+- **Differences from the export (declared, as the ECDC terms ask):** rows filtered as above; percentages rounded to 4 decimals (counts unchanged); percentages that ECDC does not show (18 rows, Iceland and Liechtenstein, 1 to 17 tested isolates) left empty. A check in `transformations/01_tidy_ears_net.py` recomputes every percentage from the counts and finds no difference above 0.01 points.
 - **Full export:** not stored here yet. To store it, repeat the steps above with *CSV file* and save it in this folder as `antibiotic-resistance_ecdc-ears-net_full-export_downloaded-<date>.csv`.
 
 ### `antibiotic-consumption_ecdc-esac-net_2016-2025_downloaded-2026-12-06.csv` · antibiotic consumption (ESAC-Net)

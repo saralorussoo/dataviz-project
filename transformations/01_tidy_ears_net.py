@@ -37,6 +37,10 @@ def wilson(r, n, z=1.96):
 
 
 raw = pd.read_csv(RAW, dtype={"NumValue": float})
+# Duplicates check (checklist item 8): one value per country, bug-drug pair, indicator and year.
+# pivot_table below keeps the "first" value, so a duplicate would be hidden: stop instead.
+KEY = ["RegionCode", "Population", "Indicator", "Time"]
+assert not raw.duplicated(KEY).any(), f"{raw.duplicated(KEY).sum()} duplicated keys in the raw file"
 raw["measure"] = raw["Indicator"].str.strip().map(IND)
 wide = (raw.pivot_table(index=["RegionCode", "RegionName", "Population", "Time"],
                         columns="measure", values="NumValue", aggfunc="first")

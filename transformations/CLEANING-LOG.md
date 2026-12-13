@@ -1,5 +1,7 @@
 # Cleaning log
 
+The cleaning report of Exercise 4 (plan, log in the course format, before and after, limits) is in `exercises/04-cleaning-report.md`; this file is the working log of 6 December.
+
 ## Step 1 · `01_tidy_ears_net.py` → `ears_net_tidy.csv`
 Note: the input and the output of this step are not published in the repository (ECDC Atlas terms, see `sources/README.md`); running the script on the downloaded file creates the output again.
 Input: `raw/antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.csv` (3,552 rows). Output: 1,184 rows, one per country × bacteria/antibiotic × year.
@@ -9,7 +11,7 @@ Input: `raw/antibiotic-resistance_ecdc-ears-net_2016-2025_downloaded-2026-12-06.
 | Long format → one row with `tested`, `resistant`, `pct_resistant` | One row per observation is easier to chart and check. |
 | Recomputed `pct_resistant` = resistant / tested × 100 and compared with ECDC's value (`pct_resistant_ecdc`) | Check that the data are consistent. Result: 1,166 percentages compared, 0 differences above 0.01 points. |
 | Added `ci95_low`, `ci95_high` (Wilson score interval, 95%) | A percentage from few isolates is uncertain: the interval shows how much (Module 3, pill M3.08, uncertainty). |
-| Flag `low_n` = fewer than 30 tested isolates | 8 rows, all Iceland for *K. pneumoniae*. Excluded from the charts, kept in the file. |
+| Flag `low_n` = fewer than 30 tested isolates | 22 rows: Iceland 8 (*K. pneumoniae*) and Liechtenstein 14. Excluded from the charts, kept in the file. |
 | Flag `not_eu_eea` for United Kingdom (data until 2019) and Liechtenstein (2-13 isolates a year) | Excluded from the charts, kept in the file. |
 
 ## Step 2 · `02_merge_consumption_resistance.py` → `q1_consumption_resistance_2025.csv`
