@@ -41,4 +41,6 @@ Main source: the Meteoritical Bulletin Database of The Meteoritical Society (one
 | 11 | Accessibility check | mandatory | [`exercises/11-accessibility/11-accessibility-report.md`](exercises/11-accessibility/11-accessibility-report.md) |
 
 ## Licence
-_Not chosen yet (section 9 of the PDF)._ _«[Title of the work]» by [Name] is licensed under [Creative Commons licence and version]._ The licence must be compatible with the licences of the data (see `sources/`).
+«Meteorites are found where they are easy to find» by Sara Lo Russo is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): you may share and adapt it, with credit, but not for commercial purposes.
+
+This licence covers my own work in this repository: texts, charts, notebooks and the files I made (`transformations/`, `charts/`, `exercises/`). **The source data keep their own terms** (see [`sources/README.md`](sources/README.md)): the Meteoritical Bulletin Database files in `raw/` are published with the written permission of its editor (credit: The Meteoritical Society, date of extraction, https://www.lpi.usra.edu/meteor/metbull.php); Natural Earth is public domain; the GHSL population grid is CC BY 4.0; the Köppen-Geiger map of Beck et al. (2023) is used under the stricter, non-commercial reading of its licence.
