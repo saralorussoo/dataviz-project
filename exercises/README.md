@@ -1,3 +1,9 @@
 # exercises/
-The proof of each exercise, named with its number: `01-personal-statement.md`, `04-cleaning-report.pdf`, `07-log-of-tests.pdf`, `11-accessibility-report.pdf`, …
-Each proof is linked from section 8 «Exercises» of the PDF.
+The proof of each exercise. Each proof is linked from section 8 «Exercises» of the PDF.
+
+| # | Exercise | Proof |
+|---|---|---|
+| 1 | Learning Agreement (personal statement) | [`01-personal-statement.md`](01-personal-statement.md) |
+| 4 | Quality assessment and cleaning of the data | [`04-cleaning/04-cleaning-report.md`](04-cleaning/04-cleaning-report.md) (with plan, log and evidence) |
+| 7 | Tests with several tools and libraries | [`07-tests/07-log-of-tests.md`](07-tests/07-log-of-tests.md) (files of every test in `07-tests/tests/`) |
+| 11 | Accessibility check | [`11-accessibility/11-accessibility-report.md`](11-accessibility/11-accessibility-report.md) |

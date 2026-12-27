@@ -1,0 +1,1274 @@
+Code,Name,Abbrev,Status,Fall,Year,Place,Type,Mass,MetBull,Antarctic,Lat,Long,Comment,year_clean,year_approx,fall_clean,coord_status,country_written,country_status,include,people_10km
+12243,Kandahar (Afghanistan),,Official,Y,1959,"Quandahar, Afghanistan",L6,299,19,,31.6,65.78333,,1959,FALSE,Fell,ok,Afghanistan,country,TRUE,771836.1615109132
+4899,Aumale,,Official,Y,1865,"Bouira, Algeria",L6,50000,,,36.16667,3.66667,,1865,FALSE,Fell,ok,Algeria,country,TRUE,78750.54483479682
+7807,El Idrissia,,Official,Y,1989,"Djelfa, Algeria",L6,10000,86,,34.41667,3.25,,1989,FALSE,Fell,ok,Algeria,country,TRUE,42747.69031368583
+10080,Feid Chair,,Official,Y,1875,"El Tarf, Algeria",H4,380,,,36.88333,8.45,,1875,FALSE,Fell,ok,Algeria,country,TRUE,43214.74028972313
+11852,Hassi-Jekna,,Official,Y,1890,"Adrar, Algeria","Iron, IAB-sHL",1250,,,28.95,0.81667,,1890,FALSE,Fell,ok,Algeria,country,TRUE,0.0
+23483,Seldebourak,,Official,Y,1947,"Tamanghasset, Algeria",H5,150,,,22.83333,4.98333,,1947,FALSE,Fell,ok,Algeria,country,TRUE,2699.961426693946
+23778,Tadjera,,Official,Y,1867,"Setif, Algeria",L5,9000,,,36.18333,5.41667,,1867,FALSE,Fell,ok,Algeria,country,TRUE,447579.7453680087
+63242,Aouinet Legraa,,Official,Yp,2013,"Tindouf, Algeria",Eucrite-unbr,58000,105,,27.12,-7.018,,2013,FALSE,Fell,ok,Algeria,country,TRUE,0.0
+85678,Bordj Rhoraffa,,Official,Yp,2025,"El Oued, Algeria",L6,3140,114,,32.3534,8.4465,,2025,FALSE,Fell,ok,Algeria,country,TRUE,5.524574294686317
+80139,El Menia,,Official,Yc,2023,"Ghardaia, Algeria",L5,75000,112,,30.43142,2.82367,,2023,FALSE,Fell,ok,Algeria,country,TRUE,38.212416387349364
+70533,Oued Sfayat,,Official,Yc,2019,"Tindouf, Algeria",H5,8000,108,,26.70722,-6.16277,,2019,FALSE,Fell,ok,Algeria,country,TRUE,0.0
+5356,Chitado,,Official,Y,1966,"Cunene, Angola",L6,,53,,-17.35,13.96667,,1966,FALSE,Fell,ok,Angola,country,TRUE,5118.893586114049
+7774,Ehole,,Official,Y,1961,"Cunene, Angola",H5,2400,23,,-17.3,15.83333,,1961,FALSE,Fell,ok,Angola,country,TRUE,110350.55933250861
+12199,Jolomba,,Official,Y,1974,"Huambo, Angola",LL6,483,80,,-11.85,15.83333,,1974,FALSE,Fell,ok,Angola,country,TRUE,8941.936575668082
+370,Achiras,,Official,Y,1902,"Cordoba, Argentina",L6,780,,,-33.16667,-64.95,,1902,FALSE,Fell,ok,Argentina,country,TRUE,3163.8662492195617
+398,Aguada,,Official,Y,1930,"Cordoba, Argentina",L6,1620,,,-31.6,-65.23333,,1930,FALSE,Fell,ok,Argentina,country,TRUE,859.0154916381091
+417,Aguila Blanca,,Official,Y,1920,"Cordoba, Argentina",L,1440,,,-30.86667,-64.55,,1920,FALSE,Fell,ok,Argentina,country,TRUE,18793.16135922885
+2325,Arbol Solo,,Official,Y,1954,"San Luis, Argentina",H5,810,32,,-33.0,-66.0,,1954,FALSE,Fell,ok,Argentina,country,TRUE,724.2644468565472
+2340,Arroyo Aguiar,,Official,Y,1950,"Santa Fe, Argentina",H5,7450,25,,-31.41667,-60.66667,,1950,FALSE,Fell,ok,Argentina,country,TRUE,17292.251746725404
+5009,Belville,,Official,Y,1937,"Cordoba, Argentina",OC,,,,-32.33333,-64.86667,,1937,FALSE,Fell,ok,Argentina,country,TRUE,72.251419847738
+5264,Capilla del Monte,,Official,Y,1934,"Cordoba, Argentina",H6,750,33,,-30.88333,-64.55,,1934,FALSE,Fell,ok,Argentina,country,TRUE,17674.600425516564
+5316,Chajari,,Official,Y,1933,"Entre Rios, Argentina",L5,18300,21,,-30.78333,-58.05,,1933,FALSE,Fell,ok,Argentina,country,TRUE,39845.03575751903
+7649,Distrito Quebracho,,Official,Y,1957,"Entre Rios, Argentina",H4,400,24,,-31.88333,-60.46667,,1957,FALSE,Fell,ok,Argentina,country,TRUE,10991.681492931395
+11432,Gualeguaychú,,Official,Y,1932,"Entre Rios, Argentina",H6,22000,,,-33.0,-58.61667,,1932,FALSE,Fell,ok,Argentina,country,TRUE,29170.61534899518
+12053,Isthilart,,Official,Y,1928,"Entre Rios, Argentina",H5,3050,,,-31.18333,-57.95,,1928,FALSE,Fell,ok,Argentina,country,TRUE,3113.3646416617653
+12395,La Colina,,Official,Y,1924,"Buenos Aires, Argentina",H5,2000,,,-37.33333,-61.53333,,1924,FALSE,Fell,ok,Argentina,country,TRUE,635.1684908717871
+12396,La Criolla,,Official,Y,1985,"Entre Rios, Argentina",L6,45000,64,,-31.23333,-58.16667,,1985,FALSE,Fell,ok,Argentina,country,TRUE,9236.02424558565
+15397,Malotas,,Official,Y,1931,"Santiago del Estero, Argentina",H5,,,,-28.93333,-63.23333,,1931,FALSE,Fell,ok,Argentina,country,TRUE,689.3285390386172
+15467,Medanitos,,Official,Y,1953,"Catamarca, Argentina",Eucrite-cm,31,10,,-27.25,-67.5,,1953,FALSE,Fell,ok,Argentina,country,TRUE,24.605319072343406
+16989,Nogoya,,Official,Y,1879,"Entre Rios, Argentina",CM2,4000,,,-32.36667,-59.83333,,1879,FALSE,Fell,ok,Argentina,country,TRUE,22422.74902389772
+18074,Palca de Aparzo,,Official,Y,1988,"Jujuy, Argentina",L5,1430,77,,-23.11667,-65.1,,1988,FALSE,Fell,ok,Argentina,country,TRUE,900.9577320478857
+22368,Raco,,Official,Y,1957,"Tucuman, Argentina",H5,5000,21,,-26.66667,-65.45,,1957,FALSE,Fell,ok,Argentina,country,TRUE,4101.734483045321
+22587,Renca,,Official,Y,1925,"San Luis, Argentina",L5,300,,,-32.75,-65.28333,,1925,FALSE,Fell,ok,Argentina,country,TRUE,8783.530425884202
+23165,Santa Isabel,,Official,Y,1924,"Santa Fe, Argentina",L6,5500,,,-33.9,-61.7,,1924,FALSE,Fell,ok,Argentina,country,TRUE,5443.168105724435
+24140,Uzcudun,,Official,Y,1948,"Chubut, Argentina",L,20000,72,,-44.11667,-66.15,,1948,FALSE,Fell,ok,Argentina,country,TRUE,4.953375838696956
+48975,Berduc,,Official,Y,2008,"Entre Rios, Argentina",L6,270,96,,-31.91,-58.32833,,2008,FALSE,Fell,ok,Argentina,country,TRUE,993.6176800767706
+50909,Santa Lucia (2008),,Official,Y,2008,"San Juan, Argentina",L6,4000,97,,-31.535556,-68.489444,,2008,FALSE,Fell,ok,Argentina,country,TRUE,453679.89992656064
+10043,Erevan,,Official,Y,1911,Armenia,Howardite,107.2,55,,40.3,44.5,,1911,FALSE,Fell,ok,Armenia,country,TRUE,160366.15931200044
+12373,Kulp,,Official,Y,1906,Armenia,H6,3719,,,41.11667,45.0,,1906,FALSE,Fell,ok,Armenia,country,TRUE,15493.132186904226
+5051,Binningup,,Official,Y,1984,"Western Australia, Australia",H5,488.1,63,,-33.15639,115.67639,,1984,FALSE,Fell,ok,Australia,country,TRUE,2313.788766485225
+7743,Dunbogan,,Official,Y,1999,"New South Wales, Australia",L6,30,85,,-31.66667,152.83333,,1999,FALSE,Fell,ok,Australia,country,TRUE,12401.900660483692
+10033,Emmaville,,Official,Y,1900,"New South Wales, Australia",Eucrite-mmict,127,,,-29.46667,151.61667,,1900,FALSE,Fell,ok,Australia,country,TRUE,482.3118153752488
+10120,Forest Vale,,Official,Y,1942,"New South Wales, Australia",H4,26000,,,-33.35,146.85833,,1942,FALSE,Fell,ok,Australia,country,TRUE,62.34330544199071
+12264,Karoonda,,Official,Y,1930,"South Australia, Australia",CK4,41730,,,-35.08333,139.91667,,1930,FALSE,Fell,ok,Australia,country,TRUE,400.07939537233
+12444,Lake Labyrinth,,Official,Yp,1924,"South Australia, Australia",LL6,25850,,,-30.53333,134.75,,1924,FALSE,Fell,ok,Australia,country,TRUE,0.0
+16643,Millbillillie,,Official,Y,1960,"Western Australia, Australia",Eucrite-mmict,330000,51,,-26.45,120.36667,,1960,FALSE,Fell,ok,Australia,country,TRUE,0.0
+16738,Moorleah,,Official,Y,1930,"Tasmania, Australia",L6,8887.5,,,-40.975,145.6,,1930,FALSE,Fell,ok,Australia,country,TRUE,1918.3405408906103
+16766,Mount Browne,,Official,Y,1902,"New South Wales, Australia",H6,11300,,,-29.8,141.7,,1902,FALSE,Fell,ok,Australia,country,TRUE,0.0
+16875,Murchison,,Official,Y,1969,"Victoria, Australia",CM2,100000,48,,-36.61667,145.2,,1969,FALSE,Fell,ok,Australia,country,TRUE,1670.8838621700056
+16912,Narellan,,Official,Y,1928,"New South Wales, Australia",L6,367.5,,,-34.05,150.68889,,1928,FALSE,Fell,ok,Australia,country,TRUE,92781.12455631471
+22640,Rockhampton,,Official,Y,1895,"Queensland, Australia",Stone-uncl,1641,,,-23.38333,150.51667,,1895,FALSE,Fell,ok,Australia,country,TRUE,83363.67707967547
+23897,Tenham,,Official,Y,1879,"Queensland, Australia",L6,160000,,,-25.73333,142.95,,1879,FALSE,Fell,ok,Australia,country,TRUE,2.100598753895611
+24281,Wiluna,,Official,Y,1967,"Western Australia, Australia",H5,150000,52,,-26.59278,120.32833,,1967,FALSE,Fell,ok,Australia,country,TRUE,213.9154045541305
+24334,Woolgorong,,Official,Y,1960,"Western Australia, Australia",L6,36000,33,,-27.75,115.83333,,1960,FALSE,Fell,ok,Australia,country,TRUE,3.2725580516271298
+74013,Arpu Kuilpu,,Official,Yc,2019,"South Australia, Australia",H5,42.24,110,,-30.62369,129.63127,,2019,FALSE,Fell,ok,Australia,country,TRUE,0.0
+88154,Benghazi Dam,,Official,Yc,2013,"South Australia, Australia",H5,14100,115,,-31.8305,137.02338,,2013,FALSE,Fell,ok,Australia,country,TRUE,0.0071438581217080355
+48653,Bunburra Rockhole,,Official,Y,2007,"South Australia, Australia",Eucrite,324,95,,-31.35,129.19,,2007,FALSE,Fell,ok,Australia,country,TRUE,0.0
+64998,Dingle Dell,,Official,Yc,2016,"Western Australia, Australia",LL6,1150.3,106,,-29.20608,116.21547,,2016,FALSE,Fell,ok,Australia,country,TRUE,25.3651224244677
+73645,Madura Cave,,Official,Yc,2020,"Western Australia, Australia",L5,1072,110,,-31.96557,126.98438,,2020,FALSE,Fell,ok,Australia,country,TRUE,7.762792403809725
+63101,Murrili,,Official,Yc,2015,"South Australia, Australia",H5,1680,105,,-29.26089,137.53765,,2015,FALSE,Fell,ok,Australia,country,TRUE,0.0
+87686,Pindarri Punju Puri,,Official,Yc,2025,"Western Australia, Australia",LL5,1256.96,115,,-32.56025,120.38615,,2025,FALSE,Fell,ok,Australia,country,TRUE,0.0
+79543,Puli Ilkaringuru,,Official,Yc,2019,"Western Australia, Australia",H5,369,112,,-30.55463,127.59957,,2019,FALSE,Fell,ok,Australia,country,TRUE,0.0
+56431,Ischgl,,Official,Yp,1970,"Tirol, Austria",LL6,724,101,,47.02633,10.27333,,1970,FALSE,Fell,ok,Austria,country,TRUE,2912.620982954434
+12465,Lanzenkirchen,,Official,Y,1925,"Niederosterreich, Austria",L4,7000,,,47.75,16.23333,,1925,FALSE,Fell,ok,Austria,country,TRUE,73534.64640342545
+15446,Mauerkirchen,,Official,Y,1768,"Oberosterreich, Austria",L6,19000,,,48.18333,13.13333,,1768,FALSE,Fell,ok,Austria,country,TRUE,32211.35046909884
+16700,Minnichhof,,Official,Y,1905,"Burgenland, Austria",OC,550,,,47.7,16.6,,1905,FALSE,Fell,ok,Austria,country,TRUE,85630.03429965433
+18883,Prambachkirchen,,Official,Y,1932,"Oberosterreich, Austria",L6,2125,,,48.3025,13.94083,,1932,FALSE,Fell,ok,Austria,country,TRUE,36920.17539575561
+85274,Haag,,Official,Yc,2024,"Niederosterreich, Austria",LL4-6,151,114,,48.126,14.58339,,2024,FALSE,Fell,ok,Austria,country,TRUE,28353.54682742851
+75426,Kindberg,,Official,Yc,2020,"Steiermark, Austria",L6,233.08,110,,47.51667,15.43333,,2020,FALSE,Fell,ok,Austria,country,TRUE,21445.773290675184
+12027,Indarch,,Official,Y,1891,"Baku, Azerbaijan",EH4,27000,,,39.75,46.66667,,1891,FALSE,Fell,ok,Azerbaijan,country,TRUE,67402.81157159137
+30352,Yardymly,,Official,Y,1959,"Baku, Azerbaijan","Iron, IAB complex",150200,18,,38.93333,48.25,,1959,FALSE,Fell,ok,Azerbaijan,country,TRUE,52441.40923583301
+5040,Bhola,,Official,Y,1940,"Barisal, Bangladesh",LL3-6,1047,,,22.68333,90.65,,1940,FALSE,Fell,ok,Bangladesh,country,TRUE,465843.933444939
+7658,Dokachi,,Official,Y,1903,"Dhaka, Bangladesh",H5,3840,,,23.5,90.33333,,1903,FALSE,Fell,ok,Bangladesh,country,TRUE,500040.88508794457
+10948,Gopalpur,,Official,Y,1865,"Rajshahi, Bangladesh",H6,1600,,,24.23333,89.05,,1865,FALSE,Fell,ok,Bangladesh,country,TRUE,370474.3855162822
+16874,Muraid,,Official,Y,1924,"Dhaka, Bangladesh",L6,4703,,,24.5,90.21667,,1924,FALSE,Fell,ok,Bangladesh,country,TRUE,399512.8734236065
+18171,Patwar,,Official,Y,1935,"Chittagong, Bangladesh",Mesosiderite-A1,37350,,,23.15,91.18333,,1935,FALSE,Fell,ok,Bangladesh,country,TRUE,612053.8107169641
+18793,Perpeti,,Official,Y,1935,"Chittagong, Bangladesh",L6,23474,,,23.325,91.0,,1935,FALSE,Fell,ok,Bangladesh,country,TRUE,612370.045595085
+18834,Pirgunje,,Official,Y,1882,"Rajshahi, Bangladesh",L6,842,,,25.8,88.45,,1882,FALSE,Fell,ok,Bangladesh,country,TRUE,289658.892104405
+23584,Shytal,,Official,Y,1863,"Dhaka, Bangladesh",L6,3200,,,24.33333,90.16667,,1863,FALSE,Fell,ok,Bangladesh,country,TRUE,312632.61780673335
+5339,Chernyi Bor,,Official,Y,1964,"Mogilev, Belarus",H4,6000,51,,53.7,30.1,,1964,FALSE,Fell,ok,Belarus,country,TRUE,1104.1338501456064
+30380,Zabrodje,,Official,Y,1893,"Vitebsk, Belarus",L6,3000,,,55.18333,27.91667,,1893,FALSE,Fell,ok,Belarus,country,TRUE,3827.0224900407507
+30411,Zmenj,,Official,Y,1858,"Brest, Belarus",Howardite,246,,,51.83333,26.83333,,1858,FALSE,Fell,ok,Belarus,country,TRUE,15260.371977080034
+84585,Smalyavichy,,Official,Yc,2024,"Minsk, Belarus",H6,581.5,114,,54.0227,28.1334,,2024,FALSE,Fell,ok,Belarus,country,TRUE,16318.983831809006
+12772,Lesves,,Official,Y,1896,"Namur, Belgium",L6,2000,,,50.36667,4.73333,,1896,FALSE,Fell,ok,Belgium,country,TRUE,51603.15130809415
+23083,St. Denis Westrem,,Official,Y,1855,"Oost-Vlaanderen, Belgium",L6,700,,,51.05,3.75,,1855,FALSE,Fell,ok,Belgium,country,TRUE,328317.1972333156
+67868,Tintigny,,Official,Yp,1971,"Luxembourg, Belgium",Eucrite-pmict,210,107,,49.68379,5.53296,,1971,FALSE,Fell,ok,Belgium,country,TRUE,13671.162663914238
+24038,Tourinnes-la-Grosse,,Official,Y,1863,"Walloon Brabant, Belgium",L6,14500,,,50.78333,4.76667,,1863,FALSE,Fell,ok,Belgium,country,TRUE,76370.0253756742
+65369,Aiquile,,Official,Yc,2016,"Cochabamba, Bolivia",H5,50000,106,,-18.28444,-65.14417,,2016,FALSE,Fell,ok,Bolivia,country,TRUE,10738.328303673341
+30396,Zavid,,Official,Y,1897,Bosnia and Herzegovina,L6,95000,,,44.4,19.11667,,1897,FALSE,Fell,ok,Bosnia and Herzegovina,country,TRUE,38094.43114346199
+74065,Motopi Pan,,Official,Yc,2018,"Ghanzi, Botswana",Howardite,214.5,110,,-21.24848,23.23866,,2018,FALSE,Fell,ok,Botswana,country,TRUE,0.5026598344556987
+2302,Angra dos Reis (stone),,Official,Y,1869,"Rio de Janeiro, Brazil",Angrite,1500,,,-22.96667,-44.31667,,1869,FALSE,Fell,ok,Brazil,country,TRUE,148031.50506700872
+4905,Avanhandava,,Official,Y,1952,"Sao Paulo, Brazil",H4,9330,,,-21.46028,-49.95083,,1952,FALSE,Fell,ok,Brazil,country,TRUE,14004.70981859132
+63209,Buritizal,,Official,Yc,1967,"Sao Paulo, Brazil",LL3.2,210,105,,-20.18258,-47.71669,,1967,FALSE,Fell,ok,Brazil,country,TRUE,4930.840856398152
+5249,Campos Sales,,Official,Y,1991,"Ceara, Brazil",L5,23680,78,,-7.03333,-40.16667,,1991,FALSE,Fell,ok,Brazil,country,TRUE,6855.853879491184
+5418,Conquista,,Official,Y,1965,"Minas Gerais, Brazil",H4,20350,59,,-19.85,-47.55,,1965,FALSE,Fell,ok,Brazil,country,TRUE,2793.245269258497
+11993,Ibitira,,Official,Y,1957,"Minas Gerais, Brazil",Eucrite-mmict,2500,6,,-20.0,-45.0,,1957,FALSE,Fell,ok,Brazil,country,TRUE,12741.574242259348
+12003,Iguaracu,,Official,Y,1977,"Parana, Brazil",H5,1200,68,,-23.2,-51.83333,,1977,FALSE,Fell,ok,Brazil,country,TRUE,11299.751957567423
+12043,Ipiranga,,Official,Y,1972,"Parana, Brazil",H6,7000,52,,-25.5,-54.5,,1972,FALSE,Fell,ok,Brazil,country,TRUE,260366.03232990968
+12056,Itapicuru-Mirim,,Official,Y,1879,"Maranhao, Brazil",H5,2024,,,-3.4,-44.33333,,1879,FALSE,Fell,ok,Brazil,country,TRUE,51719.280487207885
+15370,Macau,,Official,Y,1836,"Rio Grande do Norte, Brazil",H5,1500,,,-5.2,-36.66667,,1836,FALSE,Fell,ok,Brazil,country,TRUE,35423.63849357891
+15383,Mafra,,Official,Y,1941,"Santa Catarina, Brazil",L3-4,600,,,-26.16667,-49.93333,,1941,FALSE,Fell,ok,Brazil,country,TRUE,5393.657251416976
+15422,Marilia,,Official,Y,1971,"Sao Paulo, Brazil",H4,2500,52,,-22.25,-49.93333,,1971,FALSE,Fell,ok,Brazil,country,TRUE,227234.1399521596
+18102,Parambu,,Official,Y,1967,"Ceara, Brazil",LL5,2000,52,,-6.23333,-40.7,,1967,FALSE,Fell,ok,Brazil,country,TRUE,20760.403157359025
+18103,Paranaiba,,Official,Y,1956,"Mato Grosso do Sul, Brazil",L6,100000,,,-19.13333,-51.66667,,1956,FALSE,Fell,ok,Brazil,country,TRUE,22365.218585282586
+18116,Patrimonio,,Official,Y,1950,"Minas Gerais, Brazil",L6,2121,8,,-19.53333,-48.56667,,1950,FALSE,Fell,ok,Brazil,country,TRUE,741.9051887944154
+18905,Putinga,,Official,Y,1937,"Rio Grande do Sul, Brazil",L6,300000,,,-29.03333,-53.05,,1937,FALSE,Fell,ok,Brazil,country,TRUE,1802.76828245759
+22611,Rio Negro,,Official,Y,1934,"Parana, Brazil",L4,1310,,,-26.1,-49.8,,1934,FALSE,Fell,ok,Brazil,country,TRUE,77801.19184437767
+23161,Santa Barbara,,Official,Y,1873,"Rio Grande do Sul, Brazil",L4,400,,,-29.2,-51.86667,,1873,FALSE,Fell,ok,Brazil,country,TRUE,28063.250858975458
+23171,São Jose do Rio Preto,,Official,Y,1962,"Sao Paulo, Brazil",H4,927,,,-20.81,-49.38056,,1962,FALSE,Fell,ok,Brazil,country,TRUE,486209.7675011976
+23502,Serra de Magé,,Official,Y,1923,"Pernambuco, Brazil",Eucrite-cm,1800,,,-8.38333,-36.76667,,1923,FALSE,Fell,ok,Brazil,country,TRUE,53537.98719885302
+23504,Sete Lagoas,,Official,Y,1908,"Minas Gerais, Brazil",H4,350,,,-19.46667,-44.21667,,1908,FALSE,Fell,ok,Brazil,country,TRUE,241752.23153250155
+24096,Uberaba,,Official,Y,1903,"Minas Gerais, Brazil",H5,40000,,,-19.81667,-48.78333,,1903,FALSE,Fell,ok,Brazil,country,TRUE,978.3669180921466
+85467,Estreito,,Official,Yc,2022,"Bahia, Brazil",H4-6,3000,114,,-13.81667,-43.61667,,2022,FALSE,Fell,ok,Brazil,country,TRUE,3137.125798137598
+68520,Parauapebas,,Official,Yp,2013,"Para, Brazil",H4-5,272.3,107,,-6.05622,-49.88912,,2013,FALSE,Fell,ok,Brazil,country,TRUE,205028.0055173894
+61800,Porangaba,,Official,Yc,2015,"Sao Paulo, Brazil",L4,976.4,104,,-23.16,-48.18111,,2015,FALSE,Fell,ok,Brazil,country,TRUE,16793.35880843271
+85457,Portelândia,,Official,Yc,2022,"Goias, Brazil",L5,200,114,,-17.314,-52.71533,,2022,FALSE,Fell,ok,Brazil,country,TRUE,4096.810346069364
+72652,Santa Filomena,,Official,Yc,2020,"Pernambuco, Brazil",H5-6,80000,109,,-8.16268,-40.61404,,2020,FALSE,Fell,ok,Brazil,country,TRUE,6807.239330941215
+65794,Serra Pelada,,Official,Yc,2017,"Para, Brazil",Eucrite,12000,106,,-5.95225,-49.65397,,2017,FALSE,Fell,ok,Brazil,country,TRUE,4687.389049639227
+73515,Tiros,,Official,Yp,2020,"Minas Gerais, Brazil",Howardite,400,109,,-18.91029,-45.81948,,2020,FALSE,Fell,ok,Brazil,country,TRUE,210.2916403318802
+65777,Tres Irmaos,,Official,Yc,2017,"Bahia, Brazil",L6,890,106,,-14.117,-43.06417,,2017,FALSE,Fell,ok,Brazil,country,TRUE,2385.208553592395
+53633,Varre-Sai,,Official,Y,2010,"Rio de Janeiro, Brazil",L5,2500,99,,-20.850683,-41.7468,,2010,FALSE,Fell,ok,Brazil,country,TRUE,23121.18714741035
+60304,Vicência,,Official,Y,2013,"Pernambuco, Brazil",LL3.2,1540,103,,-7.70833,-35.42767,,2013,FALSE,Fell,ok,Brazil,country,TRUE,43619.21966002583
+11450,Gumoschnik,,Official,Y,1904,"Lovech, Bulgaria",H5,5700,,,42.9,24.7,,1904,FALSE,Fell,ok,Bulgaria,country,TRUE,17939.72949200165
+12344,Konovo,,Official,Y,1931,"Sliven, Bulgaria",LL5,90,,,42.51667,26.16667,,1931,FALSE,Fell,ok,Bulgaria,country,TRUE,7660.240678124492
+18173,Pavel,,Official,Y,1966,"Veliko Turnovo, Bulgaria",H5,2968,36,,43.46667,25.51667,,1966,FALSE,Fell,ok,Bulgaria,country,TRUE,4971.058321808426
+22396,Rasgrad,,Official,Y,1740,"Razgrad, Bulgaria",Stone-uncl,24700,,,43.5,26.53333,,1740,FALSE,Fell,ok,Bulgaria,country,TRUE,26805.470061068812
+55584,Silistra,,Official,Y,1917,"Silistra, Bulgaria",Achondrite-ung,0.15,100,,44.11667,27.26667,,1917,FALSE,Fell,ok,Bulgaria,country,TRUE,56292.632681731346
+24185,Virba,,Official,Y,1873,"Vidin, Bulgaria",L6,3600,,,43.53333,22.63333,,1873,FALSE,Fell,ok,Bulgaria,country,TRUE,1219.4498260793043
+5028,Béréba,,Official,Y,1924,"Houet, Burkina Faso",Eucrite-mmict,18000,,,11.65,-3.65,,1924,FALSE,Fell,ok,Burkina Faso,country,TRUE,35298.50415477805
+5045,Bilanga,,Official,Y,1999,"Gnagna, Burkina Faso",Diogenite,25000,84,,12.45,-0.08333,,1999,FALSE,Fell,ok,Burkina Faso,country,TRUE,37032.44053947277
+10854,Gao-Guenie,,Official,Y,1960,"Sissili, Burkina Faso",H5,,83,,11.65,-2.18333,,1960,FALSE,Fell,ok,Burkina Faso,country,TRUE,23514.30736135669
+11442,Guibga,,Official,Y,1972,"Namentenga, Burkina Faso",L5,288,52,,13.5,-0.68333,,1972,FALSE,Fell,ok,Burkina Faso,country,TRUE,14750.709342154114
+16889,Nadiabondi,,Official,Y,1956,"Gourma, Burkina Faso",H5,8165,20,,12.0,1.0,,1956,FALSE,Fell,ok,Burkina Faso,country,TRUE,4707.282884417399
+18179,Pê,,Official,Y,1989,"Houet, Burkina Faso",L6,,87,,11.33367,-3.54217,,1989,FALSE,Fell,ok,Burkina Faso,country,TRUE,25070.310666775553
+10866,Gasseltepaoua,,Official,Y,2000,"Soum, Burkina Faso",H5,,87,,14.15083,-2.04167,,2000,FALSE,Fell,ok,Burkina Faso,country,TRUE,27680.94953695923
+56729,Ouadangou,,Official,Y,2003,"Gnagna, Burkina Faso",L5,4440,102,,12.9,0.08,,2003,FALSE,Fell,ok,Burkina Faso,country,TRUE,17326.378883173318
+5097,Bogou,,Official,Y,1962,"Gourma?, Burkina Faso?","Iron, IAB-MG",8800,25,,12.5,0.7,,1962,FALSE,Fell,ok,Burkina Faso?,uncertain,TRUE,7359.9951258145275
+14764,Mabwe-Khoywa,,Official,Y,1937,"Kayah State, Burma",L5,540,,,19.0,97.0,,1937,FALSE,Fell,ok,Burma,country,TRUE,266.7463314458728
+17969,Nyaung,,Official,Y,1939,"Magwe, Burma","Iron, IIIAB",737.6,,,21.20833,94.91667,,1939,FALSE,Fell,ok,Burma,country,TRUE,148038.61143940635
+22358,Quenggouk,,Official,Y,1857,"Irrawaddy, Burma",H4,6045,,,17.76667,95.18333,,1857,FALSE,Fell,ok,Burma,country,TRUE,83487.19429806159
+18811,Phum Sambo,,Official,Y,1933,"Kampong Cham, Cambodia",H4,7800,,,12.0,105.48333,,1933,FALSE,Fell,ok,Cambodia,country,TRUE,122019.78201981458
+18851,Pnompehn,,Official,Y,1868,"Phnum Penh, Cambodia",L6,96,,,11.58333,104.91667,,1868,FALSE,Fell,ok,Cambodia,country,TRUE,2086536.0468600155
+62150,Trâpeăng Rônoăs,,Official,Yc,2010,"Kampong Spoe, Cambodia",H4,13000,104,,11.33528,104.68889,,2010,FALSE,Fell,ok,Cambodia,country,TRUE,122560.14090397191
+10848,Galim (a),,Official,Y,1952,"Adamoua, Cameroon",LL6,36.1,8,,7.05,12.43333,,1952,FALSE,Fell,ok,Cameroon,country,TRUE,21268.444522858113
+10849,Galim (b),,Official,Y,1952,"Adamoua, Cameroon",EH3/4-an,28,,,7.05,12.43333,,1952,FALSE,Fell,ok,Cameroon,country,TRUE,21268.444522858113
+11443,Guidder,,Official,Y,1949,"Nord, Cameroon",LL5,968,8,,9.91667,13.98333,,1949,FALSE,Fell,ok,Cameroon,country,TRUE,226832.964607061
+6,Abee,,Official,Y,1952,"Alberta, Canada",EH4,107000,8,,54.21667,-113.0,,1952,FALSE,Fell,ok,Canada,country,TRUE,456.7405902869571
+4986,Beaver Creek,,Official,Y,1893,"British Columbia, Canada",H5,14000,,,51.16667,-117.33333,,1893,FALSE,Fell,ok,Canada,country,TRUE,0.6789084374904633
+5026,Benton,,Official,Y,1949,"New Brunswick, Canada",LL6,2840,,,45.95,-67.55,,1949,FALSE,Fell,ok,Canada,country,TRUE,1116.254445149033
+5156,Bruderheim,,Official,Y,1960,"Alberta, Canada",L6,303000,18,,53.9,-112.88333,,1960,FALSE,Fell,ok,Canada,country,TRUE,536.7502635177595
+6621,De Cewsville,,Official,Y,1887,"Ontario, Canada",H6,340,,,43.0,-80.0,,1887,FALSE,Fell,ok,Canada,country,TRUE,21185.019018764382
+7731,Dresden (Ontario),,Official,Y,1939,"Ontario, Canada",H6,47700,,,42.52,-82.26,,1939,FALSE,Fell,ok,Canada,country,TRUE,6088.178533244063
+12039,Innisfree,,Official,Y,1977,"Alberta, Canada",L5,4576,55,,53.415,-111.3375,,1977,FALSE,Fell,ok,Canada,country,TRUE,214.41331150581027
+12326,Kitchener,,Official,Y,1998,"Ontario, Canada",L6,202.6,84,,43.38333,-80.38333,,1998,FALSE,Fell,ok,Canada,country,TRUE,229553.44480392023
+18180,Peace River,,Official,Y,1963,"Alberta, Canada",L6,45760,28,,56.13333,-117.93333,,1963,FALSE,Fell,ok,Canada,country,TRUE,618.3805802092934
+22592,Revelstoke,,Official,Y,1965,"British Columbia, Canada",CI1,1,34,,51.33333,-118.95,,1965,FALSE,Fell,ok,Canada,country,TRUE,31.852268306422047
+23529,Shelburne,,Official,Y,1904,"Ontario, Canada",L5,18600,,,44.05,-80.16667,,1904,FALSE,Fell,ok,Canada,country,TRUE,11258.267706132725
+23733,St-Robert,,Official,Y,1994,"Quebec, Canada",H5,25400,80,,45.96861,-72.97806,,1994,FALSE,Fell,ok,Canada,country,TRUE,7135.063198607796
+24183,Vilna,,Official,Y,1967,"Alberta, Canada",L5,0.1,40,,54.225,-111.69167,,1967,FALSE,Fell,ok,Canada,country,TRUE,645.196411578357
+48654,Buzzard Coulee,,Official,Y,2008,"Saskatchewan, Canada",H4,41000,95,,52.996,-109.84817,,2008,FALSE,Fell,ok,Canada,country,TRUE,291.9266956191059
+84378,Charlottetown,,Official,Yc,2024,"Prince Edward Island, Canada",H5,95,113,,46.28908,-63.06852,,2024,FALSE,Fell,ok,Canada,country,TRUE,47340.97165027404
+88156,Cockburn Island,,Official,Yc,2026,"Ontario, Canada",H5,371,115,,45.93282,-83.31822,,2026,FALSE,Fell,ok,Canada,country,TRUE,0.0
+78422,Golden,,Official,Yc,2021,"British Columbia, Canada",L/LL5,2389,111,,51.29536,-116.95822,,2021,FALSE,Fell,ok,Canada,country,TRUE,6096.989645950205
+50911,Grimsby,,Official,Y,2009,"Ontario, Canada",H5,215,97,,43.2,-79.61667,,2009,FALSE,Fell,ok,Canada,country,TRUE,41859.47210812749
+80722,Menisa,,Official,Yp,2022,"Alberta, Canada",L6,33.3,112,,53.44413,-113.45407,,2022,FALSE,Fell,ok,Canada,country,TRUE,368513.23206448636
+23782,Tagish Lake,,Official,Y,2000,"British Columbia, Canada",C2-ung,10000,84,,59.70444,-134.20139,,2000,FALSE,Fell,ok,Canada,country,TRUE,0.0
+4928,Bali,,Official,Y,1907,"Nana-Mambere, Central African Republic",CV3,1000,,,5.38333,16.38333,,1907,FALSE,Fell,ok,Central African Republic,country,TRUE,111.1135585475713
+7656,Djermaia,,Official,Y,1961,"Chari-Baguirmi, Chad",H3-6,3950,88,,12.73333,15.05,,1961,FALSE,Fell,ok,Chad,country,TRUE,5356.300018098727
+68654,Andila,,Official,Yc,2014,"Ouaddai, Chad",L6,500,107,,12.79,21.2,,2014,FALSE,Fell,ok,Chad,country,TRUE,8385.875016674996
+80489,Boutel Fil,,Official,Yc,2023,"Chari-Baguirmi, Chad",LL6,33500,112,,12.58283,14.946,,2023,FALSE,Fell,ok,Chad,country,TRUE,10817.844582747297
+23130,San Pedro de Quiles,,Official,Y,1956,"Coquimbo, Chile",L6,282,83,,-31.01667,-71.4,,1956,FALSE,Fell,ok,Chile,country,TRUE,362.0564008677006
+2305,Anlong,,Official,Y,1971,"Guizhou, China",H5,2500,,,25.15,105.18333,,1971,FALSE,Fell,ok,China,country,TRUE,70922.97508701093
+5090,Bo Xian,,Official,Y,1977,"Anhui, China",LL3.9,7500,,,33.83333,115.83333,,1977,FALSE,Fell,ok,China,country,TRUE,687501.1460097668
+5313,Chadong,,Official,Y,1998,"Hunan, China",L6,3700,85,,28.53333,109.31667,,1998,FALSE,Fell,ok,China,country,TRUE,97159.60598245803
+5322,Changde,,Official,Y,1977,"Hunan, China",H5,1810,55,,29.08333,111.75,,1977,FALSE,Fell,ok,China,country,TRUE,568107.7629722393
+5323,Changxing,,Official,Y,1964,"Shanghai, China",H5,27900,,,31.425278,121.679722,,1964,FALSE,Fell,ok,China,country,TRUE,219033.10461795775
+7706,Dong Ujimqin Qi,,Official,Y,1995,"Nei Mongol, China",Mesosiderite,128800,81,,45.5,119.03333,,1995,FALSE,Fell,ok,China,country,TRUE,25.276190757751465
+7708,Dongtai,,Official,Y,1970,"Jiangsu, China",LL6,5500,,,32.91667,120.78333,,1970,FALSE,Fell,ok,China,country,TRUE,8787.213711464028
+7749,Dunhua,,Official,Y,1976,"Jilin, China",Stone-uncl,,,,43.33333,128.25,,1976,FALSE,Fell,ok,China,country,TRUE,225862.36432798317
+10038,Enshi,,Official,Y,1974,"Hubei, China",H5,8000,,,30.3,109.5,,1974,FALSE,Fell,ok,China,country,TRUE,719171.1696901445
+10086,Fenghsien-Ku,,Official,Y,1924,"Jiangsu, China",H5,82,,,34.6,116.75,,1924,FALSE,Fell,ok,China,country,TRUE,151884.01442993904
+52412,Fuhe,,Official,Y,1945,"Hubei, China",L5,23000,99,,31.47556,113.56694,,1945,FALSE,Fell,ok,China,country,TRUE,102047.04175246932
+10840,Fuyang,,Official,Y,1977,"Anhui, China",Stone-uncl,2500,,,32.9,115.9,,1977,FALSE,Fell,ok,China,country,TRUE,847760.3905091422
+11435,Guangmingshan,,Official,Y,1996,"Liaoning, China",H5,2910,84,,39.80417,122.76389,,1996,FALSE,Fell,ok,China,country,TRUE,54975.89319574342
+11436,Guangnan,,Official,Y,1983,"Yunnan, China",L6,,65,,24.1,105.0,,1983,FALSE,Fell,ok,China,country,TRUE,98283.0298454003
+11437,Guangrao,,Official,Y,1980,"Shandong, China",L6,1900,61,,37.1,118.4,,1980,FALSE,Fell,ok,China,country,TRUE,223452.148305505
+57473,Heyetang,,Official,Y,1998,"Hunan, China",L3,2500,102,,27.24687,111.32187,,1998,FALSE,Fell,ok,China,country,TRUE,148628.4857234737
+11913,Hotse,,Official,Y,1956,"Shandong, China",L6,180,,,35.66667,115.5,,1956,FALSE,Fell,ok,China,country,TRUE,216656.67090101913
+12037,Inner Mongolia,,Official,Y,1963,"Nei Mongol, China",L6,3000,,,41.0,112.0,,1963,FALSE,Fell,ok,China,country,TRUE,3468.770588708138
+12074,Jartai,,Official,Y,1979,"Nei Mongol, China",L6,20500,,,39.7,105.8,,1979,FALSE,Fell,ok,China,country,TRUE,11783.15572708602
+12086,Jiange,,Official,Y,1964,"Sichuan, China",H5,222,,,31.91667,104.91667,,1964,FALSE,Fell,ok,China,country,TRUE,58315.83209875935
+12087,Jianshi,,Official,Y,1890,"Sichuan, China","Iron, IIIAB",600000,,,30.80833,109.5,,1890,FALSE,Fell,ok,China,country,TRUE,19496.35630728035
+12171,Jilin,,Official,Y,1976,"Jilin, China",H5,4000000,59,,44.05,126.16667,,1976,FALSE,Fell,ok,China,country,TRUE,56318.75897161606
+12203,Juancheng,,Official,Y,1997,"Shandong, China",H5,100000,82,,35.5,115.41667,,1997,FALSE,Fell,ok,China,country,TRUE,142068.79321159123
+12210,Junan,,Official,Y,1976,"Shandong, China",L6,950,,,35.2,118.8,,1976,FALSE,Fell,ok,China,country,TRUE,245401.58953959745
+12464,Lanxi,,Official,Y,1986,"Heilongjiang, China",L6,1282,67,,46.24167,126.19611,,1986,FALSE,Fell,ok,China,country,TRUE,98966.04064960443
+12466,Laochenzhen,,Official,Y,1987,"Henan, China",H5,14250,68,,33.13333,115.16667,,1987,FALSE,Fell,ok,China,country,TRUE,263063.37578686816
+14659,Lishui,,Official,Y,1978,"Jiangsu, China",L5,498,,,31.63333,118.98333,,1978,FALSE,Fell,ok,China,country,TRUE,245067.90178926304
+84070,Lujiang,,Official,Yc,1994,"Anhui, China",LL6,10000,113,,31.09,117.22,,1994,FALSE,Fell,ok,China,country,TRUE,107408.71527682192
+14754,Lunan,,Official,Y,1980,"Yunnan, China",H6,2520,,,24.8,103.3,,1980,FALSE,Fell,ok,China,country,TRUE,133601.9406839809
+16631,Mianchi,,Official,Y,1980,"Henan, China",H5,1100,,,34.8,111.7,,1980,FALSE,Fell,ok,China,country,TRUE,178611.54814770338
+16697,Min-Fan-Zhun,,Official,Y,1952,"Jiangsu, China",LL6,5500,10,,32.33333,120.66667,,1952,FALSE,Fell,ok,China,country,TRUE,191135.04506683888
+16903,Nan Yang Pao,,Official,Y,1917,"Gansu, China",L6,52900,,,35.66667,103.5,,1917,FALSE,Fell,ok,China,country,TRUE,50950.09122228416
+16907,Nantong,,Official,Y,1984,"Jiangsu, China",H6,529,65,,32.11667,121.8,,1984,FALSE,Fell,ok,China,country,TRUE,915.9519645334997
+16980,Ningbo,,Official,Y,1975,"Zhejiang, China","Iron, IVA",14250,55,,29.86667,121.48333,,1975,FALSE,Fell,ok,China,country,TRUE,1909822.4677555333
+16981,Ningqiang,,Official,Y,1983,"Shaanxi, China",C3-ung,4610,65,,32.925,105.90667,,1983,FALSE,Fell,ok,China,country,TRUE,26952.63309620569
+18077,Palinshih,,Official,Y,1914,"Nei Mongol, China",Iron,18000,12,,43.48333,118.61667,,1914,FALSE,Fell,ok,China,country,TRUE,67003.77077994728
+18879,Po-wang Chen,,Official,Y,1933,"Anhui, China",LL,665,10,,31.41667,118.5,,1933,FALSE,Fell,ok,China,country,TRUE,343224.8713862559
+18907,Qidong,,Official,Y,1982,"Jiangsu, China",L/LL5,1275,65,,32.08333,121.5,,1982,FALSE,Fell,ok,China,country,TRUE,173349.7037090188
+18908,Qingzhen,,Official,Y,1976,"Guizhou, China",EH3,2600,55,,26.53333,106.46667,,1976,FALSE,Fell,ok,China,country,TRUE,190662.11125407723
+22361,Quija,,Official,Y,1990,"Jilin, China",H6,17450,73,,44.61667,126.13333,,1990,FALSE,Fell,ok,China,country,TRUE,58940.915596471874
+22394,Raoyang,,Official,Y,1919,"Hebei, China",L6,4910,65,,38.2,115.7,,1919,FALSE,Fell,ok,China,country,TRUE,143591.33027664362
+22589,Renqiu,,Official,Y,1916,"Hebei, China",L6,355,55,,38.66667,116.13333,,1916,FALSE,Fell,ok,China,country,TRUE,523817.2306389202
+23531,Sheyang,,Official,Y,1976,"Jiangsu, China",L6,605,65,,33.65,120.06667,,1976,FALSE,Fell,ok,China,country,TRUE,112656.9091656963
+23582,Shuangyang,,Official,Y,1971,"Jilin, China",H5,3900,,,43.5,125.66667,,1971,FALSE,Fell,ok,China,country,TRUE,150705.00619866155
+23619,Sixiangkou,,Official,Y,1989,"Jiangsu, China",L5,630,69,,32.43333,119.86667,,1989,FALSE,Fell,ok,China,country,TRUE,428606.0510417334
+23668,Songyuan,,Official,Y,1993,"Jilin, China",L6,36900,84,,45.25,125.0,,1993,FALSE,Fell,ok,China,country,TRUE,45884.53794102743
+23738,Suizhou,,Official,Y,1986,"Hubei, China",L6,260000,65,,31.61667,113.46667,,1986,FALSE,Fell,ok,China,country,TRUE,141404.9029881603
+23873,Taonan,,Official,Y,1965,"Jilin, China",L5,3850,,,45.4,122.9,,1965,FALSE,Fell,ok,China,country,TRUE,21781.964866135557
+23984,Tianzhang,,Official,Y,1986,"Anhui, China",H5,2232,67,,32.94667,118.99,,1986,FALSE,Fell,ok,China,country,TRUE,198716.04508155212
+24071,Tulung Dzong,,Official,Y,1944,"Xizang, China",Stone-uncl,,,,30.0,90.75,,1944,FALSE,Fell,ok,China,country,TRUE,9720.891882640124
+24340,Wuan,,Official,Y,1986,"Hebei, China",H6,50000,66,,36.75,114.25,,1986,FALSE,Fell,ok,China,country,TRUE,336479.7347131499
+24342,Wuzhi,,Official,Y,1931,"Henan, China",Stone-uncl,,,,35.13333,113.33333,,1931,FALSE,Fell,ok,China,country,TRUE,304854.914222775
+24345,Xi Ujimgin,,Official,Y,1980,"Nei Mongol, China",L/LL6-an,5900,,,44.66667,117.5,,1980,FALSE,Fell,ok,China,country,TRUE,7.1688067550175205
+24346,Xingyang,,Official,Y,1977,"Henan, China",H6,75500,,,32.33333,114.31667,,1977,FALSE,Fell,ok,China,country,TRUE,59803.60884211334
+30348,Yangchiang,,Official,Y,1954,"Guangdong, China",H5,20000,,,21.83333,111.83333,,1954,FALSE,Fell,ok,China,country,TRUE,148354.06238085695
+30350,Yanzhuang,,Official,Y,1990,"Guangdong, China",H6,3500,72,,24.56667,114.16667,,1990,FALSE,Fell,ok,China,country,TRUE,25270.350281081868
+30377,Yukan,,Official,Y,1931,"Jiangxi, China",LL6,4800,,,28.71667,116.61667,,1931,FALSE,Fell,ok,China,country,TRUE,308003.5020678626
+30391,Zaoyang,,Official,Y,1984,"Hubei, China",H5,14250,65,,32.3,112.75,,1984,FALSE,Fell,ok,China,country,TRUE,95444.50764381292
+30404,Zhaodong,,Official,Y,1984,"Heilongjiang, China",L4,42000,65,,45.81667,125.91667,,1984,FALSE,Fell,ok,China,country,TRUE,45014.84238954509
+30408,Zhuanghe,,Official,Y,1976,"Liaoning, China",H5,2900,,,39.66667,122.98333,,1976,FALSE,Fell,ok,China,country,TRUE,181777.8019802653
+64021,Banma,,Official,Yc,2016,"Qinghai, China",L5,10050,105,,33.253,100.465,,2016,FALSE,Fell,ok,China,country,TRUE,6406.564141571522
+57542,Dongyang,,Official,Y,2002,"Zhejiang, China",H5,230,102,,29.2753,120.2363,,2002,FALSE,Fell,ok,China,country,TRUE,472551.8082704501
+54719,Huaxi,,Official,Y,2010,"Guizhou, China",H5,1600,100,,26.46469,106.63241,,2010,FALSE,Fell,ok,China,country,TRUE,545395.7718662609
+78154,Longde,,Official,Yc,2022,"Ningxia, China",L5,46000,111,,35.4545,105.94167,,2022,FALSE,Fell,ok,China,country,TRUE,65171.05196753009
+67794,Mangui,,Official,Yc,2018,"Yunnan, China",L6,50000,107,,22.035,100.17472,,2018,FALSE,Fell,ok,China,country,TRUE,33586.651784735026
+85391,Maoming,,Official,Yc,2025,"Guangdong, China",L6,423000,114,,21.493483,110.92289,,2025,FALSE,Fell,ok,China,country,TRUE,434101.74868811516
+66831,Mazichuan,,Official,Yc,2016,"Shaanxi, China",Diogenite,3282,107,,36.693,108.3,,2016,FALSE,Fell,ok,China,country,TRUE,7694.840501560312
+77053,Qiquanhu,,Official,Yp,2021,"Xinjiang, China",Eucrite,847,111,,43.1389,89.3489,,2021,FALSE,Fell,ok,China,country,TRUE,9137.875784612363
+70827,Shidian,,Official,Yc,2017,"Yunnan, China",CM2,1809,113,,24.70765,99.07831,,2017,FALSE,Fell,ok,China,country,TRUE,34507.740365757905
+88157,Shijiazhuang,,Official,Yc,2026,"Hebei, China",L6,595000,115,,38.15883,114.3395,,2026,FALSE,Fell,ok,China,country,TRUE,206994.23806821456
+78732,Tanxi,,Official,Yc,2022,"Zhejiang, China",H6,10700,112,,29.63,119.94,,2022,FALSE,Fell,ok,China,country,TRUE,53988.222323000846
+62494,Xinglongquan,,Official,Yc,2008,"Hebei, China",L3,2000,104,,40.1625,117.68694,,2008,FALSE,Fell,ok,China,country,TRUE,135961.30892461035
+57470,Xining,,Official,Y,2012,"Qinghai, China",L5,100000,102,,36.85992,101.42603,,2012,FALSE,Fell,ok,China,country,TRUE,41811.48513970089
+45976,Cali,,Official,Y,2007,"Valle del Cauca, Colombia",H/L4,478,93,,3.405,-76.51,,2007,FALSE,Fell,ok,Colombia,country,TRUE,2623568.4137356617
+67598,San Pedro de Urabá,,Official,Yc,2017,"Antioquia, Colombia",L6,3768,107,,8.279,-76.37824,,2017,FALSE,Fell,ok,Colombia,country,TRUE,25857.636673284702
+454,Alberta,,Official,Y,1949,"Haut-Zaire, Congo - Dem. Rep.",L,625,8,,2.0,22.66667,,1949,FALSE,Fell,ok,Congo - Dem. Rep.,country,TRUE,2092.9050552351023
+10055,Essebi,,Official,Y,1957,"Haut-Zaire, Congo - Dem. Rep.",C2-ung,500,27,,2.88333,30.83333,,1957,FALSE,Fell,ok,Congo - Dem. Rep.,country,TRUE,180221.53518433264
+12232,Kalaba,,Official,Y,1951,"Shaba, Congo - Dem. Rep.",H4,950,8,,-6.83333,29.5,,1951,FALSE,Fell,ok,Congo - Dem. Rep.,country,TRUE,7815.404733985364
+14759,Lusaka,,Official,Y,1951,"Shaba, Congo - Dem. Rep.",Unknown,,,,-7.21667,29.43333,,1951,FALSE,Fell,ok,Congo - Dem. Rep.,country,TRUE,3450.8022810564935
+30345,Yambo,,Official,Y,1951,"Equateur, Congo - Dem. Rep.",H5,4,8,,1.0,22.5,,1951,FALSE,Fell,ok,Congo - Dem. Rep.,country,TRUE,11461.750957292468
+11875,Heredia,,Official,Y,1857,"Heredia, Costa Rica",H5,1000,,,10.0,-84.1,,1857,FALSE,Fell,ok,Costa Rica,country,TRUE,1153435.7062123343
+69696,Aguas Zarcas,,Official,Yc,2019,"Alajuela, Costa Rica",CM2,27000,108,,10.3914,-84.34127,,2019,FALSE,Fell,ok,Costa Rica,country,TRUE,89365.61133264434
+7736,Dubrovnik,,Official,Y,1951,Croatia,L3-6,1900,18,,42.45833,18.44167,,1951,FALSE,Fell,ok,Croatia,country,TRUE,11887.559672613006
+11916,Hraschina,,Official,Y,1751,Croatia,"Iron, IID",49000,,,46.1,16.33333,,1751,FALSE,Fell,ok,Croatia,country,TRUE,18036.80143088599
+16640,Milena,,Official,Y,1842,Croatia,L6,10000,,,46.18333,16.1,,1842,FALSE,Fell,ok,Croatia,country,TRUE,25026.047217255276
+23626,Slavetic,,Official,Y,1868,Croatia,H5,1708,,,45.68333,15.6,,1868,FALSE,Fell,ok,Croatia,country,TRUE,18016.533194509488
+60213,Križevci,,Official,Y,2011,Croatia,H6,291,103,,46.03889,16.58972,,2011,FALSE,Fell,ok,Croatia,country,TRUE,18438.843686717046
+86373,Ramon de las Yaguas,,Official,Yc,2021,"Santiago de Cuba, Cuba",L6,2700,115,,20.04083,-75.52694,,2021,FALSE,Fell,ok,Cuba,country,TRUE,5442.876098059118
+69213,Viñales,,Official,Yc,2019,"Pinar del Rio, Cuba",L6,50000,108,,22.6195,-83.74283,,2019,FALSE,Fell,ok,Cuba,country,TRUE,18927.639483859686
+5072,Blansko,,Official,Y,1833,"Jihomoravsky, Czech Republic",H6,470,,,49.36667,16.63333,,1833,FALSE,Fell,ok,Czech Republic,country,TRUE,50433.976287140766
+5133,Braunau,,Official,Y,1847,"Královéhradecký, Czech Republic","Iron, IIAB",39000,,,50.6,16.3,,1847,FALSE,Fell,ok,Czech Republic,country,TRUE,23471.075753032645
+14661,Lissa,,Official,Y,1808,"Stredocesky, Czech Republic",L6,12800,,,50.2,14.85,,1808,FALSE,Fell,ok,Czech Republic,country,TRUE,50671.921450003516
+18849,Ploschkovitz,,Official,Y,1723,"Ústecký, Czech Republic",L5,39,,,50.53333,14.11667,,1723,FALSE,Fell,ok,Czech Republic,country,TRUE,54651.692619097885
+18887,Pribram,,Official,Y,1959,"Stredocesky, Czech Republic",H5,5555,15,,49.66667,14.03333,,1959,FALSE,Fell,ok,Czech Republic,country,TRUE,47262.0427635199
+23455,Sazovice,,Official,Y,1934,"Zlínský, Czech Republic",L5,412,,,49.23333,17.56667,,1934,FALSE,Fell,ok,Czech Republic,country,TRUE,64462.26858855474
+23713,Stannern,,Official,Y,1808,"Vysocina, Czech Republic",Eucrite-mmict,52000,,,49.28333,15.56667,,1808,FALSE,Fell,ok,Czech Republic,country,TRUE,12130.76170595505
+23737,Suchy Dul,,Official,Y,1969,"Královéhradecký, Czech Republic",L6,815.3,48,,50.53806,16.26333,,1969,FALSE,Fell,ok,Czech Republic,country,TRUE,25992.224451204347
+23776,Tabor,,Official,Y,1753,"Jihocesky, Czech Republic",H5,7540,33,,49.4,14.65,,1753,FALSE,Fell,ok,Czech Republic,country,TRUE,49812.56626212609
+23989,Tieschitz,,Official,Y,1878,"Olomoucký, Czech Republic",H/L3.6,28000,,,49.6,17.11667,,1878,FALSE,Fell,ok,Czech Republic,country,TRUE,28955.87798486223
+24132,Usti Nad Orlici,,Official,Y,1963,"Pardubický, Czech Republic",L6,1269,28,,49.975,16.375,,1963,FALSE,Fell,ok,Czech Republic,country,TRUE,39204.10780103503
+24244,Wessely,,Official,Y,1831,"Jihomoravsky, Czech Republic",H5,3750,,,48.95,17.38333,,1831,FALSE,Fell,ok,Czech Republic,country,TRUE,40123.82850158687
+30397,Zebrak,,Official,Y,1824,"Stredocesky, Czech Republic",H5,2000,,,49.88333,13.91667,,1824,FALSE,Fell,ok,Czech Republic,country,TRUE,34604.98040217153
+65408,Hradec Králové,,Official,Yc,2016,"Královéhradecký, Czech Republic",LL5,134,106,,50.3005,15.72783,,2016,FALSE,Fell,ok,Czech Republic,country,TRUE,23112.743025283275
+16742,Morávka,,Official,Y,2000,"Moravskoslezský, Czech Republic",H5,633,85,,49.6,18.53333,,2000,FALSE,Fell,ok,Czech Republic,country,TRUE,13533.17737043975
+61797,Žd'ár nad Sázavou,,Official,Yc,2014,"Vysocina, Czech Republic",L3,45,104,,49.52167,16.03333,,2014,FALSE,Fell,ok,Czech Republic,country,TRUE,25548.79236022313
+2,Aarhus,,Official,Y,1951,"Region Midtjylland, Denmark",H6,720,8,,56.18333,10.23333,,1951,FALSE,Fell,ok,Denmark,country,TRUE,255446.8573143395
+10838,Fünen,,Official,Y,1654,"Region Syddanmark, Denmark",Stone-uncl,,,,55.33333,10.33333,,1654,FALSE,Fell,ok,Denmark,country,TRUE,147170.21220301677
+15489,Mern,,Official,Y,1878,"Region Sjaelland, Denmark",L6,4000,,,55.05,12.06667,,1878,FALSE,Fell,ok,Denmark,country,TRUE,12566.657309677672
+63682,Ejby,,Official,Yc,2016,"Hovedstaden, Denmark",H5/6,8938,105,,55.70033,12.4055,,2016,FALSE,Fell,ok,Denmark,country,TRUE,424082.7763604273
+48973,Maribo,,Official,Y,2009,"Region Sjaelland, Denmark",CM2,25.81,96,,54.76183,11.46745,,2009,FALSE,Fell,ok,Denmark,country,TRUE,12678.229880965548
+51559,Daule,,Official,Y,2008,"Guayas, Ecuador",L5,6580,98,,-1.87089,-79.95756,,2008,FALSE,Fell,ok,Ecuador,country,TRUE,152866.0274036997
+16898,Nakhla,,Official,Y,1911,"Al Buhayrah, Egypt",Martian (nakhlite),10000,,,31.31667,30.35,,1911,FALSE,Fell,ok,Egypt,country,TRUE,359112.01420646417
+23606,Sinai,,Official,Y,1916,"Al Isma'iliyah, Egypt",L6,1455,,,30.9,32.48333,,1916,FALSE,Fell,ok,Egypt,country,TRUE,13350.85472187413
+17989,Oesel,,Official,Y,1855,Estonia,L6,6000,,,58.5,23.0,,1855,FALSE,Fell,ok,Estonia,country,TRUE,1855.4895224172767
+18822,Pillistfer,,Official,Y,1863,Estonia,EL6,23250,,,58.66667,25.73333,,1863,FALSE,Fell,ok,Estonia,country,TRUE,1174.6896461107203
+23898,Tennasilm,,Official,Y,1872,Estonia,L4,28500,,,58.735278,25.493611,,1872,FALSE,Fell,ok,Estonia,country,TRUE,4772.7128030764725
+2304,Ankober,,Official,Y,1942,"Shewa, Ethiopia",H4,6500,5,,9.53333,39.71667,,1942,FALSE,Fell,ok,Ethiopia,country,TRUE,90149.3931755861
+11465,Gursum,,Official,Y,1981,"Harerge, Ethiopia",H4/5,34650,61,,9.36667,42.41667,,1981,FALSE,Fell,ok,Ethiopia,country,TRUE,187069.5214730166
+11895,Holetta,,Official,Y,1923,"Shewa, Ethiopia",Stone-uncl,1415,,,9.06667,38.41667,,1923,FALSE,Fell,ok,Ethiopia,country,TRUE,189219.28592272912
+16941,Nejo,,Official,Y,1970,"Welega, Ethiopia",L6,2450,50,,9.5,35.33333,,1970,FALSE,Fell,ok,Ethiopia,country,TRUE,78050.33705590264
+24324,Wolamo,,Official,Y,1964,"Shewa, Ethiopia",OC,166.4,33,,9.0,39.0,,1964,FALSE,Fell,ok,Ethiopia,country,TRUE,46619.93845156316
+5064,Bjurböle,,Official,Y,1899,"Uusimaa, Finland",L/LL4,330000,,,60.4,25.8,,1899,FALSE,Fell,ok,Finland,country,TRUE,1900.4640567272104
+11859,Haverö,,Official,Y,1971,"Turku Ja Pori, Finland",Ureilite,1544,51,,60.24556,22.06194,,1971,FALSE,Fell,ok,Finland,country,TRUE,796.5170707439966
+11989,Hvittis,,Official,Y,1901,"Turku Ja Pori, Finland",EL6,14000,,,61.18333,22.68333,,1901,FALSE,Fell,ok,Finland,country,TRUE,7233.2581856949055
+14756,Luotolax,,Official,Y,1813,"Kymi, Finland",Howardite,885,,,61.2,27.7,,1813,FALSE,Fell,ok,Finland,country,TRUE,1817.3124264796281
+23093,St. Michel,,Official,Y,1910,"Mikkeli, Finland",L6,17000,,,61.65,27.2,,1910,FALSE,Fell,ok,Finland,country,TRUE,21171.03209265371
+392,Agen,,Official,Y,1814,"Aquitaine, France",H5,30000,,,44.427176,0.498226,,1814,FALSE,Fell,ok,France,country,TRUE,10964.50587397665
+425,Aire-sur-la-Lys,,Official,Y,1769,"Nord-Pas-de-Calais, France",Unknown,6800,,,50.609061,2.486308,,1769,FALSE,Fell,ok,France,country,TRUE,54864.13819304718
+448,Alais,,Official,Y,1806,"Languedoc-Roussillon, France",CI1,6000,,,44.057056,4.184386,,1806,FALSE,Fell,ok,France,country,TRUE,39973.532239259584
+2301,Angers,,Official,Y,1822,"Pays de la Loire, France",L6,1007,,,47.46667,-0.55,,1822,FALSE,Fell,ok,France,country,TRUE,219687.6956647229
+2320,Apt,,Official,Y,1803,"Provence-Alpes-Cote d'Azur, France",L6,3200,,,43.889642,5.391494,,1803,FALSE,Fell,ok,France,country,TRUE,20225.15012323771
+2345,Asco,,Official,Y,1805,"Corse, France",H6,41,,,42.45,9.03333,,1805,FALSE,Fell,ok,France,country,TRUE,733.9997291421104
+4893,Aubres,,Official,Y,1836,"Rhone-Alpes, France",Aubrite,800,,,44.38333,5.16667,,1836,FALSE,Fell,ok,France,country,TRUE,11598.47208491585
+4900,Aumieres,,Official,Y,1842,"Languedoc-Roussillon, France",L6,2000,,,44.292131,3.223247,,1842,FALSE,Fell,ok,France,country,TRUE,1418.1719545759393
+4903,Ausson,,Official,Y,1858,"Midi-Pyrenees, France",L5,50000,,,43.08333,0.58333,,1858,FALSE,Fell,ok,France,country,TRUE,17392.100615397678
+4942,Barbotan,,Official,Y,1790,"Aquitaine, France",H5,6400,,,43.95,-0.05,,1790,FALSE,Fell,ok,France,country,TRUE,5304.939658094456
+5034,Beuste,,Official,Y,1856,"Aquitaine, France",L5,1820,,,43.21667,-0.23333,,1856,FALSE,Fell,ok,France,country,TRUE,43738.270305623
+5325,Chantonnay,,Official,Y,1812,"Centre, France",L6,31500,,,46.670486,-1.093161,,1812,FALSE,Fell,ok,France,country,TRUE,18837.485738739604
+5329,Charsonville,,Official,Y,1810,"Centre, France",H6,27000,,,47.922661,1.584219,,1810,FALSE,Fell,ok,France,country,TRUE,8577.93334964813
+5331,Chassigny,,Official,Y,1815,"Champagne-Ardenne, France",Martian (chassignite),4000,,,47.71667,5.381389,,1815,FALSE,Fell,ok,France,country,TRUE,6880.463249966398
+5332,Château-Renard,,Official,Y,1841,"Centre, France",L6,30000,,,47.93333,2.91667,,1841,FALSE,Fell,ok,France,country,TRUE,10419.850541555272
+5357,Chitenay,,Official,Y,1978,"Centre, France",L6,4000,56,,47.473114,1.357289,,1978,FALSE,Fell,ok,France,country,TRUE,24135.74755208026
+5383,Clohars,,Official,Y,1822,France,L4,48.6,,,47.89,-4.06,Coordinates approximate,1822,FALSE,Fell,ok,France,country,TRUE,35878.63712887146
+10039,Ensisheim,,Official,Y,1492,"Alsace, France",LL6,127000,,,47.852806,7.376111,,1492,FALSE,Fell,ok,France,country,TRUE,90021.3531684897
+10041,Épinal,,Official,Y,1822,"Lorraine, France",H5,277,,,48.154597,6.588658,,1822,FALSE,Fell,ok,France,country,TRUE,19878.421732771523
+10051,Esnandes,,Official,Y,1837,"Poitou-Charentes, France",L6,1500,,,46.25,-1.1,,1837,FALSE,Fell,ok,France,country,TRUE,66152.19136822884
+10078,Favars,,Official,Y,1844,"Midi-Pyrenees, France",H5,1500,,,44.38333,2.81667,,1844,FALSE,Fell,ok,France,country,TRUE,7015.2064971411855
+10846,Galapian,,Official,Y,1826,"Aquitaine, France",H6,132.7,,,44.3,0.4,,1826,FALSE,Fell,ok,France,country,TRUE,18770.917325032755
+10956,Granes,,Official,Y,1964,"Languedoc-Roussillon, France",L6,9000,,,42.9,2.25,,1964,FALSE,Fell,ok,France,country,TRUE,9757.684394656473
+12202,Jonzac,,Official,Y,1819,"Poitou-Charentes, France",Eucrite-mmict,5000,,,45.43333,-0.45,,1819,FALSE,Fell,ok,France,country,TRUE,14188.595674727138
+12214,Juvinas,,Official,Y,1821,"Rhone-Alpes, France",Eucrite-mmict,91000,,,44.71667,4.3,,1821,FALSE,Fell,ok,France,country,TRUE,15712.417660177145
+12282,Kerilis,,Official,Y,1874,"Bretagne, France",H5,5000,,,48.4,-3.3,,1874,FALSE,Fell,ok,France,country,TRUE,3724.367101141698
+12284,Kernouve,,Official,Y,1869,"Bretagne, France",H6,80000,,,48.11667,-3.08333,,1869,FALSE,Fell,ok,France,country,TRUE,7655.380629568437
+12392,La Bécasse,,Official,Y,1879,"Centre, France",L6,2800,,,47.08333,1.75,,1879,FALSE,Fell,ok,France,country,TRUE,5050.453624483469
+12408,Laborel,,Official,Y,1871,"Rhone-Alpes, France",H5,3833,,,44.28333,5.58333,,1871,FALSE,Fell,ok,France,country,TRUE,1132.9895528051616
+12434,L'Aigle,,Official,Y,1803,"Basse-Normandie, France",L6,37000,,,48.76667,0.63333,,1803,FALSE,Fell,ok,France,country,TRUE,19254.904043997652
+12455,Lancé,,Official,Y,1872,"Centre, France",CO3.5,51700,,,47.7,1.06667,,1872,FALSE,Fell,ok,France,country,TRUE,11520.432738104086
+12456,Lancon,,Official,Y,1897,"Provence-Alpes-Cote d'Azur, France",H6,7000,,,43.75,5.11667,,1897,FALSE,Fell,ok,France,country,TRUE,47685.22071465297
+12748,Le Pressoir,,Official,Y,1845,"Centre, France",H5,3000,,,47.16667,0.43333,,1845,FALSE,Fell,ok,France,country,TRUE,9617.038517108085
+12749,Le Teilleul,,Official,Y,1845,"Basse-Normandie, France",Howardite,780,,,48.53333,-0.86667,,1845,FALSE,Fell,ok,France,country,TRUE,5520.897684239588
+12769,Les Ormes,,Official,Y,1857,"Bourgogne, France",L6,125,,,48.35,3.25,,1857,FALSE,Fell,ok,France,country,TRUE,16261.554008448877
+14724,Lucé,,Official,Y,1768,"Pays de la Loire, France",L6,3500,,,47.85,0.48333,,1768,FALSE,Fell,ok,France,country,TRUE,9193.639426380636
+14757,Luponnas,,Official,Y,1753,"Rhone-Alpes, France",H3-5,14000,,,46.21667,5.0,,1753,FALSE,Fell,ok,France,country,TRUE,21884.97019972515
+15429,Marmande,,Official,Y,1848,"Aquitaine, France",L5,3000,,,44.5,0.15,,1848,FALSE,Fell,ok,France,country,TRUE,35880.097623330264
+15438,Mascombes,,Official,Y,1836,"Limousin, France",L6,1000,,,45.36667,1.86667,,1836,FALSE,Fell,ok,France,country,TRUE,5125.373197377239
+16627,Mezel,,Official,Y,1949,"Auvergne, France",L6,1300,,,45.76667,3.25,,1949,FALSE,Fell,ok,France,country,TRUE,88096.4641329954
+16727,Montferré,,Official,Y,1923,"Languedoc-Roussillon, France",H5,149000,51,,43.39056,1.9625,,1923,FALSE,Fell,ok,France,country,TRUE,30058.416546148088
+16729,Montlivault,,Official,Y,1838,"Centre, France",L6,500,,,47.63333,1.58333,,1838,FALSE,Fell,ok,France,country,TRUE,15705.941092854006
+16747,Mornans,,Official,Y,1875,"Rhone-Alpes, France",H5,1300,,,44.6,5.13333,,1875,FALSE,Fell,ok,France,country,TRUE,5774.504195099284
+16805,Mount Vaisi,,Official,Y,1637,"Provence-Alpes-Cote d'Azur, France",Stone-uncl,17000,,,44.08333,6.86667,,1637,FALSE,Fell,ok,France,country,TRUE,2466.18904991347
+16922,Nassirah,,Official,Y,1936,"New Caledonia, France",H4,347,,,-21.73333,165.9,,1936,FALSE,Fell,ok,France,country,TRUE,3197.0773765261097
+16970,Nicorps,,Official,Y,1750,"Basse-Normandie, France",Stone-uncl,,,,49.03333,-1.43333,,1750,FALSE,Fell,ok,France,country,TRUE,23402.987280924957
+18026,Orgueil,,Official,Y,1864,"Midi-Pyrenees, France",CI1,14000,,,43.88333,1.38333,,1864,FALSE,Fell,ok,France,country,TRUE,44436.99223118808
+18030,Ornans,,Official,Y,1868,"Franche-Comté, France",CO3.4,6000,,,47.11667,6.15,,1868,FALSE,Fell,ok,France,country,TRUE,15161.12584973551
+22363,Quincay,,Official,Y,1851,"Poitou-Charentes, France",L6,65,,,46.6,0.25,,1851,FALSE,Fell,ok,France,country,TRUE,72144.77634547555
+23081,St. Caprais-de-Quinsac,,Official,Y,1883,"Aquitaine, France",L6,360,,,44.75,0.05,,1883,FALSE,Fell,ok,France,country,TRUE,9322.1334102896
+23097,St.-Chinian,,Official,Y,1959,"Languedoc-Roussillon, France",L6,134.3,19,,43.43333,2.95,,1959,FALSE,Fell,ok,France,country,TRUE,8585.474338293056
+23082,St. Christophe-la-Chartreuse,,Official,Y,1841,"Pays de la Loire, France",L6,5500,,,46.95,-1.5,,1841,FALSE,Fell,ok,France,country,TRUE,24446.284798470093
+23087,St. Germain-du-Pinel,,Official,Y,1890,"Bretagne, France",H6,4000,,,48.01667,-1.15,,1890,FALSE,Fell,ok,France,country,TRUE,23264.019913309065
+23092,St. Mesmin,,Official,Y,1866,"Champagne-Ardenne, France",LL6,8300,,,48.45,3.93333,,1866,FALSE,Fell,ok,France,country,TRUE,10303.997290540177
+23101,Saint-Sauveur,,Official,Y,1914,"Midi-Pyrenees, France",EH5,14000,,,43.73333,1.38333,,1914,FALSE,Fell,ok,France,country,TRUE,163807.39012528898
+71138,Saint-Ouen-en-Champagne,,Official,Yp,1799,"Pays de la Loire, France",H5,4600,109,,47.96417,-0.16111,,1799,FALSE,Fell,ok,France,country,TRUE,11306.005000727288
+23099,Ste. Marguerite,,Official,Y,1962,"Nord-Pas-de-Calais, France",H4,4960,24,,50.76667,3.0,,1962,FALSE,Fell,ok,France,country,TRUE,95635.67715289725
+23111,Salles,,Official,Y,1798,"Rhone-Alpes, France",L5,9000,,,46.05,4.63333,,1798,FALSE,Fell,ok,France,country,TRUE,48636.144317495935
+23188,Sauguis,,Official,Y,1868,"Aquitaine, France",L6,4000,,,43.15,-0.85,,1868,FALSE,Fell,ok,France,country,TRUE,8420.924751095907
+23102,Saint-Séverin,,Official,Y,1966,"Poitou-Charentes, France",LL6,271000,40,,45.3,0.23333,,1966,FALSE,Fell,ok,France,country,TRUE,6851.234055337405
+24036,Toulouse,,Official,Y,1812,"Midi-Pyrenees, France",H6,1030,,,43.823815,1.156998,,1812,FALSE,Fell,ok,France,country,TRUE,18454.58703125633
+24191,Vouillé,,Official,Y,1831,"Poitou-Charentes, France",L6,20000,,,46.63333,0.16667,,1831,FALSE,Fell,ok,France,country,TRUE,24156.33492872114
+458,Alby sur Chéran,,Official,Y,2002,"Rhone-Alpes, France",Eucrite-mmict,252,88,,45.818611,6.001111,,2002,FALSE,Fell,ok,France,country,TRUE,68424.84001712824
+58385,Draveil,,Official,Y,2011,"Ile-del-France, France",H5,7500,102,,48.68667,2.42833,,2011,FALSE,Fell,ok,France,country,TRUE,742825.0421975964
+86769,Ménétréol-sur-Sauldre,,Official,Yc,2023,"Centre, France",H5,714,115,,47.43333,2.3,,2023,FALSE,Fell,ok,France,country,TRUE,983.1476769859049
+79565,Saint-Pierre-le-Viger,,Official,Yc,2023,"Seine-Maritime, Normandy, France",L5-6,1200,112,,49.82092,0.8264,,2023,FALSE,Fell,ok,France,country,TRUE,12028.191241509876
+11472,Hainaut,,Official,Y,1934,"Nord-Pas-de-Calais, France or Belgium",H3-6,9000,,,50.31667,3.73333,,1934,FALSE,Fell,ok,France or Belgium,uncertain,TRUE,52755.57862411771
+1,Aachen,,Official,Y,1880,"Nordrhein-Westfalen, Germany",L5,21,78,,50.775,6.08333,,1880,FALSE,Fell,ok,Germany,country,TRUE,365812.7096040086
+4948,Barntrup,,Official,Y,1886,"Nordrhein-Westfalen, Germany",LL4,17,,,52.0,9.1,,1886,FALSE,Fell,ok,Germany,country,TRUE,39140.75191112931
+5134,Breitscheid,,Official,Y,1956,"Hessen, Germany",H5,1500,2,,50.66694,8.18361,,1956,FALSE,Fell,ok,Germany,country,TRUE,39353.99035130984
+5135,Bremervörde,,Official,Y,1855,"Niedersachsen, Germany",H/L3.9,7250,,,53.4,9.1,,1855,FALSE,Fell,ok,Germany,country,TRUE,18584.26640631178
+6603,Darmstadt,,Official,Y,1804,"Hessen, Germany",H5,100,,,49.86667,8.65,,1804,FALSE,Fell,ok,Germany,country,TRUE,241415.39982302705
+7775,Eichstädt,,Official,Y,1785,"Bayern, Germany",H5,3000,,,48.9,11.21667,,1785,FALSE,Fell,ok,Germany,country,TRUE,25413.76470948554
+10049,Erxleben,,Official,Y,1812,"Sachsen-Anhalt, Germany",H6,2250,,,52.21667,11.25,,1812,FALSE,Fell,ok,Germany,country,TRUE,9823.5073846468
+10163,Forsbach,,Official,Y,1900,"Nordrhein-Westfalen, Germany",H6,240,,,50.95,7.31667,,1900,FALSE,Fell,ok,Germany,country,TRUE,71721.3167631411
+11466,Gütersloh,,Official,Y,1851,"Nordrhein-Westfalen, Germany",H3/4,1000,,,51.91667,8.38333,,1851,FALSE,Fell,ok,Germany,country,TRUE,140716.19875376197
+11986,Hungen,,Official,Y,1877,"Hessen, Germany",H6,112,,,50.3,8.91667,,1877,FALSE,Fell,ok,Germany,country,TRUE,70922.78858647552
+11992,Ibbenbüren,,Official,Y,1870,"Nordrhein-Westfalen, Germany",Diogenite,2000,,,52.28333,7.7,,1870,FALSE,Fell,ok,Germany,country,TRUE,73922.29713340235
+12301,Kiel,,Official,Y,1962,"Schleswig-Holstein, Germany",L6,737.6,28,,54.4,10.15,,1962,FALSE,Fell,ok,Germany,country,TRUE,214916.84478888367
+12332,Klein-Wenden,,Official,Y,1843,"Thuringen, Germany",H6,3250,,,51.6,10.8,,1843,FALSE,Fell,ok,Germany,country,TRUE,15720.456574013482
+12353,Krähenberg,,Official,Y,1869,"Rheinland-Pfalz, Germany",LL5,16500,,,49.32694,7.46472,,1869,FALSE,Fell,ok,Germany,country,TRUE,42863.43901435744
+14655,Linum,,Official,Y,1854,"Brandenburg, Germany",L6,1862,,,52.75,12.9,,1854,FALSE,Fell,ok,Germany,country,TRUE,4373.916003781267
+15443,Mässing,,Official,Y,1803,"Bayern, Germany",Howardite,1600,,,48.13333,12.61667,,1803,FALSE,Fell,ok,Germany,country,TRUE,36806.05151143331
+15485,Menow,,Official,Y,1862,"Brandenburg, Germany",H4,10500,,,53.18333,13.15,,1862,FALSE,Fell,ok,Germany,country,TRUE,5413.082809372417
+16626,Meuselbach,,Official,Y,1897,"Thuringen, Germany",L6,870,,,50.58333,11.1,,1897,FALSE,Fell,ok,Germany,country,TRUE,22014.028763658003
+17988,Oesede,,Official,Y,1927,"Niedersachsen, Germany",H5,1400,,,52.28333,8.05,,1927,FALSE,Fell,ok,Germany,country,TRUE,218170.9968377089
+18009,Oldenburg (1930),,Official,Y,1930,"Niedersachsen, Germany",L6,16570,,,52.95,8.16667,,1930,FALSE,Fell,ok,Germany,country,TRUE,16488.809056304653
+18033,Ortenau,,Official,Y,1671,"Baden-Wurttemberg, Germany",Stone-uncl,4500,,,48.5,8.0,,1671,FALSE,Fell,ok,Germany,country,TRUE,109649.31986272751
+18181,Peckelsheim,,Official,Y,1953,"Nordrhein-Westfalen, Germany",Diogenite-pm,117.8,46,,51.66667,9.25,,1953,FALSE,Fell,ok,Germany,country,TRUE,20640.033664271054
+18853,Pohlitz,,Official,Y,1819,"Sachsen-Anhalt, Germany",L5,3000,,,50.93333,12.13333,,1819,FALSE,Fell,ok,Germany,country,TRUE,96987.4903822609
+22386,Ramsdorf,,Official,Y,1958,"Nordrhein-Westfalen, Germany",L6,4682,13,,51.88333,6.93333,,1958,FALSE,Fell,ok,Germany,country,TRUE,68687.54253663956
+22642,Rodach,,Official,Y,1775,"Bayern, Germany",Stone-uncl,2900,,,50.35,10.8,,1775,FALSE,Fell,ok,Germany,country,TRUE,21995.34136101958
+23114,Salzwedel,,Official,Y,1985,"Sachsen-Anhalt, Germany",LL5,43,64,,52.75,11.05,,1985,FALSE,Fell,ok,Germany,country,TRUE,6356.604304713067
+23460,Schönenberg,,Official,Y,1846,"Bayern, Germany",L6,8000,,,48.35,10.4,,1846,FALSE,Fell,ok,Germany,country,TRUE,43557.051403850215
+23603,Simmern,,Official,Y,1920,"Rheinland-Pfalz, Germany",H5,1222,,,49.98333,7.53333,,1920,FALSE,Fell,ok,Germany,country,TRUE,25009.218716225456
+23726,Stolzenau,,Official,Y,1647,"Niedersachsen, Germany",Stone-uncl,,,,52.53333,9.05,,1647,FALSE,Fell,ok,Germany,country,TRUE,22631.66541362342
+24042,Trebbin,,Official,Y,1988,"Brandenburg, Germany",LL6,1250,67,,52.21667,13.16667,,1988,FALSE,Fell,ok,Germany,country,TRUE,13374.70041330433
+24050,Treysa,,Official,Y,1916,"Hessen, Germany","Iron, IIIAB-an",63000,,,50.91667,9.18333,,1916,FALSE,Fell,ok,Germany,country,TRUE,35065.07034402778
+58083,Braunschweig,,Official,Y,2013,"Niedersachsen, Germany",L6,1300,102,,52.2258,10.51988,,2013,FALSE,Fell,ok,Germany,country,TRUE,288051.66873141826
+81066,Elmshorn,,Official,Yc,2023,"Schleswig-Holstein, Germany",H3-6,4277,112,,53.7653,9.63452,,2023,FALSE,Fell,ok,Germany,country,TRUE,104802.49418125648
+71098,Flensburg,,Official,Yc,2019,"Schleswig-Holstein, Germany",C1-ung,24.5,109,,54.76146,9.37892,,2019,FALSE,Fell,ok,Germany,country,TRUE,103827.2216146807
+16950,Neuschwanstein,,Official,Y,2002,"Bayern, Germany",EL6,6189,87,,47.525,10.80833,,2002,FALSE,Fell,ok,Germany,country,TRUE,10296.39558097054
+68656,Renchen,,Official,Yc,2018,"Baden-Wurttemberg, Germany",L5-6,999,107,,48.58833,8.0,,2018,FALSE,Fell,ok,Germany,country,TRUE,71674.77573647477
+81447,Ribbeck,,Official,Yc,2024,"Brandenburg, Germany",Aubrite,1800,113,,52.62083,12.76111,,2024,FALSE,Fell,ok,Germany,country,TRUE,5458.815357904365
+63192,Stubenberg,,Official,Yc,2016,"Bayern, Germany",LL6,1473,105,,48.295,13.11667,,2016,FALSE,Fell,ok,Germany,country,TRUE,31977.69310934091
+4976,Bawku,,Official,Y,1989,"Upper East, Ghana",LL5,1557,75,,11.08333,-0.18333,,1989,FALSE,Fell,ok,Ghana,country,TRUE,164099.89800859566
+23501,Seres,,Official,Y,1818,"Macedonia, Greece",H4,8500,,,41.05,23.56667,,1818,FALSE,Fell,ok,Greece,country,TRUE,71755.08430630411
+12218,Kaba,,Official,Y,1857,"Hajdu-Bihar, Hungary",CV3,3000,,,47.35,21.3,,1857,FALSE,Fell,ok,Hungary,country,TRUE,19468.250835995306
+12325,Kisvarsány,,Official,Y,1914,"Szabolcs-Szatmar-Bereg, Hungary",L6,1550,,,48.16667,22.30833,,1914,FALSE,Fell,ok,Hungary,country,TRUE,21698.800697936833
+16636,Mike,,Official,Y,1944,"Somogy, Hungary",L6,224.2,,,46.23333,17.53333,,1944,FALSE,Fell,ok,Hungary,country,TRUE,7366.799649917728
+17970,Nyirábrany,,Official,Y,1914,"Hajdu-Bihar, Hungary",LL5,1100,,,47.55,22.025,,1914,FALSE,Fell,ok,Hungary,country,TRUE,14432.698628242852
+17990,Ofehértó,,Official,Y,1900,"Szabolcs-Szatmar-Bereg, Hungary",L6,3750,,,47.88333,22.03333,,1900,FALSE,Fell,ok,Hungary,country,TRUE,18607.142551724177
+427,Akbarpur,,Official,Y,1838,"Uttar Pradesh, India",H4,1800,,,29.71667,77.95,,1838,FALSE,Fell,ok,India,country,TRUE,298123.04291195725
+2290,Ambapur Nagla,,Official,Y,1895,"Uttar Pradesh, India",H5,6400,,,27.66667,78.25,,1895,FALSE,Fell,ok,India,country,TRUE,180338.31677728728
+2294,Andhara,,Official,Y,1880,"Bihar, India",Stone-uncl,2700,,,26.58333,85.56667,,1880,FALSE,Fell,ok,India,country,TRUE,985794.7891692797
+2298,Andura,,Official,Y,1939,"Maharashtra, India",H6,17900,,,20.88333,76.86667,,1939,FALSE,Fell,ok,India,country,TRUE,68362.08579601094
+4883,Atarra,,Official,Y,1920,"Uttar Pradesh, India",L4,1280,,,25.25417,80.625,,1920,FALSE,Fell,ok,India,country,TRUE,202635.7466385524
+4922,Bahjoi,,Official,Y,1934,"Uttar Pradesh, India","Iron, IAB-sLL",10322,,,28.48333,78.5,,1934,FALSE,Fell,ok,India,country,TRUE,336964.140786719
+4936,Bansur,,Official,Y,1892,"Rajasthan, India",L6,15000,,,27.7,76.33333,,1892,FALSE,Fell,ok,India,country,TRUE,179849.60863030277
+4937,Banswal,,Official,Y,1913,"Uttar Pradesh, India",L5,14,,,30.4,78.2,,1913,FALSE,Fell,ok,India,country,TRUE,32814.38338169687
+4949,Baroti,,Official,Y,1910,"Himachal Pradesh, India",L6,4500,,,31.61667,76.8,,1910,FALSE,Fell,ok,India,country,TRUE,163161.79118665264
+5011,Benares (a),,Official,Y,1798,"Uttar Pradesh, India",LL4,3700,,,25.36667,82.91667,,1798,FALSE,Fell,ok,India,country,TRUE,1907436.2031532214
+5037,Bhagur,,Official,Y,1877,"Maharashtra, India",L6,18,,,20.88333,74.83333,,1877,FALSE,Fell,ok,India,country,TRUE,682257.9089785924
+5039,Bherai,,Official,Y,1893,"Gujarat, India",L6,100,,,20.83333,71.46667,,1893,FALSE,Fell,ok,India,country,TRUE,46614.56835267104
+5041,Bholghati,,Official,Y,1905,"Orissa, India",Howardite,2500,,,22.08333,86.9,,1905,FALSE,Fell,ok,India,country,TRUE,107737.20575833574
+5060,Bishunpur,,Official,Y,1895,"Uttar Pradesh, India",LL3.15,1039,,,25.38333,82.6,,1895,FALSE,Fell,ok,India,country,TRUE,618979.888423722
+5111,Bori,,Official,Y,1894,"Madhya Pradesh, India",L6,8600,,,21.95,78.03333,,1894,FALSE,Fell,ok,India,country,TRUE,59197.03668518276
+5181,Bustee,,Official,Y,1852,"Uttar Pradesh, India",Aubrite,1500,,,26.78333,82.83333,,1852,FALSE,Fell,ok,India,country,TRUE,491337.2293596792
+5183,Butsura,,Official,Y,1861,"Bihar, India",H6,29000,,,27.08333,84.08333,,1861,FALSE,Fell,ok,India,country,TRUE,254859.97628186687
+5314,Chail,,Official,Y,1814,"Uttar Pradesh, India",H6,0.5,,,25.36667,81.66667,,1814,FALSE,Fell,ok,India,country,TRUE,336280.85675975936
+5315,Chainpur,,Official,Y,1907,"Uttar Pradesh, India",LL3.4,8200,,,25.85,83.48333,,1907,FALSE,Fell,ok,India,country,TRUE,489185.33213168517
+5320,Chandakapur,,Official,Y,1838,"Maharashtra, India",L5,8800,,,20.26667,76.01667,,1838,FALSE,Fell,ok,India,country,TRUE,114380.39207492456
+5321,Chandpur,,Official,Y,1885,"Uttar Pradesh, India",L6,1100,,,27.28333,79.05,,1885,FALSE,Fell,ok,India,country,TRUE,546955.7212793204
+5330,Charwallas,,Official,Y,1834,"Haryana, India",H6,12000,,,29.48333,75.5,,1834,FALSE,Fell,ok,India,country,TRUE,213563.9515922969
+5344,Chetrinahatti,,Official,Y,1880,"Karnataka, India",Stone-uncl,72,,,14.5,76.5,,1880,FALSE,Fell,ok,India,country,TRUE,60268.081268047696
+5465,Cranganore,,Official,Y,1917,"Kerala, India",L6,1460,,,10.2,76.26667,,1917,FALSE,Fell,ok,India,country,TRUE,843717.7570280749
+5511,Dandapur,,Official,Y,1878,"Uttar Pradesh, India",L6,5650,,,26.91667,83.96667,,1878,FALSE,Fell,ok,India,country,TRUE,629452.6427633857
+6642,Delhi,,Official,Y,1897,"Delhi, India",L5,0.8,,,28.56667,77.25,,1897,FALSE,Fell,ok,India,country,TRUE,6942747.201145124
+6693,Desuri,,Official,Y,1962,"Rajasthan, India",H6,25400,29,,25.73333,73.61667,,1962,FALSE,Fell,ok,India,country,TRUE,66208.88571949265
+6696,Devri-Khera,,Official,Y,1994,"Madhya Pradesh, India",L6,1140,85,,24.225,76.525,,1994,FALSE,Fell,ok,India,country,TRUE,57930.644817049724
+6698,Dhajala,,Official,Y,1976,"Gujarat, India",H3.8,45000,55,,22.37778,71.42722,,1976,FALSE,Fell,ok,India,country,TRUE,65147.587220488786
+6699,Dharwar,,Official,Y,1848,"Karnataka, India",OC,1800,,,14.88333,75.6,,1848,FALSE,Fell,ok,India,country,TRUE,88968.86775777042
+7640,Dhurmsala,,Official,Y,1860,"Himachal Pradesh, India",LL6,32000,,,32.23333,76.46667,,1860,FALSE,Fell,ok,India,country,TRUE,27698.390411875505
+7707,Donga Kohrod,,Official,Y,1899,"Madhya Pradesh, India",H6,230,,,21.86667,82.45,,1899,FALSE,Fell,ok,India,country,TRUE,152681.8160551046
+7750,Durala,,Official,Y,1815,"Punjab, India",L6,13200,,,30.3,76.63333,,1815,FALSE,Fell,ok,India,country,TRUE,80599.63538512446
+7757,Dyalpur,,Official,Y,1872,"Uttar Pradesh, India",Ureilite,300,,,26.25,82.0,,1872,FALSE,Fell,ok,India,country,TRUE,716192.0555215103
+7777,Ekh Khera,,Official,Y,1916,"Uttar Pradesh, India",H6,840,,,28.26667,78.78333,,1916,FALSE,Fell,ok,India,country,TRUE,326736.6417381049
+10042,Erakot,,Official,Y,1940,"Madhya Pradesh, India",CM2,113,,,19.03333,81.89167,,1940,FALSE,Fell,ok,India,country,TRUE,86286.94976786002
+10839,Futtehpur,,Official,Y,1822,"Uttar Pradesh, India",L6,4000,,,25.95,80.81667,,1822,FALSE,Fell,ok,India,country,TRUE,663957.5416625906
+11448,Gujargaon,,Official,Y,1982,"Madhya Pradesh, India",H5,2449,63,,22.98333,76.05,,1982,FALSE,Fell,ok,India,country,TRUE,458564.02243577
+11464,Gurram Konda,,Official,Y,1814,"Andhra Pradesh, India",L6,28,,,13.78333,78.56667,,1814,FALSE,Fell,ok,India,country,TRUE,62123.69253542647
+11824,Haraiya,,Official,Y,1878,"Uttar Pradesh, India",Eucrite-mmict,1000,,,26.8,82.53333,,1878,FALSE,Fell,ok,India,country,TRUE,345109.5815610953
+11829,Haripura,,Official,Y,1921,"Rajasthan, India",CM2,315,,,28.38333,75.78333,,1921,FALSE,Fell,ok,India,country,TRUE,124792.26814305689
+12069,Jalandhar,,Official,Y,1621,"Punjab, India",Iron,1967,,,31.0,75.0,,1621,FALSE,Fell,ok,India,country,TRUE,159429.97775519206
+12072,Jamkheir,,Official,Y,1866,"Maharashtra, India",H6,22,,,18.75,75.33333,,1866,FALSE,Fell,ok,India,country,TRUE,91236.64670732438
+12207,Judesegeri,,Official,Y,1876,"Karnataka, India",H6,680,,,12.85,76.8,,1876,FALSE,Fell,ok,India,country,TRUE,82217.64161455497
+12221,Kadonah,,Official,Y,1822,"Uttar Pradesh, India",H6,89,,,27.08333,78.33333,,1822,FALSE,Fell,ok,India,country,TRUE,923047.4093142283
+12222,Kaee,,Official,Y,1838,"Uttar Pradesh, India",H5,230,,,27.25,79.96667,,1838,FALSE,Fell,ok,India,country,TRUE,272223.870226245
+12230,Kakangari,,Official,Y,1890,"Tamil Nadu, India",K3,350,,,12.38333,78.51667,,1890,FALSE,Fell,ok,India,country,TRUE,195813.3380331915
+12236,Kalumbi,,Official,Y,1879,"Maharashtra, India",L6,4500,,,17.83333,73.98333,,1879,FALSE,Fell,ok,India,country,TRUE,125310.07611746149
+12238,Kamalpur,,Official,Y,1942,"Uttar Pradesh, India",L6,2770,,,26.03333,81.46667,,1942,FALSE,Fell,ok,India,country,TRUE,314680.9390446067
+12241,Kamsagar,,Official,Y,1902,"Karnataka, India",L6,1293,,,14.18333,75.8,,1902,FALSE,Fell,ok,India,country,TRUE,106526.23180957972
+12246,Kangra Valley,,Official,Y,1897,"Himachal Pradesh, India",H5,400,,,32.08333,76.3,,1897,FALSE,Fell,ok,India,country,TRUE,184746.3544456666
+12289,Khanpur,,Official,Y,1932,"Uttar Pradesh, India",LL5,3698,,,25.55,83.11667,,1932,FALSE,Fell,ok,India,country,TRUE,407509.15396801056
+12294,Kheragur,,Official,Y,1860,"Uttar Pradesh, India",L6,450,,,26.95,77.88333,,1860,FALSE,Fell,ok,India,country,TRUE,311585.94071511505
+12296,Khetri,,Official,Y,1867,"Rajasthan, India",H6,100,,,28.01667,75.81667,,1867,FALSE,Fell,ok,India,country,TRUE,167061.73833523272
+12298,Khohar,,Official,Y,1910,"Madhya Pradesh, India",L3.6,9700,,,25.1,81.53333,,1910,FALSE,Fell,ok,India,country,TRUE,157012.42585208893
+12382,Kusiali,,Official,Y,1860,"Uttar Pradesh, India",L6,5,,,29.68333,78.38333,,1860,FALSE,Fell,ok,India,country,TRUE,307513.7354273251
+12384,Kuttippuram,,Official,Y,1914,"Kerala, India",L6,45000,,,10.83333,76.03333,,1914,FALSE,Fell,ok,India,country,TRUE,734739.4093836376
+12433,Lahrauli,,Official,Y,1955,"Uttar Pradesh, India",Ureilite,900,58,,26.78333,82.71667,,1955,FALSE,Fell,ok,India,country,TRUE,681396.8951240875
+12435,Lakangaon,,Official,Y,1910,"Madhya Pradesh, India",Eucrite-mmict,212.5,,,21.86667,76.03333,,1910,FALSE,Fell,ok,India,country,TRUE,118358.5720987615
+12451,Lalitpur,,Official,Y,1887,"Uttar Pradesh, India",L6,372,,,24.45,78.56667,,1887,FALSE,Fell,ok,India,country,TRUE,71286.78822845832
+14678,Lohawat,,Official,Y,1994,"Rajasthan, India",Howardite,40000,85,,26.96556,72.62667,,1994,FALSE,Fell,ok,India,country,TRUE,49827.222598374785
+14721,Lua,,Official,Y,1926,"Rajasthan, India",L5,9241,,,24.95,75.15,,1926,FALSE,Fell,ok,India,country,TRUE,58628.573550992754
+15379,Madhipura,,Official,Y,1950,"Bihar, India",L,1000,,,25.91667,86.36667,,1950,FALSE,Fell,ok,India,country,TRUE,415697.5210989506
+15402,Manbhoom,,Official,Y,1863,"West Bengal, India",LL6,1700,,,23.05,86.7,,1863,FALSE,Fell,ok,India,country,TRUE,165793.70232698502
+15403,Manegaon,,Official,Y,1843,"Maharashtra, India",Diogenite,50,,,20.96667,76.1,,1843,FALSE,Fell,ok,India,country,TRUE,108104.37208214171
+15469,Meerut,,Official,Y,1861,"Uttar Pradesh, India",H5,22,,,29.01667,77.8,,1861,FALSE,Fell,ok,India,country,TRUE,1116142.2223513743
+15492,Merua,,Official,Y,1920,"Uttar Pradesh, India",H5,71400,,,25.48333,81.98333,,1920,FALSE,Fell,ok,India,country,TRUE,650366.9088642594
+16629,Mhow,,Official,Y,1827,"Uttar Pradesh, India",L6,350,,,25.9,83.61667,,1827,FALSE,Fell,ok,India,country,TRUE,813459.8594377409
+16701,Mirzapur,,Official,Y,1910,"Uttar Pradesh, India",L5,8510,,,25.68333,83.25,,1910,FALSE,Fell,ok,India,country,TRUE,395285.2156613988
+16740,Moradabad,,Official,Y,1808,"Uttar Pradesh, India",L6,70,,,28.78333,78.83333,,1808,FALSE,Fell,ok,India,country,TRUE,1322906.4753913642
+16759,Moti-ka-nagla,,Official,Y,1868,"Rajasthan, India",H6,1500,,,26.83333,77.33333,,1868,FALSE,Fell,ok,India,country,TRUE,161193.27250016466
+16841,Muddoor,,Official,Y,1865,"Karnataka, India",L5,4400,,,12.63333,77.01667,,1865,FALSE,Fell,ok,India,country,TRUE,220927.47391790702
+16885,Muzaffarpur,,Official,Y,1964,"Bihar, India","Iron, IAB-sHL",1245,32,,26.13333,85.53333,,1964,FALSE,Fell,ok,India,country,TRUE,488877.5519519775
+16887,Myhee Caunta,,Official,Y,1842,"Gujarat, India",OC,,,,23.05,72.63333,,1842,FALSE,Fell,ok,India,country,TRUE,6509258.226789902
+16892,Nagaria,,Official,Y,1875,"Uttar Pradesh, India",Eucrite-cm,20,,,26.98333,78.21667,,1875,FALSE,Fell,ok,India,country,TRUE,294103.2919765082
+16902,Nammianthal,,Official,Y,1886,"Tamil Nadu, India",H5,4500,,,12.28333,79.2,,1886,FALSE,Fell,ok,India,country,TRUE,152453.4422598455
+16908,Naoki,,Official,Y,1928,"Maharashtra, India",H6,17000,,,19.25,77.0,,1928,FALSE,Fell,ok,India,country,TRUE,143144.34615743704
+16927,Nawapali,,Official,Y,1890,"Orissa, India",CM2,105,,,21.25,83.66667,,1890,FALSE,Fell,ok,India,country,TRUE,240452.84158897484
+16935,Nedagolla,,Official,Y,1870,"Andhra Pradesh, India","Iron, ungrouped",4500,,,18.68333,83.48333,,1870,FALSE,Fell,ok,India,country,TRUE,175406.3751760119
+18108,Parnallee,,Official,Y,1857,"Tamil Nadu, India",LL3.6,77600,,,9.23333,78.35,,1857,FALSE,Fell,ok,India,country,TRUE,47712.91461801954
+18109,Parsa,,Official,Y,1942,"Bihar, India",EH3,800,56,,26.2,85.4,,1942,FALSE,Fell,ok,India,country,TRUE,1124383.1301522823
+18112,Patora,,Official,Y,1969,"Madhya Pradesh, India",H6,4375,52,,20.93694,82.05,,1969,FALSE,Fell,ok,India,country,TRUE,105285.48012783422
+18831,Piplia Kalan,,Official,Y,1996,"Rajasthan, India",Eucrite-mmict,42000,81,,26.03472,73.94167,,1996,FALSE,Fell,ok,India,country,TRUE,80393.52302234907
+18835,Pirthalla,,Official,Y,1884,"Haryana, India",H6,1161,,,29.58333,76.0,,1884,FALSE,Fell,ok,India,country,TRUE,132863.04007766754
+18858,Pokhra,,Official,Y,1866,"Uttar Pradesh, India",H5,350,,,26.71667,82.66667,,1866,FALSE,Fell,ok,India,country,TRUE,528279.0666880049
+18899,Pulsora,,Official,Y,1863,"Madhya Pradesh, India",H5,560,,,23.36667,75.18333,,1863,FALSE,Fell,ok,India,country,TRUE,96404.58827633336
+18902,Punganaru,,Official,Y,1811,"Andhra Pradesh, India",Stone-uncl,100,,,13.33333,78.95,,1811,FALSE,Fell,ok,India,country,TRUE,84776.46016961447
+22371,Raghunathpura,,Official,Y,1986,"Rajasthan, India","Iron, IIAB",10200,69,,27.72528,76.465,,1986,FALSE,Fell,ok,India,country,TRUE,129152.16059718678
+22384,Ramnagar,,Official,Y,1940,"Uttar Pradesh, India",L6,3766,,,26.45,82.9,,1940,FALSE,Fell,ok,India,country,TRUE,398087.83045540616
+22385,Rampurhat,,Official,Y,1916,"West Bengal, India",LL,100,,,24.16667,87.76667,,1916,FALSE,Fell,ok,India,country,TRUE,351856.0074295333
+22387,Ranchapur,,Official,Y,1917,"Bihar, India",H4,290.4,,,23.98333,87.08333,,1917,FALSE,Fell,ok,India,country,TRUE,114391.53715630145
+22392,Rangala,,Official,Y,1937,"Rajasthan, India",L6,3224.5,,,25.38333,72.01667,,1937,FALSE,Fell,ok,India,country,TRUE,47601.851060508634
+22593,Rewari,,Official,Y,1929,"Haryana, India",L6,3332,57,,28.2,76.66667,,1929,FALSE,Fell,ok,India,country,TRUE,352366.5842217019
+22792,Sabetmahet,,Official,Y,1855,"Uttar Pradesh, India",H5,1250,,,27.43333,82.08333,,1855,FALSE,Fell,ok,India,country,TRUE,359405.0873064314
+22793,Sabrum,,Official,Y,1999,"Tripura, India",LL6,478,84,,23.08333,91.66667,,1999,FALSE,Fell,ok,India,country,TRUE,105769.96702483184
+23115,Samelia,,Official,Y,1921,"Rajasthan, India","Iron, IIIAB",2462,,,25.66667,74.86667,,1921,FALSE,Fell,ok,India,country,TRUE,106230.00596115977
+23476,Segowlie,,Official,Y,1853,"Bihar, India",LL6,6930,,,26.75,84.78333,,1853,FALSE,Fell,ok,India,country,TRUE,509732.286150715
+23487,Semarkona,,Official,Y,1940,"Madhya Pradesh, India",LL3.00,691,,,22.25,79.0,,1940,FALSE,Fell,ok,India,country,TRUE,87484.67274407932
+23500,Seoni,,Official,Y,1966,"Maharashtra, India",H6,20000,52,,21.68389,79.50083,,1966,FALSE,Fell,ok,India,country,TRUE,55225.85673533343
+23521,Shalka,,Official,Y,1850,"West Bengal, India",Diogenite,4000,,,23.1,87.3,,1850,FALSE,Fell,ok,India,country,TRUE,220242.0210797267
+23530,Shergotty,,Official,Y,1865,"Bihar, India",Martian (shergottite),5000,,,24.55,84.83333,,1865,FALSE,Fell,ok,India,country,TRUE,428148.6290052888
+23534,Shikarpur,,Official,Y,1921,"Bihar, India",L6,3679.7,,,25.85,87.5775,,1921,FALSE,Fell,ok,India,country,TRUE,545840.4113111946
+23583,Shupiyan,,Official,Y,1912,"Jammu & Kashmir, India",H6,5000,,,33.71667,74.83333,,1912,FALSE,Fell,ok,India,country,TRUE,338148.6941559898
+23616,Sitathali,,Official,Y,1875,"Madhya Pradesh, India",H5,1600,,,20.91667,82.58333,,1875,FALSE,Fell,ok,India,country,TRUE,112608.79515981094
+23660,Soheria,,Official,Y,1960,"Bihar, India",OC,72.9,,,27.13333,84.06667,,1960,FALSE,Fell,ok,India,country,TRUE,242485.08270500094
+23741,Sultanpur,,Official,Y,1916,"Uttar Pradesh, India",L/LL6,1710.5,,,25.93333,84.28333,,1916,FALSE,Fell,ok,India,country,TRUE,445857.12914578454
+23760,Supuhee,,Official,Y,1865,"Uttar Pradesh, India",H6,7235,,,26.71667,84.21667,,1865,FALSE,Fell,ok,India,country,TRUE,672345.9635480023
+24009,Tirupati,,Official,Y,1934,"Andhra Pradesh, India",H6,230,,,13.63333,79.41667,,1934,FALSE,Fell,ok,India,country,TRUE,544361.1059362956
+24026,Tonk,,Official,Y,1911,"Rajasthan, India",CI1,7.7,,,24.65,76.86667,,1911,FALSE,Fell,ok,India,country,TRUE,105878.21365326493
+24104,Udipi,,Official,Y,1866,"Karnataka, India",H5,3600,,,13.48333,74.78333,,1866,FALSE,Fell,ok,India,country,TRUE,124607.10636295934
+24112,Umbala,,Official,Y,1822,"Punjab, India",LL5,100,,,30.33333,76.33333,,1822,FALSE,Fell,ok,India,country,TRUE,602142.1787595148
+24144,Valdavur,,Official,Y,1944,"Pondicherry, India",H6,2799,,,11.98333,79.75,,1944,FALSE,Fell,ok,India,country,TRUE,1102698.7403155498
+24187,Vishnupur,,Official,Y,1906,"West Bengal, India",LL4-6,2437,,,23.1,87.43333,,1906,FALSE,Fell,ok,India,country,TRUE,189169.99879953178
+24188,Vissannapeta,,Official,Y,1997,"Andhra Pradesh, India",Eucrite-cm,1303.8,84,,16.83333,80.75,,1997,FALSE,Fell,ok,India,country,TRUE,75452.56438206523
+30358,Yatoor,,Official,Y,1852,"Andhra Pradesh, India",H5,13600,,,14.3,79.76667,,1852,FALSE,Fell,ok,India,country,TRUE,62103.56982760027
+36591,Bhawad,,Official,Y,2002,"Rajasthan, India",LL6,678,91,,26.50833,73.11528,,2002,FALSE,Fell,ok,India,country,TRUE,46356.05033731192
+6664,Dergaon,,Official,Y,2001,"Assam, India",H5,12500,85,,26.68333,93.86667,,2001,FALSE,Fell,ok,India,country,TRUE,110222.95435201914
+6694,Devgaon,,Official,Y,2001,"Madhya Pradesh, India",H3.8,12000,88,,19.0,81.0,,2001,FALSE,Fell,ok,India,country,TRUE,42620.08366636902
+69309,Jalangi,,Official,Yc,2012,"West Bengal, India",L5/6,1937,108,,24.09861,88.69111,,2012,FALSE,Fell,ok,India,country,TRUE,308143.5895956469
+47362,Jodiya,,Official,Y,2006,"Gujarat, India",L5,100,94,,22.68,70.31333,,2006,FALSE,Fell,ok,India,country,TRUE,39662.755750799515
+63102,Kamargaon,,Official,Yc,2015,"Assam, India",L6,12095,105,,26.6325,93.76986,,2015,FALSE,Fell,ok,India,country,TRUE,167844.3197884959
+47357,Kaprada,,Official,Y,2004,"Gujarat, India",L5/6,1600,94,,20.33916,73.22329,,2004,FALSE,Fell,ok,India,country,TRUE,134353.85049447237
+68598,Karimati,,Official,Yc,2009,"Uttar Pradesh, India",L5,930,107,,25.9,80.17528,,2009,FALSE,Fell,ok,India,country,TRUE,302860.37530550745
+30740,Kasauli,,Official,Y,2003,"Uttar Pradesh, India",H4,16820,89,,29.58333,77.58333,,2003,FALSE,Fell,ok,India,country,TRUE,297600.2088270399
+58500,Katol,,Official,Y,2012,"Maharashtra, India",L6,13000,102,,21.26395,78.59142,,2012,FALSE,Fell,ok,India,country,TRUE,134571.83914967775
+47351,Kavarpura,,Official,Y,2006,"Rajasthan, India","Iron, IIE-an",6800,94,,25.14333,75.81333,,2006,FALSE,Fell,ok,India,country,TRUE,1232312.22872991
+12276,Kendrapara,,Official,Y,2003,"Orissa, India",H4-5,6669.2,88,,20.4625,86.70278,,2003,FALSE,Fell,ok,India,country,TRUE,154788.7484720963
+86977,Khalwat Nimgaon,,Official,Yc,2025,"Maharashtra, India",L5,380,115,,19.10367,76.07867,,2025,FALSE,Fell,ok,India,country,TRUE,51998.08265639685
+81067,Kopargaon,,Official,Yc,2023,"Maharashtra, India",LL5,1000,112,,19.87458,74.56258,,2023,FALSE,Fell,ok,India,country,TRUE,163535.7999428893
+72349,Mahadeva,,Official,Yc,2019,"Bihar, India",H5,15000,109,,26.4823,86.5981,,2019,FALSE,Fell,ok,India,country,TRUE,246123.6095984415
+47361,Mahadevpur,,Official,Y,2007,"Arunachal Pradesh, India",H4/5,70500,94,,27.66667,95.78333,,2007,FALSE,Fell,ok,India,country,TRUE,101360.36385519191
+66795,Mukundpura,,Official,Yc,2017,"Rajasthan, India",CM2,2000,107,,26.88125,75.66492,,2017,FALSE,Fell,ok,India,country,TRUE,1045117.4014027382
+69174,Natun Balijan,,Official,Yc,2017,"Assam, India",L4,3014,108,,27.856,95.878,,2017,FALSE,Fell,ok,India,country,TRUE,37484.54226625904
+80483,Rantila,,Official,Yc,2022,"Gujarat, India",Aubrite,200,112,,24.24056,71.77917,,2022,FALSE,Fell,ok,India,country,TRUE,132497.7015735668
+48951,Sulagiri,,Official,Y,2008,"Tamil Nadu, India",LL6,110000,96,,12.66667,78.03333,,2008,FALSE,Fell,ok,India,country,TRUE,89663.45310787194
+4935,Bandong,,Official,Y,1871,"Jawa Barat, Indonesia",LL6,11500,,,-6.91667,107.6,,1871,FALSE,Fell,ok,Indonesia,country,TRUE,5391484.514389845
+4938,Banten,,Official,Y,1933,"Jawa Barat, Indonesia",CM2,629,57,,-6.33333,106.0,,1933,FALSE,Fell,ok,Indonesia,country,TRUE,346259.64900299045
+5364,Cilimus,,Official,Y,1979,"Jawa Barat, Indonesia",L5,1600,57,,-6.95,108.1,,1979,FALSE,Fell,ok,Indonesia,country,TRUE,152437.36012243657
+7652,Djati-Pengilon,,Official,Y,1884,"Jawa Timur, Indonesia",H6,166000,,,-7.5,111.5,,1884,FALSE,Fell,ok,Indonesia,country,TRUE,364586.2104634623
+10924,Glanggang,,Official,Y,1939,"Jawa Barat, Indonesia",H5-6,1303,60,,-7.25,107.7,,1939,FALSE,Fell,ok,Indonesia,country,TRUE,104896.4500215139
+12209,Jumapalo,,Official,Y,1984,"Jawa Timur, Indonesia",L6,32490,69,,-7.71667,111.2,,1984,FALSE,Fell,ok,Indonesia,country,TRUE,215773.51103601104
+12245,Kangean,,Official,Y,1908,"Jawa Timur, Indonesia",H5,1630,54,,-7.0,115.5,,1908,FALSE,Fell,ok,Indonesia,country,TRUE,3637.9391884964707
+12270,Kediri,,Official,Y,1940,"Jawa Timur, Indonesia",L4,3300,53,,-7.75,112.01667,,1940,FALSE,Fell,ok,Indonesia,country,TRUE,736069.2373064049
+15380,Madiun,,Official,Y,1935,"Jawa Timur, Indonesia",L6,400,59,,-7.75,111.53333,,1935,FALSE,Fell,ok,Indonesia,country,TRUE,411915.40795783396
+15470,Meester-Cornelis,,Official,Y,1915,"Jakarta Raya, Indonesia",H5,24750,,,-6.23333,106.88333,,1915,FALSE,Fell,ok,Indonesia,country,TRUE,6808596.854597304
+16966,Ngawi,,Official,Y,1883,"Jawa Timur, Indonesia",LL3.6,1393,,,-7.45,111.41667,,1883,FALSE,Fell,ok,Indonesia,country,TRUE,355026.18215040106
+22585,Rembang,,Official,Y,1919,"Jawa Tengah, Indonesia","Iron, IVA",10000,,,-6.73333,111.36667,,1919,FALSE,Fell,ok,Indonesia,country,TRUE,231691.3383979117
+23481,Selakopi,,Official,Y,1939,"Jawa Barat, Indonesia",H5,1590,,,-7.23333,107.33333,,1939,FALSE,Fell,ok,Indonesia,country,TRUE,29356.70439862214
+23795,Tambakwatu,,Official,Y,1975,"Jawa Timur, Indonesia",L6,10500,58,,-7.75,112.76667,,1975,FALSE,Fell,ok,Indonesia,country,TRUE,410058.15291527385
+24011,Tjabe,,Official,Y,1869,"Jawa Tengah, Indonesia",H6,20000,,,-7.08333,111.53333,,1869,FALSE,Fell,ok,Indonesia,country,TRUE,175330.95668292063
+24012,Tjerebon,,Official,Y,1922,"Jawa Barat, Indonesia",L5,16500,,,-6.66667,106.58333,,1922,FALSE,Fell,ok,Indonesia,country,TRUE,164882.07190413383
+77339,Botohilitano,,Official,Yc,2015,"Sumatera Utara, Indonesia",LL5,5800,111,,0.60367,97.71936,,2015,FALSE,Fell,ok,Indonesia,country,TRUE,58846.04842886626
+87258,Jatilaba,,Official,Yc,2025,"Jawa Tengah, Indonesia",L6,17924,115,,-7.04456,109.02617,,2025,FALSE,Fell,ok,Indonesia,country,TRUE,392827.7603763504
+72607,Kolang,,Official,Yc,2020,"Sumatera Utara, Indonesia",CM1/2,2550,109,,1.88856,98.661,,2020,FALSE,Fell,ok,Indonesia,country,TRUE,42605.88784672573
+74066,Punggur,,Official,Yc,2021,"Lampung, Indonesia",H7-melt breccia,6599,110,,-5.00622,105.26997,,2021,FALSE,Fell,ok,Indonesia,country,TRUE,343230.8673481352
+88155,Wonotirto,,Official,Yc,2001,"Jawa Tengah, Indonesia",Eucrite-mmict,3000,115,,-7.31866,110.08968,,2001,FALSE,Fell,ok,Indonesia,country,TRUE,373504.049224899
+16909,Naragh,,Official,Y,1974,"Esfahan, Iran",H6,2700,53,,33.75,51.5,,1974,FALSE,Fell,ok,Iran,country,TRUE,4982.550141364951
+24162,Veramin,,Official,Y,1880,"Tehran, Iran",Mesosiderite-B2,54000,68,,35.33333,51.63333,,1880,FALSE,Fell,ok,Iran,country,TRUE,527724.4069895954
+74072,Djadjarm,,Official,Yp,2020,"Khorasan, Iran",L6,3100,110,,36.86555,56.22945,,2020,FALSE,Fell,ok,Iran,country,TRUE,3.066896601580084
+62545,Famenin,,Official,Yc,2015,"Hamadan, Iran",H/L3,630,104,,35.11867,48.975,,2015,FALSE,Fell,ok,Iran,country,TRUE,540623.8606710834
+83979,Khane Zenian,,Official,Yc,2007,"Fars, Iran",H3,1000,113,,29.67342,52.15344,,2007,FALSE,Fell,ok,Iran,country,TRUE,4015.093766817581
+62727,Moshampa,,Official,Yc,2015,"Zanjan, Iran",LL5,2260,105,,36.96583,47.691,,2015,FALSE,Fell,ok,Iran,country,TRUE,1839.192547791534
+70632,Taqtaq-e Rasoul,,Official,Yc,2019,"Bakhtaran, Iran",H5,2000,108,,34.61558,45.76881,,2019,FALSE,Fell,ok,Iran,country,TRUE,5224.767994228936
+2284,Alta'ameem,,Official,Y,1977,"At Ta'min, Iraq",LL5,6000,55,,35.27333,44.21556,,1977,FALSE,Fell,ok,Iraq,country,TRUE,11471.468321205452
+23887,Tauk,,Official,Y,1929,"Salah ad Din, Iraq",L6,6000,,,35.13333,44.45,,1929,FALSE,Fell,ok,Iraq,country,TRUE,35845.717455295846
+7745,Dundrum,,Official,Y,1865,"Munster, Ireland",H5,2270,,,52.55,-8.03333,,1865,FALSE,Fell,ok,Ireland,country,TRUE,5615.1146837160795
+12309,Killeter,,Official,Y,1844,"Ulster, Ireland",H6,140,,,54.66667,-7.66667,,1844,FALSE,Fell,ok,Ireland,country,TRUE,6363.117651026438
+12759,Leighlinbridge,,Official,Y,1999,"Leinster, Ireland",L6,271.4,84,,52.66667,-6.96667,,1999,FALSE,Fell,ok,Ireland,country,TRUE,12982.158338680423
+14652,Limerick,,Official,Y,1813,"Munster, Ireland",H5,50000,,,52.56667,-8.78333,,1813,FALSE,Fell,ok,Ireland,country,TRUE,13700.799799223314
+16737,Mooresfort,,Official,Y,1810,"Munster, Ireland",H5,3520,,,52.45,-8.33333,,1810,FALSE,Fell,ok,Ireland,country,TRUE,7249.634639414131
+18804,Pettiswood,,Official,Y,1779,"Leinster, Ireland",Stone-uncl,,,,53.53333,-7.33333,,1779,FALSE,Fell,ok,Ireland,country,TRUE,27432.066030110567
+453,Albareto,,Official,Y,1766,"Emilia-Romagna, Italy",L/LL4,2000,,,44.65,11.01667,,1766,FALSE,Fell,ok,Italy,country,TRUE,152483.9689211528
+463,Alessandria,,Official,Y,1860,"Piemonte, Italy",H5,908,,,44.88333,8.75,,1860,FALSE,Fell,ok,Italy,country,TRUE,24870.103241904468
+466,Alfianello,,Official,Y,1883,"Lombardia, Italy",L6,228000,,,45.26667,10.15,,1883,FALSE,Fell,ok,Italy,country,TRUE,52115.16770624845
+2353,Assisi,,Official,Y,1886,"Umbria, Italy",H5,2000,,,43.03333,12.55,,1886,FALSE,Fell,ok,Italy,country,TRUE,64525.748048152745
+5110,Borgo San Donino,,Official,Y,1808,"Emilia-Romagna, Italy",LL6,1676,,,44.86667,10.05,,1808,FALSE,Fell,ok,Italy,country,TRUE,53278.45372713959
+5292,Castel Berardenga,,Official,Y,1791,"Toscana, Italy",Stone-uncl,,,,43.35,11.5,,1791,FALSE,Fell,ok,Italy,country,TRUE,7342.346853567402
+5295,Castrovillari,,Official,Y,1583,"Calabria, Italy",Stone-uncl,15000,,,39.8,16.2,,1583,FALSE,Fell,ok,Italy,country,TRUE,31346.2460189277
+5308,Cereseto,,Official,Y,1840,"Piemonte, Italy",H5,6460,,,45.08333,8.3,,1840,FALSE,Fell,ok,Italy,country,TRUE,16111.905089388536
+5403,Collescipoli,,Official,Y,1890,"Umbria, Italy",H5,5000,,,42.53333,12.61667,,1890,FALSE,Fell,ok,Italy,country,TRUE,125908.11603384811
+10091,Fermo,,Official,Y,1996,"Marche, Italy",H3-5,10200,82,,43.18111,13.75333,,1996,FALSE,Fell,ok,Italy,country,TRUE,94218.908654105
+10917,Girgenti,,Official,Y,1853,"Sicilia, Italy",L6,18000,,,37.31667,13.56667,,1853,FALSE,Fell,ok,Italy,country,TRUE,99887.57000697384
+15495,Messina,,Official,Y,1955,"Sicilia, Italy",L5,2405,,,38.18333,15.56667,,1955,FALSE,Fell,ok,Italy,country,TRUE,256530.64356283913
+16696,Mineo,,Official,Y,1826,"Sicilia, Italy",Pallasite,42,,,37.28333,14.7,,1826,FALSE,Fell,ok,Italy,country,TRUE,30007.36567141139
+16726,Monte Milone,,Official,Y,1846,"Marche, Italy",L5,3130,,,43.26667,13.35,,1846,FALSE,Fell,ok,Italy,country,TRUE,49912.18618550884
+16762,Motta di Conti,,Official,Y,1868,"Piemonte, Italy",H4,9150,,,45.2,8.5,,1868,FALSE,Fell,ok,Italy,country,TRUE,37603.33698460288
+17930,Noventa Vicentina,,Official,Y,1971,"Veneto, Italy",H4,177,53,,45.29167,11.52722,,1971,FALSE,Fell,ok,Italy,country,TRUE,46305.765401692486
+18034,Orvinio,,Official,Y,1872,"Lazio, Italy",H6,3400,,,42.13333,12.93333,,1872,FALSE,Fell,ok,Italy,country,TRUE,8063.985791191602
+18118,Patti,,Official,Y,1922,"Sicilia, Italy",Iron,12,,,38.13333,14.96667,,1922,FALSE,Fell,ok,Italy,country,TRUE,26233.19571109878
+18813,Piancaldoli,,Official,Y,1968,"Emilia-Romagna, Italy",LL3.4,13.1,51,,44.24417,11.50222,,1968,FALSE,Fell,ok,Italy,country,TRUE,6460.761944526121
+22586,Renazzo,,Official,Y,1824,"Emilia-Romagna, Italy",CR2,1000,,,44.766944,11.296111,,1824,FALSE,Fell,ok,Italy,country,TRUE,67261.90940553558
+22614,Rivolta de Bassi,,Official,Y,1491,"Lombardia, Italy",Stone-uncl,103.3,,,45.48333,9.51667,,1491,FALSE,Fell,ok,Italy,country,TRUE,172993.00604073366
+23586,Siena,,Official,Y,1794,"Toscana, Italy",LL5,3700,,,43.11667,11.6,,1794,FALSE,Fell,ok,Italy,country,TRUE,7002.799884334265
+23613,Sinnai,,Official,Y,1956,"Sardegna, Italy",H6,2000,10,,39.3,9.2,,1956,FALSE,Fell,ok,Italy,country,TRUE,250926.79355680704
+24029,Torino,,Official,Y,1988,"Piemonte, Italy",H6,977,67,,45.06667,7.66667,,1988,FALSE,Fell,ok,Italy,country,TRUE,1125860.4236015622
+24046,Trenzano,,Official,Y,1856,"Lombardia, Italy",H3/4,11800,,,45.46667,10.0,,1856,FALSE,Fell,ok,Italy,country,TRUE,110866.21978489985
+24143,Vago,,Official,Y,1668,"Veneto, Italy",H6,40,,,45.41667,11.13333,,1668,FALSE,Fell,ok,Italy,country,TRUE,107905.85981844281
+24145,Valdinizza,,Official,Y,1903,"Lombardia, Italy",L6,1004,,,44.86667,9.15,,1903,FALSE,Fell,ok,Italy,country,TRUE,8634.31350852417
+24146,Valdinoce,,Official,Y,1496,"Emilia-Romagna, Italy",Stone-uncl,,,,44.06667,12.1,,1496,FALSE,Fell,ok,Italy,country,TRUE,22366.82780307063
+24174,Vigarano,,Official,Y,1910,"Emilia-Romagna, Italy",CV3,15000,,,44.85,11.4,,1910,FALSE,Fell,ok,Italy,country,TRUE,30893.67618867642
+72534,Cavezzo,,Official,Yc,2020,"Emilia-Romagna, Italy",L5-an,55.3,109,,44.82889,10.97222,,2020,FALSE,Fell,ok,Italy,country,TRUE,81420.80480024405
+81326,Matera,,Official,Yc,2023,"Basilicata, Italy",H5,117.5,113,,40.6955,16.58444,,2023,FALSE,Fell,ok,Italy,country,TRUE,50073.4147425921
+31315,San Michele,,Official,Y,2002,"Marche, Italy",L6,237,89,,43.66667,13.0,,2002,FALSE,Fell,ok,Italy,country,TRUE,33000.05959886258
+85802,Scalea,,Official,Yc,2024,"Calabria, Italy",L5,189,114,,39.79817,15.7905,,2024,FALSE,Fell,ok,Italy,country,TRUE,19152.465236382617
+2313,Aomori,,Official,Y,1984,"Tohoku, Japan",L6,320,63,,40.81056,140.78556,,1984,FALSE,Fell,ok,Japan,country,TRUE,203329.13838361343
+10836,Fukutomi,,Official,Y,1882,"Kyushu, Japan",L5,11620,,,33.18333,130.2,,1882,FALSE,Fell,ok,Japan,country,TRUE,106443.01930464963
+10914,Gifu,,Official,Y,1909,"Chubu, Japan",L6,14290,,,35.53333,136.88333,,1909,FALSE,Fell,ok,Japan,country,TRUE,145988.3477385239
+11468,Hachi-oji,,Official,Y,1817,"Kanto, Japan",H?,0.2,,,35.65,139.33333,,1817,FALSE,Fell,ok,Japan,country,TRUE,1477931.3236875697
+11848,Hashima,,Official,Y,1910,"Chubu, Japan",H4,1110.6,72,,35.2945,136.70033,,1910,FALSE,Fell,ok,Japan,country,TRUE,458789.193263283
+11883,Higashi-koen,,Official,Y,1897,"Kyushu, Japan",H5,750,,,33.6,130.43333,,1897,FALSE,Fell,ok,Japan,country,TRUE,1473001.1654218896
+12240,Kamiomi,,Official,Y,1913,"Kanto, Japan",H5,448,53,,36.04167,139.95667,,1913,FALSE,Fell,ok,Japan,country,TRUE,157593.14250655266
+12266,Kasamatsu,,Official,Y,1938,"Chubu, Japan",H,710,,,35.36667,136.76667,,1938,FALSE,Fell,ok,Japan,country,TRUE,861552.1454502565
+12286,Kesen,,Official,Y,1850,"Tohoku, Japan",H4,135000,,,38.98333,141.61667,,1850,FALSE,Fell,ok,Japan,country,TRUE,40669.46631181093
+12305,Kijima (1906),,Official,Y,1906,"Chubu, Japan",Stone-uncl,331,,,36.85,138.38333,,1906,FALSE,Fell,ok,Japan,country,TRUE,37395.311272075705
+12336,Kobe,,Official,Y,1999,"Kinki, Japan",CK4,136,84,,34.73333,135.16667,,1999,FALSE,Fell,ok,Japan,country,TRUE,707982.1630528904
+12342,Kokubunji,,Official,Y,1986,"Shikoku, Japan",L6,11510,65,,34.3,133.95,,1986,FALSE,Fell,ok,Japan,country,TRUE,199547.33108920947
+12343,Komagome,,Official,Y,1926,"Kanto, Japan",Iron,238,,,35.73333,139.75,,1926,FALSE,Fell,ok,Japan,country,TRUE,4590578.662242645
+78872,Koshigaya,,Official,Yc,1902,"Kanto, Japan",L4,4050,112,,35.91639,139.78083,,1902,FALSE,Fell,ok,Japan,country,TRUE,1292341.216620198
+12381,Kushiike,,Official,Y,1920,"Tohoku, Japan",OC,4460,,,37.05,138.38333,,1920,FALSE,Fell,ok,Japan,country,TRUE,13197.957422971052
+12390,Kyushu,,Official,Y,1886,"Kyushu, Japan",L6,45000,,,32.03333,130.63333,,1886,FALSE,Fell,ok,Japan,country,TRUE,28960.618388767216
+16635,Mihonoseki,,Official,Y,1992,"Chugoku, Japan",L6,6380,75,,35.56833,133.22,,1992,FALSE,Fell,ok,Japan,country,TRUE,52230.59542059231
+16692,Minamino,,Official,Y,1632,"Chubu, Japan",L,1040,56,,35.07833,136.93333,,1632,FALSE,Fell,ok,Japan,country,TRUE,1708643.9917231696
+16890,Nagai,,Official,Y,1922,"Tohoku, Japan",L6,1810,56,,38.12167,140.06167,,1922,FALSE,Fell,ok,Japan,country,TRUE,65167.12051511587
+16934,Neagari,,Official,Y,1995,"Chubu, Japan",L6,420,78,,36.44917,136.46528,,1995,FALSE,Fell,ok,Japan,country,TRUE,176812.85556596363
+16982,Nio,,Official,Y,1897,"Chugoku, Japan",H3-4,467,8,,34.2,131.56667,,1897,FALSE,Fell,ok,Japan,country,TRUE,51006.05783976856
+17960,Numakai,,Official,Y,1925,"Hokkaido, Japan",H4,363,,,43.33333,141.86667,,1925,FALSE,Fell,ok,Japan,country,TRUE,30001.16413801013
+17994,Ogi,,Official,Y,1741,"Kyushu, Japan",H6,14360,,,33.28333,130.2,,1741,FALSE,Fell,ok,Japan,country,TRUE,140785.24814970957
+17998,Okabe,,Official,Y,1958,"Kanto, Japan",H5,194,14,,36.18333,139.21667,,1958,FALSE,Fell,ok,Japan,country,TRUE,279440.4460784846
+18000,Okano,,Official,Y,1904,"Kinki, Japan","Iron, IIAB",4742,,,35.08333,135.2,,1904,FALSE,Fell,ok,Japan,country,TRUE,36738.67955858039
+18045,Otomi,,Official,Y,1867,"Tohoku, Japan",H,6510,,,38.4,140.35,,1867,FALSE,Fell,ok,Japan,country,TRUE,172397.8158433726
+23103,Sakauchi,,Official,Y,1913,"Chubu, Japan",Iron,4180,,,35.66667,136.3,,1913,FALSE,Fell,ok,Japan,country,TRUE,307.18339690328065
+23187,Sasagase,,Official,Y,1704,"Chubu, Japan",H,695,8,,34.71667,137.78333,,1704,FALSE,Fell,ok,Japan,country,TRUE,256665.45344781084
+23192,Sayama,,Official,Y,1986,"Kanto, Japan",CM2,430,85,,35.86667,139.4,,1986,FALSE,Fell,ok,Japan,country,TRUE,973972.8738422999
+23496,Senboku,,Official,Y,1993,"Tohoku, Japan",H6,866,77,,39.43833,140.51167,,1993,FALSE,Fell,ok,Japan,country,TRUE,71680.41917255706
+23667,Sone,,Official,Y,1866,"Kinki, Japan",H5,17100,,,35.16667,135.33333,,1866,FALSE,Fell,ok,Japan,country,TRUE,10540.472806164049
+23784,Tahara,,Official,Y,1991,"Chubu, Japan",H4/5,1000,75,,34.72,137.305,,1991,FALSE,Fell,ok,Japan,country,TRUE,251488.69086697802
+23789,Takenouchi,,Official,Y,1880,"Kinki, Japan",H5,720,,,35.38333,134.9,,1880,FALSE,Fell,ok,Japan,country,TRUE,32149.12293456011
+23801,Tané,,Official,Y,1918,"Kinki, Japan",L5,905,,,35.43333,136.23333,,1918,FALSE,Fell,ok,Japan,country,TRUE,121138.03811361143
+24023,Tomita,,Official,Y,1916,"Chugoku, Japan",L,600,,,34.5,133.75,,1916,FALSE,Fell,ok,Japan,country,TRUE,322045.56531972165
+24024,Tomiya,,Official,Y,1984,"Tohoku, Japan",H4/5,27.5,63,,38.36667,140.86556,,1984,FALSE,Fell,ok,Japan,country,TRUE,420164.04731909453
+24059,Tsukuba,,Official,Y,1996,"Kanto, Japan",H5-6,800,80,,36.06333,140.145,,1996,FALSE,Fell,ok,Japan,country,TRUE,349194.7003629906
+24129,Urasaki,,Official,Y,1926,"Chugoku, Japan",Stone-uncl,1500,,,34.48333,133.28333,,1926,FALSE,Fell,ok,Japan,country,TRUE,229834.8827246636
+30366,Yonozu,,Official,Y,1837,"Tohoku, Japan",H4/5,31650,,,37.75,139.0,,1837,FALSE,Fell,ok,Japan,country,TRUE,130354.41454435035
+30372,Yoshiki,,Official,Y,1928,"Chugoku, Japan",Stone-uncl,0.1,,,34.16667,131.45,,1928,FALSE,Fell,ok,Japan,country,TRUE,142481.8323695632
+30389,Zaisho,,Official,Y,1898,"Shikoku, Japan","Pallasite, PMG-an",330,8,,33.7,133.8,,1898,FALSE,Fell,ok,Japan,country,TRUE,8146.929866326236
+11889,Hiroshima,,Official,Y,2003,"Chugoku, Japan",H5,414,87,,34.45,132.38333,,2003,FALSE,Fell,ok,Japan,country,TRUE,518781.4524345281
+68868,Komaki,,Official,Yc,2018,"Chubu, Japan",L6,650,108,,35.31056,136.94972,,2018,FALSE,Fell,ok,Japan,country,TRUE,852757.9104351045
+72653,Narashino,,Official,Yc,2020,"Kanto, Japan",H5,350,109,,35.69056,140.03083,,2020,FALSE,Fell,ok,Japan,country,TRUE,1454634.2216522046
+426,Akaba,,Official,Y,1949,"Ma'an, Jordan",L6,779,,,29.51667,35.05,,1949,FALSE,Fell,ok,Jordan,country,TRUE,152517.53596344928
+12253,Kaptal-Aryk,,Official,Y,1937,"Dzhambul, Kazakhstan",L6,3500,,,42.45,73.36667,,1937,FALSE,Fell,ok,Kazakhstan,country,TRUE,11.394299203762785
+12256,Karakol,,Official,Y,1840,"Semipalatinsk, Kazakhstan",LL6,3000,,,47.21667,81.01667,,1840,FALSE,Fell,ok,Kazakhstan,country,TRUE,1486.4319509680345
+15401,Mamra Springs,,Official,Y,1927,"Kzyl-Orda, Kazakhstan",L6,1000,,,45.21667,62.08333,,1927,FALSE,Fell,ok,Kazakhstan,country,TRUE,0.0
+16976,Nikolaevka,,Official,Y,1935,"Pavlodar, Kazakhstan",H4,3996,,,52.45,78.63333,,1935,FALSE,Fell,ok,Kazakhstan,country,TRUE,163.80489282659732
+18175,Pavlodar (stone),,Official,Y,1938,"Pavlodar, Kazakhstan",H5,142.5,,,52.3,77.03333,,1938,FALSE,Fell,ok,Kazakhstan,country,TRUE,269040.7452724812
+30388,Zaisan,,Official,Y,1963,"Semipalatinsk, Kazakhstan",H5,463,29,,47.5,83.0,,1963,FALSE,Fell,ok,Kazakhstan,country,TRUE,1741.6569122526107
+68629,Ablaketka,,Official,Yc,2018,"East Kazakhstan, Kazakhstan",H5,5500,107,,49.8545,82.81483,,2018,FALSE,Fell,ok,Kazakhstan,country,TRUE,1064.7423542501328
+7752,Duruma,,Official,Y,1853,"Kwale, Kenya",L6,577,,,-4.0,39.5,,1853,FALSE,Fell,ok,Kenya,country,TRUE,147100.17673310236
+15491,Meru,,Official,Y,1945,"Meru, Kenya",LL6,6000,,,0.0,37.66667,,1945,FALSE,Fell,ok,Kenya,country,TRUE,346893.8449407387
+22782,Rumuruti,,Official,Y,1934,"Laikipia, Kenya",R3.8-6,67,75,,0.26667,36.53333,,1934,FALSE,Fell,ok,Kenya,country,TRUE,36857.11323890471
+72450,Gatuto,,Official,Yc,2020,"Kirinyaga, Kenya",L6,25000,109,,-0.57,37.29,,2020,FALSE,Fell,ok,Kenya,country,TRUE,231914.14380035552
+60305,Kuresoi,,Official,Y,2014,"Nakuru, Kenya",L6,555,103,,-0.3,35.52892,,2014,FALSE,Fell,ok,Kenya,country,TRUE,103035.36336851354
+87293,Tana River,,Official,Yc,2025,"Tana River, Kenya",L6,35000,115,,-1.61397,40.01071,,2025,FALSE,Fell,ok,Kenya,country,TRUE,11093.99851548858
+54493,Thika,,Official,Y,2011,"Murang'a, Kenya",L6,14200,100,,-1.00278,37.15028,,2011,FALSE,Fell,ok,Kenya,country,TRUE,241333.21545979677
+5178,Buschhof,,Official,Y,1863,Latvia,L6,5000,,,56.3,25.916667,,1863,FALSE,Fell,ok,Latvia,country,TRUE,877.7275329415061
+14670,Lixna,,Official,Y,1820,Latvia,H4,5213,,,56.0,26.43333,,1820,FALSE,Fell,ok,Latvia,country,TRUE,2399.5350275138885
+16703,Misshof,,Official,Y,1890,Latvia,H5,5800,,,56.683333,24.308333,,1890,FALSE,Fell,ok,Latvia,country,TRUE,5773.149024784489
+16945,Nerft,,Official,Y,1864,Latvia,L6,10250,,,56.5,21.5,,1864,FALSE,Fell,ok,Latvia,country,TRUE,2391.530259769144
+5035,Beyrout,,Official,Y,1921,"Bayrut, Lebanon",LL3.8,1100,,,33.88333,35.5,,1921,FALSE,Fell,ok,Lebanon,country,TRUE,1246799.8695627057
+23976,Thuathe,,Official,Y,2002,"Berea, Lesotho",H4/5,45300,87,,-29.33333,27.58333,,2002,FALSE,Fell,ok,Lesotho,country,TRUE,299841.8686112138
+47344,Werdama,,Official,Y,2006,"Al Jabal al Akhdar, Libya",H5,4000,94,,32.79732,21.78713,,2006,FALSE,Fell,ok,Libya,country,TRUE,164360.59459136985
+12173,Jodzie,,Official,Y,1877,Lithuania,Howardite,30,,,55.7,24.4,,1877,FALSE,Fell,ok,Lithuania,country,TRUE,90521.78819506775
+17935,Novy-Projekt,,Official,Y,1908,Lithuania,OC,1001,,,56.0,22.0,,1908,FALSE,Fell,ok,Lithuania,country,TRUE,3769.741606145608
+18069,Padvarninkai,,Official,Y,1929,Lithuania,Eucrite-mmict,3858,,,55.66667,25.0,,1929,FALSE,Fell,ok,Lithuania,country,TRUE,1654.3920502290653
+30399,Zemaitkiemis,,Official,Y,1933,Lithuania,L6,44100,,,55.3,25.0,,1933,FALSE,Fell,ok,Lithuania,country,TRUE,2633.8463381483452
+83276,Ankazomena,,Official,Yc,1977,"Mahajanga, Madagascar",CVox3,3135,113,,-15.41443,47.915,,1977,FALSE,Fell,ok,Madagascar,country,TRUE,27033.704052041623
+69345,Benenitra,,Official,Yc,2018,"Toliara, Madagascar",L6,20000,108,,-23.44643,45.0782,,2018,FALSE,Fell,ok,Madagascar,country,TRUE,11109.476840895939
+15430,Maromandia,,Official,Y,2002,"Mahajanga, Madagascar",L6,6000,88,,-14.2,48.1,,2002,FALSE,Fell,ok,Madagascar,country,TRUE,11117.451768010706
+5355,Chisenga,,Official,Y,1988,"Northern, Malawi","Iron, IIIAB",3920,72,,-10.05944,33.395,,1988,FALSE,Fell,ok,Malawi,country,TRUE,16600.035244501494
+7725,Dowa,,Official,Y,1976,"Central, Malawi",Stone-uncl,642,,,-13.66667,33.91667,,1976,FALSE,Fell,ok,Malawi,country,TRUE,125010.66898188033
+15371,Machinga,,Official,Y,1981,"Southern, Malawi",L6,93200,60,,-15.21222,35.24222,,1981,FALSE,Fell,ok,Malawi,country,TRUE,69418.19099804592
+16820,Mtola,,Official,Y,1944,"Northern, Malawi",Stone-uncl,1100,,,-11.5,33.5,,1944,FALSE,Fell,ok,Malawi,country,TRUE,58292.748391863206
+30412,Zomba,,Official,Y,1899,"Southern, Malawi",L6,7500,,,-15.18333,35.28333,,1899,FALSE,Fell,ok,Malawi,country,TRUE,73891.88756596329
+16968,N'Goureyma,,Official,Y,1900,"Mopti, Mali","Iron, ungrouped",37500,,,13.85,-4.38333,,1900,FALSE,Fell,ok,Mali,country,TRUE,20764.843365302906
+47347,Chergach,,Official,Y,2007,"Tombouctou, Mali",H5,100000,94,,23.69639,-5.01472,,2007,FALSE,Fell,ok,Mali,country,TRUE,0.0
+73646,Tihigrin,,Official,Yp,2020,"Gao, Mali",L4,6534,110,,16.72,-3.729,,2020,FALSE,Fell,ok,Mali,country,TRUE,18031.303728295792
+423,Aioun el Atrouss,,Official,Y,1974,"Hodh el Gharbi, Mauritania",Diogenite-pm,1000,56,,16.39806,-9.57028,,1974,FALSE,Fell,ok,Mauritania,country,TRUE,1935.8451827133076
+12303,Kiffa,,Official,Y,1970,"Assaba, Mauritania",H5,1500,50,,16.58333,-11.33333,,1970,FALSE,Fell,ok,Mauritania,country,TRUE,94447.56164390728
+44876,Bassikounou,,Official,Y,2006,"Hodh ech Chargui, Mauritania",H5,29560,92,,15.78333,-5.9,,2006,FALSE,Fell,ok,Mauritania,country,TRUE,22720.1214008395
+57168,Boumdeid (2003),,Official,Y,2003,"Tagant, Mauritania",L6,190,102,,17.71067,-11.3715,,2003,FALSE,Fell,ok,Mauritania,country,TRUE,1365.123998659402
+57167,Boumdeid (2011),,Official,Y,2011,"Assaba, Mauritania",L6,3599,102,,17.17493,-11.34133,,2011,FALSE,Fell,ok,Mauritania,country,TRUE,53.115324958115814
+69451,Mhabes el Hamra,,Official,Yp,2018,"Tiris Zemmour, Mauritania",H4/5,23100,108,,26.22696,-7.81815,,2018,FALSE,Fell,ok,Mauritania,country,TRUE,0.0
+57653,Mreïra,,Official,Yp,2012,"Tiris Zemmour, Mauritania",L6,6000,102,,25.95917,-10.96025,,2012,FALSE,Fell,ok,Mauritania,country,TRUE,3.036834657192231
+15447,Mauritius,,Official,Y,1801,Mauritius,LL5-6,220,,,-20.0,57.0,,1801,FALSE,Fell,ok,Mauritius,country,TRUE,0.0
+10,Acapulco,,Official,Y,1976,"Guerrero, Mexico",Acapulcoite,1914,55,,16.88333,-99.9,,1976,FALSE,Fell,ok,Mexico,country,TRUE,667994.7741250072
+2278,Allende,,Official,Y,1969,"Chihuahua, Mexico",CV3,2000000,45,,26.96667,-105.31667,,1969,FALSE,Fell,ok,Mexico,country,TRUE,6900.699995010712
+4884,Atemajac,,Official,Y,1896,"Jalisco, Mexico",L6,94.2,,,20.06667,-103.66667,,1896,FALSE,Fell,ok,Mexico,country,TRUE,18356.493933401383
+4907,Avilez,,Official,Y,1855,"Durango, Mexico",H,146,,,25.0,-103.5,,1855,FALSE,Fell,ok,Mexico,country,TRUE,160.29205036936324
+5093,Bocas,,Official,Y,1804,"San Luis Potosi, Mexico",L6,56,,,23.0,-102.0,,1804,FALSE,Fell,ok,Mexico,country,TRUE,5450.0132963806545
+5306,Ceniceros,,Official,Y,1988,"Durango, Mexico",L3.7,1025,68,,26.46667,-105.23333,,1988,FALSE,Fell,ok,Mexico,country,TRUE,32.28796561169787
+5451,Cosina,,Official,Y,1844,"Guanajuato, Mexico",H5,1200,,,21.16667,-100.86667,,1844,FALSE,Fell,ok,Mexico,country,TRUE,122354.3438757641
+45977,El Paso de Aguila,,Official,Y,1977,"Tamaulipas, Mexico",H5,17226,93,,25.665,-97.603333,,1977,FALSE,Fell,ok,Mexico,country,TRUE,2828.363845566013
+7819,El Tigre,,Official,Y,1993,"Michoacan, Mexico",L6,5000,86,,19.96722,-103.05167,,1993,FALSE,Fell,ok,Mexico,country,TRUE,30081.122974426096
+12394,La Charca,,Official,Y,1878,"Guanajuato, Mexico",OC,399,,,20.66667,-101.28333,,1878,FALSE,Fell,ok,Mexico,country,TRUE,481647.7951972474
+15453,Mazapil,,Official,Y,1885,"Zacatecas, Mexico","Iron, IAB-sLL",4000,,,24.68333,-101.68333,,1885,FALSE,Fell,ok,Mexico,country,TRUE,2676.0463292681197
+17938,Nuevo Mercurio,,Official,Y,1978,"Zacatecas, Mexico",H5,50000,57,,24.3,-102.13333,,1978,FALSE,Fell,ok,Mexico,country,TRUE,424.71592779114144
+18068,Pacula,,Official,Y,1881,"Hidalgo, Mexico",L6,3400,,,21.05,-99.3,,1881,FALSE,Fell,ok,Mexico,country,TRUE,4350.2416659231485
+22390,Rancho de la Presa,,Official,Y,1899,"Michoacan, Mexico",H5,300,,,19.86667,-100.81667,,1899,FALSE,Fell,ok,Mexico,country,TRUE,48911.9416637412
+34063,San Pedro Jacuaro,,Official,Y,1968,"Michoacan, Mexico",LL6,460,90,,19.76667,-100.65,,1968,FALSE,Fell,ok,Mexico,country,TRUE,36265.89389920404
+23164,Santa Cruz,,Official,Y,1939,"Tamaulipas, Mexico",CM2,60,,,24.16667,-99.33333,,1939,FALSE,Fell,ok,Mexico,country,TRUE,3917.184989205636
+23594,Silao,,Official,Y,1995,"Guanajuato, Mexico",H5,1710,82,,20.93333,-101.38333,,1995,FALSE,Fell,ok,Mexico,country,TRUE,205207.88699486156
+24020,Tomatlan,,Official,Y,1879,"Jalisco, Mexico",H6,900,,,20.16667,-105.21667,,1879,FALSE,Fell,ok,Mexico,country,TRUE,1956.445200063642
+24086,Tuxtuac,,Official,Y,1975,"Zacatecas, Mexico",LL5,30000,59,,21.66667,-103.36667,,1975,FALSE,Fell,ok,Mexico,country,TRUE,10704.160082495353
+62608,San Juan de Ocotán,,Official,Yc,2007,"Jalisco, Mexico",L5,1365,104,,20.71169,-103.45619,,2007,FALSE,Fell,ok,Mexico,country,TRUE,1096355.2601271558
+86029,Tepetates,,Official,Yp,2002,"Durango, Mexico",H5,20574,114,,22.52111,-104.48917,,2002,FALSE,Fell,ok,Mexico,country,TRUE,3596.795403457899
+390,Adzhi-Bogdo (stone),,Official,Y,1949,"Govi-Altay, Mongolia",LL3-6,910,74,,44.83333,95.16667,,1949,FALSE,Fell,ok,Mongolia,country,TRUE,0.0
+17936,Noyan-Bogdo,,Official,Y,1933,"Omnogovi, Mongolia",L6,250,8,,42.91667,102.46667,,1933,FALSE,Fell,ok,Mongolia,country,TRUE,1.317627191543579
+24062,Tugalin-Bulen,,Official,Y,1967,"Dundgovi, Mongolia",H6,10000,56,,45.46667,105.38333,,1967,FALSE,Fell,ok,Mongolia,country,TRUE,21.81601708291137
+7723,Douar Mghila,,Official,Y,1932,"Tadla-Azilal, Morocco",LL6,1161,,,32.33333,-6.3,,1932,FALSE,Fell,ok,Morocco,country,TRUE,271193.82746109884
+18050,Oued el Hadjar,,Official,Y,1986,"Guelmim-Es-Semara, Morocco",LL6,1215.5,85,,30.18,-6.57717,,1986,FALSE,Fell,ok,Morocco,country,TRUE,151.57358181476593
+84116,Ait Saoun,,Official,Yc,2024,"South, Morocco",EH3,4000,113,,30.7325,-6.6339,,2024,FALSE,Fell,ok,Morocco,country,TRUE,129.9295522617176
+30443,Benguerir,,Official,Y,2004,"Marrakech-Tensift-El Haouz, Morocco",LL6,25000,89,,32.25,-8.15,,2004,FALSE,Fell,ok,Morocco,country,TRUE,21992.397065899
+5024,Bensour,,Official,Y,2002,"Guelmim-Es-Semara, Morocco",LL6,45000,88,,30.0,-7.0,,2002,FALSE,Fell,ok,Morocco,country,TRUE,1.1533421352505684
+62635,Izarzar,,Official,Yp,2012,"South, Morocco",H5,79,104,,30.13883,-7.9625,,2012,FALSE,Fell,ok,Morocco,country,TRUE,1648.6082265542448
+87257,Khemis Sidi Yahya,,Official,Yc,2026,"North-West, Morocco",Aubrite,4000,115,,33.78028,-6.20969,,2026,FALSE,Fell,ok,Morocco,country,TRUE,21409.69614029013
+66103,Kheneg Ljouâd,,Official,Yp,2017,"Guelmime Es Smara, Morocco",LL5/6,10000,106,,28.98425,-8.41075,,2017,FALSE,Fell,ok,Morocco,country,TRUE,0.0
+69453,Ksar El Goraane,,Official,Yc,2018,"Draâ Tafilalet, Morocco",H5,4000,108,,32.187,-3.70128,,2018,FALSE,Fell,ok,Morocco,country,TRUE,312.8250959337503
+71659,Matarka,,Official,Yc,2018,"Eastern, Morocco",L6,538,109,,33.25,-2.75,,2018,FALSE,Fell,ok,Morocco,country,TRUE,8213.892292499542
+78517,Msied,,Official,Yc,2021,Morocco,H4-6,1900,111,,27.843,-10.613,,2021,FALSE,Fell,ok,Morocco,country,TRUE,0.0
+80034,Oued el Kechbi,,Official,Yp,2023,"South, Morocco",L4,5494,112,,27.7237,-12.1112,,2023,FALSE,Fell,ok,Morocco,country,TRUE,0.0
+62802,Sidi Ali Ou Azza,,Official,Yc,2015,"Guelmim-Es-Semara, Morocco",L4,1500,105,,29.78414,-7.38939,,2015,FALSE,Fell,ok,Morocco,country,TRUE,1462.648069361448
+82180,Taghzout,,Official,Yp,2021,"Centre-North, Morocco",H5,2096.7,113,,34.75747,-4.53755,,2021,FALSE,Fell,ok,Morocco,country,TRUE,34144.406515874856
+48691,Tamdakht,,Official,Y,2008,"Souss-Massa-Draâ, Morocco",H5,100000,95,,31.16333,-7.015,,2008,FALSE,Fell,ok,Morocco,country,TRUE,196.42677946388724
+72644,Tarda,,Official,Yc,2020,Morocco,C2-ung,4000,109,,31.8265,-4.6794,,2020,FALSE,Fell,ok,Morocco,country,TRUE,8.59513283038512
+77162,Tiglit,,Official,Yc,2021,"South, Morocco",Aubrite,2216,111,,28.40353,-10.37344,,2021,FALSE,Fell,ok,Morocco,country,TRUE,241.25209481641647
+61136,Tinajdad,,Official,Y,2014,"Centre-South, Morocco",H5,1860,103,,31.60922,-5.19408,,2014,FALSE,Fell,ok,Morocco,country,TRUE,0.0
+60285,Tirhert,,Official,Y,2014,"Guelmim-Es-Semara, Morocco",Eucrite-unbr,8000,103,,28.935,-8.905,,2014,FALSE,Fell,ok,Morocco,country,TRUE,5539.441617658363
+54823,Tissint,,Official,Y,2011,"Guelmim-Es-Semara, Morocco",Martian (shergottite),7000,100,,29.48195,-7.61123,,2011,FALSE,Fell,ok,Morocco,country,TRUE,0.0
+18055,Ovambo,,Official,Y,1900,"Owambo, Namibia",L6,121.5,53,,-18.0,16.0,,1900,FALSE,Fell,ok,Namibia,country,TRUE,41416.32797579647
+24322,Witsand Farm,,Official,Y,1932,"Karasburg, Namibia",LL4,66,,,-28.66667,18.91667,,1932,FALSE,Fell,ok,Namibia,country,TRUE,6.277440648991615
+62649,Diepenveen,,Official,Yp,1873,"Overijssel, Netherlands",CM2-an,68.4,104,,52.293,6.125,,1873,FALSE,Fell,ok,Netherlands,country,TRUE,109244.28023742468
+10019,Ellemeet,,Official,Y,1925,"Zeeland, Netherlands",Diogenite,1470,,,51.75,4.0,,1925,FALSE,Fell,ok,Netherlands,country,TRUE,16527.148218072536
+10923,Glanerbrug,,Official,Y,1990,"Overijssel, Netherlands",L/LL5,670,70,,52.2,6.86667,,1990,FALSE,Fell,ok,Netherlands,country,TRUE,227636.1781497291
+24103,Uden,,Official,Y,1840,"Noord-Brabant, Netherlands",LL7,710,,,51.65,5.61667,,1840,FALSE,Fell,ok,Netherlands,country,TRUE,104634.14460344387
+24135,Utrecht,,Official,Y,1843,"Utrecht, Netherlands",L6,9700,,,52.11667,5.18333,,1843,FALSE,Fell,ok,Netherlands,country,TRUE,375955.7701333203
+65715,Broek in Waterland,,Official,Yc,2017,"Noord-Holland, Netherlands",L6,530,106,,52.43333,4.98333,,2017,FALSE,Fell,ok,Netherlands,country,TRUE,358496.7883906746
+16713,Mokoia,,Official,Y,1908,"Taranaki, New Zealand",CV3,4500,,,-39.63333,174.4,,1908,FALSE,Fell,ok,New Zealand,country,TRUE,1340.2578462033666
+73471,Auckland,,Official,Yc,2004,"Auckland, New Zealand",L5,1302.65,109,,-36.8892,174.80603,,2004,FALSE,Fell,ok,New Zealand,country,TRUE,691832.6221279451
+83982,Takapō,,Official,Yc,2024,"Canterbury, New Zealand",L5,810,113,,-44.10017,170.41707,,2024,FALSE,Fell,ok,New Zealand,country,TRUE,229.08512406627233
+424,Aïr,,Official,Y,1925,"Agadez, Niger",L6,24000,,,19.08333,8.38333,,1925,FALSE,Fell,ok,Niger,country,TRUE,12907.739234626295
+5056,Birni N'konni,,Official,Y,1923,"Tahoua, Niger",H4,560,,,13.76667,5.3,,1923,FALSE,Fell,ok,Niger,country,TRUE,402899.80327559006
+7722,Dosso,,Official,Y,1962,"Dosso, Niger",L6,1250,26,,13.05,3.16667,,1962,FALSE,Fell,ok,Niger,country,TRUE,267972.4862499663
+16804,Mount Tazerzait,,Official,Y,1991,"Agadez, Niger",L5,110000,81,,18.7,4.8,,1991,FALSE,Fell,ok,Niger,country,TRUE,0.0
+18800,Pétèlkolé,,Official,Y,1995,"Niamey, Niger",H5,189,87,,14.052,0.42,,1995,FALSE,Fell,ok,Niger,country,TRUE,15530.638347262815
+23999,Tillaberi,,Official,Y,1970,"Niamey, Niger",L6,3000,56,,14.25,1.53333,,1970,FALSE,Fell,ok,Niger,country,TRUE,97886.91973663442
+30751,Maigatari-Danduma,,Official,Y,2004,"Zinder, Niger",H5/6,4629,89,,12.83333,9.38333,,2004,FALSE,Fell,ok,Niger,country,TRUE,148251.0435780987
+432,Akwanga,,Official,Y,1959,"Plateau, Nigeria",H5,3000,30,,8.91667,8.43333,,1959,FALSE,Fell,ok,Nigeria,country,TRUE,145485.17303603518
+5165,Bununu,,Official,Y,1942,"Bauchi, Nigeria",Howardite,357,5,,10.01667,9.58333,,1942,FALSE,Fell,ok,Nigeria,country,TRUE,127338.24352580414
+44882,Gashua,,Official,Y,1984,"Yobe, Nigeria",L6,4162,92,,12.85,11.03333,,1984,FALSE,Fell,ok,Nigeria,country,TRUE,189863.8821111161
+10870,Geidam,,Official,Y,1950,"Yobe, Nigeria",H5,725,30,,12.91667,11.91667,,1950,FALSE,Fell,ok,Nigeria,country,TRUE,169369.06933530344
+10919,Git-Git,,Official,Y,1947,"Plateau, Nigeria",L6,480,,,9.6,9.91667,,1947,FALSE,Fell,ok,Nigeria,country,TRUE,35502.86577616207
+11449,Gujba,,Official,Y,1984,"Yobe, Nigeria",CBa,100000,85,,11.49167,11.65833,,1984,FALSE,Fell,ok,Nigeria,country,TRUE,21096.12873578489
+12220,Kabo,,Official,Y,1971,"Kano, Nigeria",H4,13400,51,,11.85,8.21667,,1971,FALSE,Fell,ok,Nigeria,country,TRUE,333054.0186090027
+12260,Karewar,,Official,Y,1949,"Katsina, Nigeria",L6,180,,,12.9,7.15,,1949,FALSE,Fell,ok,Nigeria,country,TRUE,37512.4467132666
+35465,Katagum,,Official,Y,1999,"Bauchi, Nigeria",L6,1500,91,,11.33333,10.08333,,1999,FALSE,Fell,ok,Nigeria,country,TRUE,166684.2930183162
+15451,Mayo Belwa,,Official,Y,1974,"Adamawa, Nigeria",Aubrite,4850,55,,8.96667,12.08333,,1974,FALSE,Fell,ok,Nigeria,country,TRUE,61645.50988840665
+17996,Ohuma,,Official,Y,1963,"Benue, Nigeria",L5,7700,,,6.75,8.5,,1963,FALSE,Fell,ok,Nigeria,country,TRUE,71393.34886970892
+24101,Udei Station,,Official,Y,1927,"Benue, Nigeria","Iron, IAB-ung",103000,,,7.95,8.08333,,1927,FALSE,Fell,ok,Nigeria,country,TRUE,35234.26147544861
+30386,Zagami,,Official,Y,1962,"Katsina, Nigeria",Martian (shergottite),18000,,,11.73333,7.08333,,1962,FALSE,Fell,ok,Nigeria,country,TRUE,117522.35549420163
+67799,Aba Panu,,Official,Yc,2018,"Oyo, Nigeria",L3,160000,107,,8.28218,3.56714,,2018,FALSE,Fell,ok,Nigeria,country,TRUE,18534.249833568632
+60272,Demsa,,Official,Y,2006,"Adamawa, Nigeria",H6,5000,103,,9.4559,12.1526,,2006,FALSE,Fell,ok,Nigeria,country,TRUE,20143.26525021326
+12307,Kilabo,,Official,Y,2002,"Jigawa, Nigeria",LL6,19000,87,,12.76667,9.8,,2002,FALSE,Fell,ok,Nigeria,country,TRUE,34765.286523960676
+67601,Sokoto,,Official,Yc,2008,"Sokoto, Nigeria","Iron, IIIAB",30000,107,,13.005,5.2475,,2008,FALSE,Fell,ok,Nigeria,country,TRUE,1129857.50349388
+11196,Grefsheim,,Official,Y,1976,"Oppland, Norway",L5,45.5,56,,60.66667,11.0,,1976,FALSE,Fell,ok,Norway,country,TRUE,2741.437869221504
+16707,Mjelleim,,Official,Y,1898,"Sogn Og Fjordane, Norway",H,100.7,,,61.73333,5.93333,,1898,FALSE,Fell,ok,Norway,country,TRUE,1290.7524499893188
+18042,Oterøy,,Official,Y,1928,"Telemark, Norway",L6,246,,,58.88333,9.4,,1928,FALSE,Fell,ok,Norway,country,TRUE,8290.675345654809
+18860,Pollen,,Official,Y,1942,"Nordland, Norway",CM2,253.6,,,66.34833,14.015,,1942,FALSE,Fell,ok,Norway,country,TRUE,1899.4870264194906
+23621,Ski,,Official,Y,1848,"Akershus, Norway",L6,850,,,59.73333,10.86667,,1848,FALSE,Fell,ok,Norway,country,TRUE,78399.94693863389
+24053,Tromøy,,Official,Y,1950,"Aust-Agder, Norway",H,357.4,,,58.47333,8.86667,,1950,FALSE,Fell,ok,Norway,country,TRUE,14638.255825250544
+24057,Trysil,,Official,Y,1927,"Hedmark, Norway",L/LL6,640,,,61.3,12.3,,1927,FALSE,Fell,ok,Norway,country,TRUE,3485.6864770827624
+24094,Tysnes Island,,Official,Y,1884,"Hordaland, Norway",H4,19860,,,60.0,5.61667,,1884,FALSE,Fell,ok,Norway,country,TRUE,1459.9276546867832
+36592,Moss,,Official,Y,2006,"Ostfold, Norway",CO3.6,3763,91,,59.43333,10.7,,2006,FALSE,Fell,ok,Norway,country,TRUE,55494.14614599051
+72530,Oslo,,Official,Yp,2012,"Oslo, Norway",H3-6,4350,109,,59.92991,10.77166,,2012,FALSE,Fell,ok,Norway,country,TRUE,531509.899999049
+80158,Al-Khadhaf,,Official,Yc,2022,"Zufar, Oman",H5-6,22.07,112,,18.36857,53.43335,,2022,FALSE,Fell,ok,Oman,country,TRUE,0.0
+84290,Raja,,Official,Yc,2023,"Al Wusta, Oman",EH3,26.82,113,,20.39568,55.29867,,2023,FALSE,Fell,ok,Oman,country,TRUE,0.206298366189003
+379,Adhi Kot,,Official,Y,1919,"Punjab, Pakistan",EH4,4239,,,32.1,71.8,,1919,FALSE,Fell,ok,Pakistan,country,TRUE,40126.972936544495
+10851,Gambat,,Official,Y,1897,"Sind, Pakistan",L6,6400,,,27.35,68.53333,,1897,FALSE,Fell,ok,Pakistan,country,TRUE,331848.85685495485
+10860,Garhi Yasin,,Official,Y,1917,"Sind, Pakistan","Iron, IIE",380,,,27.88333,68.53333,,1917,FALSE,Fell,ok,Pakistan,country,TRUE,171914.33550629346
+12067,Jajh deh Kot Lalu,,Official,Y,1926,"Sind, Pakistan",EL6,973,,,26.75,68.41667,,1926,FALSE,Fell,ok,Pakistan,country,TRUE,84897.14400238052
+12085,Jhung,,Official,Y,1873,"Punjab, Pakistan",L5,5900,,,31.3,72.38333,,1873,FALSE,Fell,ok,Pakistan,country,TRUE,669923.910323982
+12262,Karkh,,Official,Y,1905,"Baluchistan, Pakistan",L6,22000,,,27.8,67.16667,,1905,FALSE,Fell,ok,Pakistan,country,TRUE,7283.105028654784
+12263,Karloowala,,Official,Y,1955,"Punjab, Pakistan",L6,2950,30,,31.58333,71.6,,1955,FALSE,Fell,ok,Pakistan,country,TRUE,16949.64371440291
+12288,Khairpur,,Official,Y,1873,"Punjab, Pakistan",EL6,13600,,,29.53333,72.3,,1873,FALSE,Fell,ok,Pakistan,country,TRUE,87193.13763656915
+12369,Kulak,,Official,Y,1961,"Baluchistan, Pakistan",L5,453.6,52,,30.73111,66.80222,,1961,FALSE,Fell,ok,Pakistan,country,TRUE,91852.52112277059
+14675,Lodran,,Official,Y,1868,"Punjab, Pakistan",Lodranite,1000,,,29.53333,71.8,,1868,FALSE,Fell,ok,Pakistan,country,TRUE,229789.67252499892
+15414,Mardan,,Official,Y,1948,"North-west Frontier, Pakistan",H5,4500,30,,34.23333,72.08333,,1948,FALSE,Fell,ok,Pakistan,country,TRUE,1307766.434308267
+31302,Rahimyar Khan,,Official,Y,1983,"Punjab, Pakistan",L5,67225,89,,28.225,70.2,,1983,FALSE,Fell,ok,Pakistan,country,TRUE,435701.53003748495
+23611,Sindhri,,Official,Y,1901,"Sind, Pakistan",H5,8400,,,26.21667,69.55,,1901,FALSE,Fell,ok,Pakistan,country,TRUE,8.763732880353924
+23908,Thal,,Official,Y,1950,"North-west Frontier, Pakistan",H6,342,30,,33.4,70.6,,1950,FALSE,Fell,ok,Pakistan,country,TRUE,147994.25179389853
+24189,Visuni,,Official,Y,1915,"Sind, Pakistan",H6,594,,,25.45,70.0,,1915,FALSE,Fell,ok,Pakistan,country,TRUE,2730.9648241460322
+57692,Ladkee,,Official,Y,2012,"Sind, Pakistan",H6,69,102,,24.37778,69.68056,,2012,FALSE,Fell,ok,Pakistan,country,TRUE,14596.516566979884
+71596,Zhob,,Official,Yc,2020,"Baluchistan, Pakistan",H3-4,18964,109,,31.36667,69.56667,,2020,FALSE,Fell,ok,Pakistan,country,TRUE,5722.44082467407
+7758,Dyarrl Island,,Official,Y,1933,"New Ireland, Papua New Guinea",Mesosiderite-A1,188,,,-3.0,151.0,,1933,FALSE,Fell,ok,Papua New Guinea,country,TRUE,2494.901264175773
+12004,Ijopega,,Official,Y,1975,"Eastern Highlands, Papua New Guinea",H6,7330,,,-6.03333,145.36667,,1975,FALSE,Fell,ok,Papua New Guinea,country,TRUE,175588.76501972758
+24181,Villarrica,,Official,Y,1925,"Guaira, Paraguay",Stone-uncl,,,,-25.83333,-56.5,,1925,FALSE,Fell,ok,Paraguay,country,TRUE,93020.76681371845
+70660,Tocache,,Official,Yc,1998,"San Martin, Peru",H5,5140,108,,-8.19633,-76.47733,,1998,FALSE,Fell,ok,Peru,country,TRUE,22959.624992251618
+45817,Carancas,,Official,Y,2007,"Puno, Peru",H4-5,342,93,,-16.66444,-69.04389,,2007,FALSE,Fell,ok,Peru,country,TRUE,9323.748882301896
+5200,Calivo,,Official,Y,1916,"Western Visayas, Philippines",Stone-uncl,2400,,,11.75,122.33333,,1916,FALSE,Fell,ok,Philippines,country,TRUE,217573.27575438315
+18072,Paitan,,Official,Y,1910,"Ilocos, Philippines",H6,515,64,,17.74333,120.45583,,1910,FALSE,Fell,ok,Philippines,country,TRUE,115607.23132102464
+18093,Pampanga,,Official,Y,1859,"Central Luzon, Philippines",L5,10500,,,15.08333,120.7,,1859,FALSE,Fell,ok,Philippines,country,TRUE,1079267.5753750256
+18098,Pantar,,Official,Y,1938,"Central Mindanao, Philippines",H5,2130,,,8.06667,124.28333,,1938,FALSE,Fell,ok,Philippines,country,TRUE,304939.45774935023
+74745,Orconuma,,Official,Yc,2011,"Southern Tagalog, Philippines",H3-4,7800,110,,12.648,121.522,,2011,FALSE,Fell,ok,Philippines,country,TRUE,117728.61592475779
+78556,Ponggo,,Official,Yc,2022,"Cagayan Valley, Philippines",H3-5,2400,111,,16.21686,121.60728,,2022,FALSE,Fell,ok,Philippines,country,TRUE,32821.47079217292
+4957,Baszkówka,,Official,Y,1994,"Warszawa, Poland",L5,15500,78,,52.03333,20.93583,,1994,FALSE,Fell,ok,Poland,country,TRUE,106204.65509914323
+5042,Bialystok,,Official,Y,1827,"Bialystok, Poland",Eucrite-pmict,4000,,,53.1,23.2,,1827,FALSE,Fell,ok,Poland,country,TRUE,274991.1477067418
+10936,Gnadenfrei,,Official,Y,1879,"Walbrzych, Poland",H5,1750,,,50.66667,16.76667,,1879,FALSE,Fell,ok,Poland,country,TRUE,36106.67919993315
+11426,Grüneberg,,Official,Y,1841,"Zielona Gora, Poland",H4,1000,,,51.93333,15.5,,1841,FALSE,Fell,ok,Poland,country,TRUE,195318.3817693261
+11429,Grzempach,,Official,Y,1910,"Pila, Poland",H5,690,,,52.86667,16.63333,,1910,FALSE,Fell,ok,Poland,country,TRUE,20157.931131038975
+14718,Łowicz,,Official,Y,1935,"Skierniewice, Poland",Mesosiderite-A3,59000,,,52.0,19.91667,,1935,FALSE,Fell,ok,Poland,country,TRUE,12923.427165518102
+18901,Pultusk,,Official,Y,1868,"Ostroleka, Poland",H5,250000,,,52.76667,21.26667,,1868,FALSE,Fell,ok,Poland,country,TRUE,8020.990431933871
+22398,Ratyn,,Official,Y,1880,"Konin, Poland",Stone-uncl,910,8,,52.2,17.98333,,1880,FALSE,Fell,ok,Poland,country,TRUE,16451.58655206736
+22796,Sagan,,Official,Y,1636,"Zielona Gora, Poland",Stone-uncl,,,,51.53333,14.88333,,1636,FALSE,Fell,ok,Poland,country,TRUE,4828.66608507983
+23457,Schellin,,Official,Y,1715,"Szczecin, Poland",L,7000,,,53.35,15.05,,1715,FALSE,Fell,ok,Poland,country,TRUE,78702.7398399957
+77489,Antonin,,Official,Yc,2021,"Kalisz, Poland",L4-5,350,111,,51.51346,17.90474,,2021,FALSE,Fell,ok,Poland,country,TRUE,23220.41530868746
+85794,Drelów,,Official,Yc,2025,"Biala Podlaska, Poland",L6,3900,114,,51.87881,22.82666,,2025,FALSE,Fell,ok,Poland,country,TRUE,8284.187377845416
+53829,Sołtmany,,Official,Y,2011,"Suwalki, Poland",L6,1066,100,,54.00883,22.005,,2011,FALSE,Fell,ok,Poland,country,TRUE,7346.671251680676
+5334,Chaves,,Official,Y,1925,"Vila Real, Portugal",Howardite,2945,,,41.93333,-7.46667,,1925,FALSE,Fell,ok,Portugal,country,TRUE,14619.534170447285
+12213,Juromenha,,Official,Y,1968,"Evora, Portugal","Iron, IIIAB",25250,45,,38.74028,-7.27,,1968,FALSE,Fell,ok,Portugal,country,TRUE,1756.0661428414453
+16725,Monte das Fortes,,Official,Y,1950,"Beja, Portugal",L5,4885,8,,38.01667,-8.25,,1950,FALSE,Fell,ok,Portugal,country,TRUE,3033.7462603503286
+18052,Ourique,,Official,Y,1998,"Beja, Portugal",H4,20000,83,,37.60833,-8.28,,1998,FALSE,Fell,ok,Portugal,country,TRUE,2332.020852005511
+18816,Picote,,Official,Y,1843,"Braganca, Portugal",Stone-uncl,,,,41.36667,-6.23333,,1843,FALSE,Fell,ok,Portugal,country,TRUE,1436.19403692943
+18876,Portugal,,Official,Y,1796,"Evora, Portugal",Stone-uncl,4500,,,38.5,-8.0,,1796,FALSE,Fell,ok,Portugal,country,TRUE,15465.995987659735
+12231,Kakowa,,Official,Y,1858,"Caras-Severin, Romania",L6,577,,,45.116667,21.583333,,1858,FALSE,Fell,ok,Romania,country,TRUE,6720.249586972718
+16628,Mezö-Madaras,,Official,Y,1852,"Mures, Romania",L3.7,22700,,,46.6,24.433333,,1852,FALSE,Fell,ok,Romania,country,TRUE,23004.03075553989
+16709,Mocs,,Official,Y,1882,"Cluj, Romania",L5-6,300000,,,46.8,24.03333,,1882,FALSE,Fell,ok,Romania,country,TRUE,9933.91314382846
+17995,Ohaba,,Official,Y,1857,"Alba, Romania",H5,16250,,,46.06667,23.783333,,1857,FALSE,Fell,ok,Romania,country,TRUE,4192.8208690191
+23670,Sopot,,Official,Y,1927,"Dolj, Romania",H5,958,,,44.41667,23.5,,1927,FALSE,Fell,ok,Romania,country,TRUE,10888.677888522287
+23888,Tauti,,Official,Y,1937,"Arad, Romania",L6,21000,56,,46.283333,21.916667,,1937,FALSE,Fell,ok,Romania,country,TRUE,3190.3451872139963
+30413,Zsadany,,Official,Y,1875,"Timis, Romania",H5,552,,,45.916666,21.216667,,1875,FALSE,Fell,ok,Romania,country,TRUE,11315.828462477411
+51706,Pleşcoi,,Official,Y,2008,"Buzau, Romania",L5-6,6913,98,,45.275,26.70972,,2008,FALSE,Fell,ok,Romania,country,TRUE,27321.564597348894
+4947,Barnaul,,Official,Y,1904,"Altayskiy kray, Russia",H5,23.2,,,52.73333,84.08333,,1904,FALSE,Fell,ok,Russia,country,TRUE,0.00035366404573528135
+5098,Boguslavka,,Official,Y,1916,"Primorskiy kray, Russia","Iron, IIAB",256000,,,44.55,131.63333,,1916,FALSE,Fell,ok,Russia,country,TRUE,551.9802041870485
+5112,Boriskino,,Official,Y,1930,"Orenburgskaya oblast', Russia",CM2,1342,,,54.23333,52.48333,,1930,FALSE,Fell,ok,Russia,country,TRUE,483.0512576901297
+5114,Borodino,,Official,Y,1812,"Moskovskaya oblast', Russia",H5,500,,,55.46667,35.86667,,1812,FALSE,Fell,ok,Russia,country,TRUE,5789.315875838587
+5140,Brient,,Official,Y,1933,"Orenburgskaya oblast', Russia",Eucrite-pmict,219,,,52.13333,59.31667,,1933,FALSE,Fell,ok,Russia,country,TRUE,788.4407765399665
+6649,Demina,,Official,Y,1911,"Altayskiy kray, Russia",L6,16400,,,51.46667,84.76667,,1911,FALSE,Fell,ok,Russia,country,TRUE,29.629658423212106
+7718,Doroninsk,,Official,Y,1805,"Chitinskaya oblast', Russia",H5-7,3891,,,51.2,112.3,,1805,FALSE,Fell,ok,Russia,country,TRUE,432.16996016865596
+10926,Glasatovo,,Official,Y,1918,"Tverskaya oblast', Russia",H4,152000,,,57.35,37.61667,,1918,FALSE,Fell,ok,Russia,country,TRUE,11981.233681560989
+11206,Grosnaja,,Official,Y,1861,"Chechenskaya Respublika, Russia",CV3,3500,,,43.66667,45.38333,,1861,FALSE,Fell,ok,Russia,country,TRUE,43758.18934091409
+11995,Ichkala,,Official,Y,1936,"Tomskaya oblast', Russia",H6,3973,,,58.2,82.93333,,1936,FALSE,Fell,ok,Russia,country,TRUE,519.7544461965193
+12229,Kainsaz,,Official,Y,1937,"Respublika Tatarstan, Russia",CO3.2,200000,,,55.43333,53.25,,1937,FALSE,Fell,ok,Russia,country,TRUE,899.2149542120134
+12297,Khmelevka,,Official,Y,1929,"Omskaya oblast', Russia",L5,6109,,,56.75,75.33333,,1929,FALSE,Fell,ok,Russia,country,TRUE,10.071280018426478
+12306,Kikino,,Official,Y,1809,"Smolenskaya oblast', Russia",H6,195,,,55.0,34.0,,1809,FALSE,Fell,ok,Russia,country,TRUE,678.9252607697545
+12355,Krasnoi-Ugol,,Official,Y,1829,"Ryazanskaya oblast', Russia",L6,2440,,,54.03333,40.9,,1829,FALSE,Fell,ok,Russia,country,TRUE,2002.1566504057193
+12357,Krasnyi Klyuch,,Official,Y,1946,"Respublika Bashkortostan, Russia",H5,4000,,,54.33333,56.08333,,1946,FALSE,Fell,ok,Russia,country,TRUE,9852.608611016858
+12363,Krutikha,,Official,Y,1906,"Novosibirskaya oblast', Russia",OC,845.2,60,,56.8,77.0,,1906,FALSE,Fell,ok,Russia,country,TRUE,131.39141491241753
+12377,Kunashak,,Official,Y,1949,"Chelyabinskaya oblast', Russia",L6,200000,6,,55.78333,61.36667,,1949,FALSE,Fell,ok,Russia,country,TRUE,1394.535029160011
+12383,Kutais,,Official,Y,1977,"Krasnodarskiy kray, Russia",H5,23,56,,44.51667,39.3,,1977,FALSE,Fell,ok,Russia,country,TRUE,307.1416940682361
+12385,Kuznetzovo,,Official,Y,1932,"Novosibirskaya oblast', Russia",L6,4047,,,55.2,75.33333,,1932,FALSE,Fell,ok,Russia,country,TRUE,812.8093146319443
+12743,Lavrentievka,,Official,Y,1938,"Orenburgskaya oblast', Russia",L6,800,,,52.45,51.56667,,1938,FALSE,Fell,ok,Russia,country,TRUE,857.6688304692697
+15409,Manych,,Official,Y,1951,"Kalmykiya-Khal'mg Tangch, Russia",LL3.4,3555,7,,45.81667,44.63333,,1951,FALSE,Fell,ok,Russia,country,TRUE,5712.78895494021
+15426,Marjalahti,,Official,Y,1902,"Respublika Kareliya, Russia","Pallasite, PMG",45000,,,61.5,30.5,,1902,FALSE,Fell,ok,Russia,country,TRUE,102.45635830884686
+16977,Nikolskoe,,Official,Y,1954,"Moskovskaya oblast', Russia",L4,6000,6,,56.11667,37.33333,,1954,FALSE,Fell,ok,Russia,country,TRUE,26721.714502245588
+17933,Novo-Urei,,Official,Y,1886,"Respublika Mordoviya, Russia",Ureilite,1900,,,54.81667,46.0,,1886,FALSE,Fell,ok,Russia,country,TRUE,732.2967365851093
+17934,Novy-Ergi,,Official,Y,1662,"Novgorodskaya oblast', Russia",Stone-uncl,,13,,58.55,31.33333,,1662,FALSE,Fell,ok,Russia,country,TRUE,122841.5945649535
+17979,Ochansk,,Official,Y,1887,"Permskaya oblast', Russia",H4,500000,,,57.78333,55.26667,,1887,FALSE,Fell,ok,Russia,country,TRUE,1048.3432484923349
+18019,Omolon,,Official,Y,1981,"Magadanskaya oblast', Russia","Pallasite, PMG",250000,72,,64.02,161.80833,,1981,FALSE,Fell,ok,Russia,country,TRUE,0.0
+18177,Pavlovka,,Official,Y,1882,"Saratovskaya oblast', Russia",Howardite,2000,,,52.03333,43.0,,1882,FALSE,Fell,ok,Russia,country,TRUE,1266.890823575254
+18798,Pervomaisky,,Official,Y,1933,"Vladimirskaya oblast', Russia",L6,66000,,,56.63333,39.43333,,1933,FALSE,Fell,ok,Russia,country,TRUE,1307.2485291185808
+18799,Pesyanoe,,Official,Y,1933,"Kurganskaya oblast', Russia",Aubrite,3393,13,,55.5,66.08333,,1933,FALSE,Fell,ok,Russia,country,TRUE,258.65702688673093
+22376,Rakovka,,Official,Y,1878,"Orlovskaya oblast', Russia",L6,9000,,,52.98333,37.03333,,1878,FALSE,Fell,ok,Russia,country,TRUE,6041.712045420246
+22590,Repeev Khutor,,Official,Y,1933,"Astrakhanskaya oblast', Russia","Iron, IIF",7000,,,48.6,45.66667,,1933,FALSE,Fell,ok,Russia,country,TRUE,27460.184755247654
+23176,Saratov,,Official,Y,1918,"Saratovskaya oblast', Russia",L4,200000,,,52.55,46.55,,1918,FALSE,Fell,ok,Russia,country,TRUE,4392.570706453935
+23509,Sevrukovo,,Official,Y,1874,"Belgorodskaya oblast', Russia",L5,101000,,,50.61667,36.6,,1874,FALSE,Fell,ok,Russia,country,TRUE,420128.17064286995
+23593,Sikhote-Alin,,Official,Y,1947,"Primorskiy kray, Russia","Iron, IIAB",2.30E+07,,,46.16,134.65333,,1947,FALSE,Fell,ok,Russia,country,TRUE,173.41111985687166
+23645,Slobodka,,Official,Y,1818,"Smolenskaya oblast', Russia",L4,2750,13,,55.0,35.0,,1818,FALSE,Fell,ok,Russia,country,TRUE,3731.723050126122
+23717,Stavropol,,Official,Y,1857,"Stavropol'skiy kray, Russia",L6,1500,,,45.05,41.98333,,1857,FALSE,Fell,ok,Russia,country,TRUE,450241.84717582527
+23724,Sterlitamak,,Official,Y,1990,"Respublika Bashkortostan, Russia","Iron, IIIAB",325000,70,,53.66667,55.98333,,1990,FALSE,Fell,ok,Russia,country,TRUE,270003.82812376996
+23745,Sungach,,Official,Y,1935,"Primorskiy kray, Russia",H5,637,,,44.86667,133.16667,,1935,FALSE,Fell,ok,Russia,country,TRUE,2704.0356107779817
+24004,Timochin,,Official,Y,1807,"Kaluzhskaya oblast', Russia",H5,65500,,,54.5,35.2,,1807,FALSE,Fell,ok,Russia,country,TRUE,453.71451176915855
+24037,Tounkin,,Official,Y,1824,"Respublika Buryatiya, Russia",OC,2000,,,51.73333,102.53333,,1824,FALSE,Fell,ok,Russia,country,TRUE,4527.158079680055
+24095,Tyumen,,Official,Y,1903,"Tyumenskaya oblast', Russia",Iron,750,13,,57.16667,65.53333,,1903,FALSE,Fell,ok,Russia,country,TRUE,612618.8051269411
+24121,Undulung,,Official,Y,1986,"Respublika Sakha(Yakutiya), Russia",L4,113.4,86,,66.13889,124.76667,,1986,FALSE,Fell,ok,Russia,country,TRUE,0.0
+24158,Vengerovo,,Official,Y,1950,"Novosibirskaya oblast', Russia",H5,10800,,,56.13333,77.26667,,1950,FALSE,Fell,ok,Russia,country,TRUE,180.16919509042054
+24165,Verkhne Tschirskaia,,Official,Y,1843,"Volgogradskaya oblast', Russia",H5,8000,,,48.41667,43.2,,1843,FALSE,Fell,ok,Russia,country,TRUE,1291.483019039397
+24169,Vetluga,,Official,Y,1949,"Nizhegorodskaya oblast', Russia",Eucrite-mmict,750,55,,57.8,45.8,,1949,FALSE,Fell,ok,Russia,country,TRUE,10274.356181997464
+30395,Zavetnoe,,Official,Y,1952,"Rostovskaya oblast', Russia",L6,800,6,,47.13333,43.9,,1952,FALSE,Fell,ok,Russia,country,TRUE,8564.47249032526
+61696,Annama,,Official,Yc,2014,"Murmanskaya oblast', Russia",H5,167.9,104,,68.77491,30.78726,,2014,FALSE,Fell,ok,Russia,country,TRUE,0.0
+57165,Chelyabinsk,,Official,Y,2013,"Chelyabinskaya oblast', Russia",LL5,1000000,102,,54.81667,61.11667,,2013,FALSE,Fell,ok,Russia,country,TRUE,10221.209189616411
+64938,Degtevo,,Official,Yc,2016,"Rostovskaya oblast', Russia",H5,2098,106,,49.16,40.66167,,2016,FALSE,Fell,ok,Russia,country,TRUE,3710.5174939140106
+86312,Okulovka,,Official,Yc,2025,"Novgorodskaya oblast', Russia",LL6,528,114,,58.4,33.26667,,2025,FALSE,Fell,ok,Russia,country,TRUE,11581.961493045967
+67709,Ozerki,,Official,Yc,2018,"Lipetskaya oblast', Russia",L6,6500,107,,52.8014,38.17113,,2018,FALSE,Fell,ok,Russia,country,TRUE,1403.6788226010588
+22780,Ruhobobo,,Official,Y,1976,"Ruhengeri, Rwanda",L6,465.5,55,,-1.45,29.83333,,1976,FALSE,Fell,ok,Rwanda,country,TRUE,169980.8659492623
+446,Al Rais,,Official,Y,1957,"Al Madinah, Saudi Arabia",CR2-an,160,27,,24.41667,39.51667,,1957,FALSE,Fell,ok,Saudi Arabia,country,TRUE,694990.192942663
+11870,Hedjaz,,Official,Y,1910,"Tabuk, Saudi Arabia",L3.7-6,6100,,,27.33333,35.66667,,1910,FALSE,Fell,ok,Saudi Arabia,country,TRUE,21657.793077829927
+22395,Ras Tanura,,Official,Y,1961,"Ash Sharqiyah, Saudi Arabia",H6,6.1,21,,26.66667,50.15,,1961,FALSE,Fell,ok,Saudi Arabia,country,TRUE,58950.12477321783
+23885,Tathlith,,Official,Y,1967,"Asir, Saudi Arabia",L6,2500,43,,19.38333,43.73333,,1967,FALSE,Fell,ok,Saudi Arabia,country,TRUE,651.2581201710925
+5187,Cacak,,Official,Y,1919,"Serbia, Serbia and Montenegro",OC,212,27,,43.83889,20.33333,,1919,FALSE,Fell,ok,Serbia and Montenegro,country,TRUE,93867.75495544993
+11440,Guêa,,Official,Y,1891,"Serbia, Serbia and Montenegro",Stone-uncl,1915,,,43.76667,20.23333,,1891,FALSE,Fell,ok,Serbia and Montenegro,country,TRUE,11314.494109308594
+12078,Jelica,,Official,Y,1889,"Serbia, Serbia and Montenegro",LL6,34000,,,43.83333,20.44167,,1889,FALSE,Fell,ok,Serbia and Montenegro,country,TRUE,63239.319300411
+23661,Soko-Banja,,Official,Y,1877,"Serbia, Serbia and Montenegro",LL4,80000,,,43.66667,21.86667,,1877,FALSE,Fell,ok,Serbia and Montenegro,country,TRUE,9759.008092699056
+11207,Gross-Divina,,Official,Y,1837,"Stredoslovensky, Slovakia",H5,10500,,,49.26667,18.71667,,1837,FALSE,Fell,ok,Slovakia,country,TRUE,122590.12577165387
+16893,Nagy-Borové,,Official,Y,1895,"Stredoslovensky, Slovakia",L5,6100,,,49.16667,19.5,,1895,FALSE,Fell,ok,Slovakia,country,TRUE,9961.259158801819
+53810,Košice,,Official,Y,2010,"Vychodoslovensky, Slovakia",H5,4300,100,,48.76367,21.17633,,2010,FALSE,Fell,ok,Slovakia,country,TRUE,158465.73500385613
+84016,Pusté Úlany,,Official,Yc,2022,"Zapadoslovensky, Slovakia",H5,8.55,113,,48.2325,17.58642,,2022,FALSE,Fell,ok,Slovakia,country,TRUE,28072.623071160197
+4906,Avce,,Official,Y,1908,Slovenia,"Iron, IIAB",1230,,,46.0,13.5,,1908,FALSE,Fell,ok,Slovenia,country,TRUE,35735.25265593678
+51589,Jesenice,,Official,Y,2009,Slovenia,L6,3667,98,,46.42137,14.05217,,2009,FALSE,Fell,ok,Slovenia,country,TRUE,34831.482557942436
+72430,Novo Mesto,,Official,Yc,2020,Slovenia,L5,720,109,,45.81683,15.1125,,2020,FALSE,Fell,ok,Slovenia,country,TRUE,42021.98027288793
+5169,Bur-Gheluai,,Official,Y,1919,"Mudug, Somalia",H5,120000,,,5.0,48.0,,1919,FALSE,Fell,ok,Somalia,country,TRUE,13840.009579370319
+10044,Ergheo,,Official,Y,1889,"Shabeellaha Hoose, Somalia",L5,20000,,,1.16667,44.16667,,1889,FALSE,Fell,ok,Somalia,country,TRUE,262.9919195920229
+82034,Boorama,,Official,Yc,2023,"Awdal, Somalia",CO3,13700,113,,9.94,43.152,,2023,FALSE,Fell,ok,Somalia,country,TRUE,372217.0665273139
+5023,Benoni,,Official,Y,1943,"Gauteng, South Africa",H6,3880,,,-26.16667,28.41667,,1943,FALSE,Fell,ok,South Africa,country,TRUE,661110.7572113622
+5397,Cold Bokkeveld,,Official,Y,1838,"Western Cape, South Africa",CM2,5200,,,-33.13333,19.38333,,1838,FALSE,Fell,ok,South Africa,country,TRUE,5880.434358127993
+5474,Cronstad,,Official,Y,1877,"Free State, South Africa",H5,3650,,,-27.7,27.3,,1877,FALSE,Fell,ok,South Africa,country,TRUE,27974.03613492566
+5513,Daniel's Kuil,,Official,Y,1868,"Northern Cape, South Africa",EL6,1064,,,-28.2,24.56667,,1868,FALSE,Fell,ok,South Africa,country,TRUE,273.03615976958537
+7642,Diep River,,Official,Y,1906,"Western Cape, South Africa",L6,1000,,,-33.75,18.56667,,1906,FALSE,Fell,ok,South Africa,country,TRUE,151294.1072576212
+12000,Idutywa,,Official,Y,1956,"Eastern Cape, South Africa",H5,3457,8,,-32.1,28.33333,,1956,FALSE,Fell,ok,South Africa,country,TRUE,39777.83261653463
+12065,Jackalsfontein,,Official,Y,1903,"Western Cape, South Africa",L6,48000,,,-32.5,21.9,,1903,FALSE,Fell,ok,South Africa,country,TRUE,65.59958760062233
+12756,Leeuwfontein,,Official,Y,1912,"Gauteng, South Africa",L6,460,,,-25.66667,28.36667,,1912,FALSE,Fell,ok,South Africa,country,TRUE,652651.0131090666
+14646,Lichtenberg,,Official,Y,1973,"North West, South Africa",H6,4000,58,,-26.15,26.18333,,1973,FALSE,Fell,ok,South Africa,country,TRUE,56370.09505177392
+15372,Macibini,,Official,Y,1936,"KwaZulu/Natal, South Africa",Eucrite-pmict,1995,,,-28.83333,31.95,,1936,FALSE,Fell,ok,South Africa,country,TRUE,165488.56626825305
+15400,Malvern,,Official,Y,1933,"Free State, South Africa",Eucrite-pmict,807,53,,-29.45,26.76667,,1933,FALSE,Fell,ok,South Africa,country,TRUE,1936.239527185792
+16717,Molteno,,Official,Y,1953,"Eastern Cape, South Africa",Howardite,150,,,-31.25,26.46667,,1953,FALSE,Fell,ok,South Africa,country,TRUE,249.15203398058657
+16983,N'Kandhla,,Official,Y,1912,"KwaZulu/Natal, South Africa","Iron, IID",17200,,,-28.56667,30.7,,1912,FALSE,Fell,ok,South Africa,country,TRUE,12799.69670746874
+18832,Piquetberg,,Official,Y,1881,"Western Cape, South Africa",H,37,,,-32.86667,18.71667,,1881,FALSE,Fell,ok,South Africa,country,TRUE,34913.39268794489
+22357,Queen's Mercy,,Official,Y,1925,"Eastern Cape, South Africa",H6,7000,,,-30.11667,28.7,,1925,FALSE,Fell,ok,South Africa,country,TRUE,34764.40851931031
+23090,St. Mark's,,Official,Y,1903,"Eastern Cape, South Africa",EH5,13780,,,-32.01667,27.41667,,1903,FALSE,Fell,ok,South Africa,country,TRUE,14500.507194482982
+24321,Witklip Farm,,Official,Y,1918,"Mpumalanga, South Africa",H5,22,,,-26.0,30.0,,1918,FALSE,Fell,ok,South Africa,country,TRUE,1179.0215355076361
+24323,Wittekrantz,,Official,Y,1880,"Western Cape, South Africa",L5,2200,,,-32.5,23.0,,1880,FALSE,Fell,ok,South Africa,country,TRUE,86.81175063177943
+85466,Nqweba,,Official,Yc,2024,"Eastern Cape, South Africa",Howardite,530,114,,-33.39567,25.34183,,2024,FALSE,Fell,ok,South Africa,country,TRUE,4237.586639051344
+7754,Duwun,,Official,Y,1943,South Korea,L6,2117,59,,33.43333,127.26667,,1943,FALSE,Fell,ok,South Korea,country,TRUE,0.0
+11467,Gyokukei,,Official,Y,1930,"Cholla-namdo, South Korea",OC,1320,12,,35.0,127.5,,1930,FALSE,Fell,ok,South Korea,country,TRUE,179960.34536090394
+24123,Unkoku,,Official,Y,1924,"Cholla-namdo, South Korea",OC,1000,,,34.8,127.0,,1924,FALSE,Fell,ok,South Korea,country,TRUE,12168.725804199996
+60214,Jinju,,Official,Y,2014,"Gyeongsangnam-do, South Korea",H5,34000,103,,35.28,128.12333,,2014,FALSE,Fell,ok,South Korea,country,TRUE,118521.8003167553
+12251,Kapoeta,,Official,Y,1942,South Sudan,Howardite,11355,,,4.7,33.63333,,1942,FALSE,Fell,ok,South Sudan,country,TRUE,446883.1151711083
+15394,Malakal,,Official,Y,1970,South Sudan,L5,2000,50,,9.5,31.75,,1970,FALSE,Fell,ok,South Sudan,country,TRUE,74916.1886590729
+15421,Maridi,,Official,Y,1941,South Sudan,H6,3200,30,,4.66667,29.25,,1941,FALSE,Fell,ok,South Sudan,country,TRUE,58.61706700921058
+59522,Ardón,,Official,Y,1931,"Castilla y Leon, Spain",L6,5.48,103,,42.43633,-5.5605,,1931,FALSE,Fell,ok,Spain,country,TRUE,4960.841044687744
+4944,Barcelona (stone),,Official,Y,1704,"Cataluna, Spain",L6,,,,41.36667,2.16667,,1704,FALSE,Fell,ok,Spain,country,TRUE,2720356.9516602503
+4946,Barea,,Official,Y,1842,"La Rioja, Spain",Mesosiderite-A1,3200,,,42.38333,-2.5,,1842,FALSE,Fell,ok,Spain,country,TRUE,180866.6343108378
+5029,Berlanguillas,,Official,Y,1811,"Castilla y Leon, Spain",L6,1440,,,41.68333,-3.8,,1811,FALSE,Fell,ok,Spain,country,TRUE,6247.1950806283785
+5185,Cabezo de Mayo,,Official,Y,1870,"Murcia, Spain",L/LL6,25000,,,37.98333,-1.16667,,1870,FALSE,Fell,ok,Spain,country,TRUE,530283.321207104
+5251,Cañellas,,Official,Y,1861,"Cataluna, Spain",H4,945,,,41.25,1.66667,,1861,FALSE,Fell,ok,Spain,country,TRUE,152718.96145921617
+5252,Cangas de Onis,,Official,Y,1866,"Asturias, Spain",H5,34000,,,43.38333,-5.15,,1866,FALSE,Fell,ok,Spain,country,TRUE,11175.079107763453
+11439,Guareña,,Official,Y,1892,"Extremadura, Spain",H6,39000,,,38.73333,-6.01667,,1892,FALSE,Fell,ok,Spain,country,TRUE,1354.697250828864
+14708,Los Martinez,,Official,Y,1894,"Valenciana, Spain",L6,25,,,38.0,-0.83333,,1894,FALSE,Fell,ok,Spain,country,TRUE,43328.41411334304
+15382,Madrid,,Official,Y,1896,"Madrid, Spain",L6,400,,,40.41667,-3.71667,,1896,FALSE,Fell,ok,Spain,country,TRUE,3307068.1314467164
+16715,Molina,,Official,Y,1858,"Murcia, Spain",H5,144000,,,38.11667,-1.16667,,1858,FALSE,Fell,ok,Spain,country,TRUE,105598.11191254527
+17959,Nulles,,Official,Y,1851,"Cataluna, Spain",H6,5000,,,41.63333,0.75,,1851,FALSE,Fell,ok,Spain,country,TRUE,36505.46411515956
+17997,Ojuelos Altos,,Official,Y,1926,"Andalucia, Spain",L6,5850,,,38.18333,-5.4,,1926,FALSE,Fell,ok,Spain,country,TRUE,2686.768279689401
+18012,Oliva-Gandia,,Official,Y,1520,"Valenciana, Spain",Stone-uncl,,,,39.0,-0.03333,,1520,FALSE,Fell,ok,Spain,country,TRUE,17148.879771562926
+18013,Olivenza,,Official,Y,1924,"Extremadura, Spain",LL5,150000,,,38.71667,-7.06667,,1924,FALSE,Fell,ok,Spain,country,TRUE,11088.300286640544
+18015,Olmedilla de Alarcón,,Official,Y,1929,"Castilla-La Mancha, Spain",H5,40000,,,39.56667,-2.1,,1929,FALSE,Fell,ok,Spain,country,TRUE,1122.3373844402283
+18058,Oviedo,,Official,Y,1856,"Asturias, Spain",H5,205,,,43.4,-5.86667,,1856,FALSE,Fell,ok,Spain,country,TRUE,271268.395102348
+22360,Quesa,,Official,Y,1898,"Valenciana, Spain","Iron, IAB-ung",10750,,,39.0,-0.66667,,1898,FALSE,Fell,ok,Spain,country,TRUE,28762.4320762864
+22584,Reliegos,,Official,Y,1947,"Castilla y Leon, Spain",L5,17300,,,42.475,-5.33333,,1947,FALSE,Fell,ok,Spain,country,TRUE,3317.012973527993
+22641,Roda,,Official,Y,1871,"Aragon, Spain",Diogenite,400,,,42.3,0.55,,1871,FALSE,Fell,ok,Spain,country,TRUE,617.5456035997097
+23495,Sena,,Official,Y,1773,"Aragon, Spain",H4,4000,,,41.71667,-0.05,,1773,FALSE,Fell,ok,Spain,country,TRUE,1054.5542526034794
+23508,Sevilla,,Official,Y,1862,"Andalucia, Spain",LL4,180,,,37.41667,-6.0,,1862,FALSE,Fell,ok,Spain,country,TRUE,908582.9813377322
+45984,Puerto Lápice,,Official,Y,2007,"Castilla-La Mancha, Spain",Eucrite-br,500,93,,39.35,-3.51667,,2007,FALSE,Fell,ok,Spain,country,TRUE,2926.292321003354
+78152,Traspena,,Official,Yc,2021,"Galicia, Spain",L5,527,111,,42.87117,-7.323,,2021,FALSE,Fell,ok,Spain,country,TRUE,6064.529993018847
+24179,Villalbeto de la Peña,,Official,Y,2004,"Castilla y Leon, Spain",L6,3500,88,,42.8,-4.66667,,2004,FALSE,Fell,ok,Spain,country,TRUE,1301.0376368806078
+16851,Mulletiwu,,Official,Y,1795,"Northern, Sri Lanka",L,25.5,,,9.33333,80.83333,,1795,FALSE,Fell,ok,Sri Lanka,country,TRUE,2674.4035834783526
+12235,Kalugalatenna,,Official,Yc,2003,"Central, Sri Lanka",L6,5000,88,,7.31667,80.55,,2003,FALSE,Fell,ok,Sri Lanka,country,TRUE,559659.035720905
+12299,Khor Temiki,,Official,Y,1932,"Ash Sharqiyah, Sudan",Aubrite,3200,,,16.0,36.0,,1932,FALSE,Fell,ok,Sudan,country,TRUE,106.88253393024206
+12300,Kidairat,,Official,Y,1983,"Kurdufan, Sudan",H6,100000,70,,14.0,28.0,,1983,FALSE,Fell,ok,Sudan,country,TRUE,8560.309691867977
+12316,Kingai,,Official,Y,1967,"Darfur, Sudan",H6,67.4,43,,11.63333,24.68333,,1967,FALSE,Fell,ok,Sudan,country,TRUE,127094.20340793431
+16954,New Halfa,,Official,Y,1994,"Ash Sharqiyah, Sudan",L4,12000,78,,15.36667,35.68333,,1994,FALSE,Fell,ok,Sudan,country,TRUE,178027.9861849025
+24118,Umm Ruaba,,Official,Y,1966,"Kurdufan, Sudan",L5,1700,40,,13.46667,31.21667,,1966,FALSE,Fell,ok,Sudan,country,TRUE,3183.2356052528326
+447,Al Zarnkh,,Official,Y,2001,"Kurdufan, Sudan",LL5,700,88,,13.66033,28.96,,2001,FALSE,Fell,ok,Sudan,country,TRUE,393.53721011392776
+48915,Almahata Sitta,,Official,Y,2008,"Nahr an Nil, Sudan",Ureilite-an,3950,96,,20.74575,32.41275,Coords are near center of strewnfield,2008,FALSE,Fell,ok,Sudan,country,TRUE,15.253010095097121
+7755,Dwaleni,,Official,Y,1970,"Shiselweni, Swaziland",H4-6,3230,50,,-27.2,31.31667,,1970,FALSE,Fell,ok,Swaziland,country,TRUE,32467.399762326815
+7776,Ekeby,,Official,Y,1939,"Malmohus, Sweden",H4,3336,,,56.03333,13.0,,1939,FALSE,Fell,ok,Sweden,country,TRUE,19431.37283486656
+11479,Hallingeberg,,Official,Y,1944,"Kalmar, Sweden",L3.4,1456,,,57.81667,16.23333,,1944,FALSE,Fell,ok,Sweden,country,TRUE,958.1539608041983
+11869,Hedeskoga,,Official,Y,1922,"Malmohus, Sweden",H5,3500,,,55.46667,13.78333,,1922,FALSE,Fell,ok,Sweden,country,TRUE,26372.978868204948
+11878,Hessle,,Official,Y,1869,"Uppsala, Sweden",H5,20000,,,59.85,17.66667,,1869,FALSE,Fell,ok,Sweden,country,TRUE,176523.8912042852
+11893,Hökmark,,Official,Y,1954,"Vasterbottens, Sweden",L4,305.5,20,,64.43333,21.2,,1954,FALSE,Fell,ok,Sweden,country,TRUE,336.21153036516625
+12461,Långhalsen,,Official,Y,1947,"Sodermanlands, Sweden",L6,2300,20,,58.85,16.73333,,1947,FALSE,Fell,ok,Sweden,country,TRUE,4140.654438894917
+14650,Lillaverke,,Official,Y,1930,"Kalmar, Sweden",H5,6862,20,,56.65,15.86667,,1930,FALSE,Fell,ok,Sweden,country,TRUE,4874.078674993286
+14755,Lundsgård,,Official,Y,1889,"Kristianstads, Sweden",L6,11000,20,,56.21667,13.03333,,1889,FALSE,Fell,ok,Sweden,country,TRUE,15480.759716391769
+23712,Ställdalen,,Official,Y,1876,"Orebro, Sweden",H5,34000,,,59.93333,14.95,,1876,FALSE,Fell,ok,Sweden,country,TRUE,3732.593472684486
+5341,Chervettaz,,Official,Y,1901,"Fribourg, Switzerland",L5,705,,,46.55,6.81667,,1901,FALSE,Fell,ok,Switzerland,country,TRUE,74365.8841500406
+15486,Menziswyl,,Official,Y,1903,"Fribourg, Switzerland",L5,28.9,78,,46.81867,7.21817,,1903,FALSE,Fell,ok,Switzerland,country,TRUE,119310.05733786678
+24108,Ulmiz,,Official,Y,1926,"Fribourg, Switzerland",H3-6,76.5,,,46.93333,7.21667,,1926,FALSE,Fell,ok,Switzerland,country,TRUE,53674.39955315073
+24136,Utzenstorf,,Official,Y,1928,"Bern, Switzerland",H5,3422,,,47.11667,7.55,,1928,FALSE,Fell,ok,Switzerland,country,TRUE,106142.49777832045
+462,Aleppo,,Official,Y,1873,"Halab, Syria",L6,3200,,,36.23333,37.13333,,1873,FALSE,Fell,ok,Syria,country,TRUE,2855361.4379813243
+5338,Chela,,Official,Y,1988,"Shinyanga, Tanzania",H4,2936,68,,-3.66667,32.5,,1988,FALSE,Fell,ok,Tanzania,country,TRUE,47876.48132666145
+12049,Ishinga,,Official,Y,1954,"Mbeya, Tanzania",H,1300,10,,-8.93333,33.8,,1954,FALSE,Fell,ok,Tanzania,country,TRUE,16697.026850383132
+12063,Ivuna,,Official,Y,1938,"Mbeya, Tanzania",CI1,704.5,,,-8.41667,32.43333,,1938,FALSE,Fell,ok,Tanzania,country,TRUE,33428.37434408113
+12258,Karatu,,Official,Y,1963,"Arusha, Tanzania",LL6,2220,,,-3.5,35.58333,,1963,FALSE,Fell,ok,Tanzania,country,TRUE,40759.471737617256
+15395,Malampaka,,Official,Y,1930,"Shinyanga, Tanzania",H,470,,,-3.13333,33.51667,,1930,FALSE,Fell,ok,Tanzania,country,TRUE,52741.40723308857
+18792,Peramiho,,Official,Y,1899,"Ruvuma, Tanzania",Eucrite-mmict,165,,,-10.66667,35.5,,1899,FALSE,Fell,ok,Tanzania,country,TRUE,52341.439865339475
+22783,Rupota,,Official,Y,1949,"Lindi, Tanzania",L4-6,6000,,,-10.26667,38.76667,,1949,FALSE,Fell,ok,Tanzania,country,TRUE,38801.447989508815
+24106,Ufana,,Official,Y,1957,"Arusha, Tanzania",EL6,189.2,10,,-4.26667,35.35,,1957,FALSE,Fell,ok,Tanzania,country,TRUE,60918.517466722245
+4934,Ban Rong Du,,Official,Y,1993,"Phetchabun, Thailand","Iron, ungrouped",16700,82,,16.66667,101.18333,,1993,FALSE,Fell,ok,Thailand,country,TRUE,43235.43569045278
+5345,Chiang Khan,,Official,Y,1981,"Loei, Thailand",H6,367,60,,17.9,101.63333,,1981,FALSE,Fell,ok,Thailand,country,TRUE,64971.58688730185
+16899,Nakhon Pathom,,Official,Y,1923,"Nakhon Pathom, Thailand",L6,23200,39,,13.73333,100.08333,,1923,FALSE,Fell,ok,Thailand,country,TRUE,226790.9571415719
+5504,Dahmani,,Official,Y,1981,"Al Qasrayn, Tunisia",LL6,18000,60,,35.61667,8.83333,,1981,FALSE,Fell,ok,Tunisia,country,TRUE,11619.216134348027
+7657,Djoumine,,Official,Y,1999,"Banzart, Tunisia",H5-6,10000,84,,36.95,9.55,,1999,FALSE,Fell,ok,Tunisia,country,TRUE,11453.481414075159
+23512,Sfax,,Official,Y,1989,"Safaqis, Tunisia",L6,7000,69,,34.75,10.71667,,1989,FALSE,Fell,ok,Tunisia,country,TRUE,640972.9715878484
+23884,Tatahouine,,Official,Y,1931,"Tatawin, Tunisia",Diogenite,12000,,,32.95,10.41667,,1931,FALSE,Fell,ok,Tunisia,country,TRUE,85342.87117288575
+5018,Beni M'hira,,Official,Y,2001,"Tatawin, Tunisia",L6,19000,87,,32.86667,10.8,,2001,FALSE,Fell,ok,Tunisia,country,TRUE,5651.683785703881
+433,Akyumak,,Official,Y,1981,"Agri, Turkey","Iron, IVA",50000,68,,39.91667,42.81667,,1981,FALSE,Fell,ok,Turkey,country,TRUE,3039.309894337629
+5177,Bursa,,Official,Y,1946,"Bursa, Turkey",L6,25000,39,,40.2,29.23333,,1946,FALSE,Fell,ok,Turkey,country,TRUE,139409.77746538393
+5250,Çanakkale,,Official,Y,1964,"Canakkale, Turkey",L6,4000,33,,39.8,26.6,,1964,FALSE,Fell,ok,Turkey,country,TRUE,24274.404066707575
+5265,Caratash,,Official,Y,1902,"Izmir, Turkey",LL6,8,,,38.5,27.0,,1902,FALSE,Fell,ok,Turkey,country,TRUE,273311.1543058687
+7661,Domanitch,,Official,Y,1907,"Bursa, Turkey",L5,438,,,40.0,29.0,,1907,FALSE,Fell,ok,Turkey,country,TRUE,28245.25246191832
+11994,Ibrisim,,Official,Y,1949,"Nigde, Turkey",OC,,,,38.0,35.0,,1949,FALSE,Fell,ok,Turkey,country,TRUE,4151.597516178488
+12268,Kayakent,,Official,Y,1961,"Eskisehir, Turkey","Iron, IIIAB",85000,40,,39.26333,31.78,,1961,FALSE,Fell,ok,Turkey,country,TRUE,2010.5015426123928
+15386,Magnesia,,Official,Y,1899,"Aydin, Turkey","Iron, IAB-sHL",5000,,,37.86667,27.51667,,1899,FALSE,Fell,ok,Turkey,country,TRUE,35588.58154859685
+23473,Sediköy,,Official,Y,1917,"Izmir, Turkey",L6,240,,,38.3,27.13333,,1917,FALSE,Fell,ok,Turkey,country,TRUE,1075412.5164402472
+23617,Sivas,,Official,Y,1989,"Yozgat, Turkey",H6,40000,88,,39.82467,36.13583,,1989,FALSE,Fell,ok,Turkey,country,TRUE,4486.643274888604
+47350,Didim,,Official,Y,2007,"Aydin, Turkey",H3-5,3396,94,,37.35172,27.32997,,2007,FALSE,Fell,ok,Turkey,country,TRUE,67822.77424788641
+53654,Kemer,,Official,Y,2008,"Mugla, Turkey",L4,5760,99,,36.54194,29.41822,,2008,FALSE,Fell,ok,Turkey,country,TRUE,5085.51816317048
+62806,Sariçiçek,,Official,Yc,2015,"Bingol, Turkey",Howardite,15242,105,,38.90167,40.60017,,2015,FALSE,Fell,ok,Turkey,country,TRUE,41482.46503851356
+6604,Dashoguz,,Official,Y,1998,"Tashauz, Turkmenistan",H5,7000,86,,41.98444,59.685,,1998,FALSE,Fell,ok,Turkmenistan,country,TRUE,44293.92607614216
+12379,Kunya-Urgench,,Official,Y,1998,"Tashauz, Turkmenistan",H5,1100000,83,,42.25,59.2,,1998,FALSE,Fell,ok,Turkmenistan,country,TRUE,84681.79577010767
+4910,Awere,,Official,Y,1968,"Northern, Uganda",L4,134,51,,2.71667,32.83333,,1968,FALSE,Fell,ok,Uganda,country,TRUE,34570.05376442302
+15454,Maziba,,Official,Y,1942,"Southern, Uganda",L6,4975,,,-1.21667,30.0,,1942,FALSE,Fell,ok,Uganda,country,TRUE,200067.0211307444
+15455,Mbale,,Official,Y,1992,"Eastern, Uganda",L5/6,150000,75,,1.06667,34.16667,,1992,FALSE,Fell,ok,Uganda,country,TRUE,608894.8221981786
+23671,Soroti,,Official,Y,1945,"Eastern, Uganda","Iron, ungrouped",2050,8,,1.7,33.63333,,1945,FALSE,Fell,ok,Uganda,country,TRUE,209251.80942060566
+44714,Hoima,,Official,Y,2003,"Western, Uganda",H6,167.7,91,,1.345,31.47278,,2003,FALSE,Fell,ok,Uganda,country,TRUE,76533.62232896924
+80484,Loro,,Official,Yc,2021,"Northern, Uganda",L6,3133.7,112,,2.21861,32.54889,,2021,FALSE,Fell,ok,Uganda,country,TRUE,91645.04196015
+465,Alexandrovsky,,Official,Y,1900,"Chernigov, Ukraine",H4,9251,,,50.95,31.81667,,1900,FALSE,Fell,ok,Ukraine,country,TRUE,24453.2466599027
+2296,Andreevka,,Official,Y,1969,"Donetsk, Ukraine",L3,600,54,,48.7,37.5,,1969,FALSE,Fell,ok,Ukraine,country,TRUE,123151.60097405774
+4917,Bachmut,,Official,Y,1814,"Donetsk, Ukraine",L6,18000,,,48.6,38.0,,1814,FALSE,Fell,ok,Ukraine,country,TRUE,81394.48584577061
+5043,Bielokrynitschie,,Official,Y,1887,"Khmel'nitskiy, Ukraine",H4,1900,,,50.13333,27.16667,,1887,FALSE,Fell,ok,Ukraine,country,TRUE,15565.290773615448
+5063,Bjelaja Zerkov,,Official,Y,1796,"Kiev, Ukraine",H6,1850,,,49.78333,30.16667,,1796,FALSE,Fell,ok,Ukraine,country,TRUE,192057.52145124177
+5113,Borkut,,Official,Y,1852,"Zakarpats'ka, Ukraine",L5,7000,,,48.15,24.28333,,1852,FALSE,Fell,ok,Ukraine,country,TRUE,2890.811460802124
+5117,Botschetschki,,Official,Y,1823,"Sumy, Ukraine",L4,614,,,51.33333,33.88333,,1823,FALSE,Fell,ok,Ukraine,country,TRUE,15540.160864723535
+5342,Chervony Kut,,Official,Y,1939,"Sumy, Ukraine",Eucrite-mmict,1700,,,50.83333,34.0,,1939,FALSE,Fell,ok,Ukraine,country,TRUE,4656.811108662437
+7659,Dolgovoli,,Official,Y,1864,"Volyn, Ukraine",L6,1600,,,50.75,25.3,,1864,FALSE,Fell,ok,Ukraine,country,TRUE,209521.06157574448
+7824,Elenovka,,Official,Y,1951,"Donetsk, Ukraine",L5,54640,6,,47.83333,37.66667,,1951,FALSE,Fell,ok,Ukraine,country,TRUE,19933.729006897243
+10850,Galkiv,,Official,Y,1995,"Chernigov, Ukraine",H4,5000,81,,51.68333,30.78333,,1995,FALSE,Fell,ok,Ukraine,country,TRUE,895.3757332507521
+10949,Gorlovka,,Official,Y,1974,"Donetsk, Ukraine",H3.7,3618,54,,48.28333,38.08333,,1974,FALSE,Fell,ok,Ukraine,country,TRUE,194466.0285991901
+11208,Grossliebenthal,,Official,Y,1881,"Odessa, Ukraine",L6,8000,,,46.35,30.58333,,1881,FALSE,Fell,ok,Ukraine,country,TRUE,78472.0360696009
+12227,Kagarlyk,,Official,Y,1908,"Kiev, Ukraine",L6,1900,,,49.86667,30.83333,,1908,FALSE,Fell,ok,Ukraine,country,TRUE,18384.295044211904
+12291,Kharkov,,Official,Y,1787,"Sumy, Ukraine",L6,1500,,,50.625,35.075,,1787,FALSE,Fell,ok,Ukraine,country,TRUE,1383.9724391300438
+12335,Knyahinya,,Official,Y,1866,"Zakarpats'ka, Ukraine",L/LL5,500000,,,48.9,22.4,,1866,FALSE,Fell,ok,Ukraine,country,TRUE,17341.036693644295
+12364,Krymka,,Official,Y,1946,"Nikolayev, Ukraine",LL3.2,50000,,,47.83333,30.76667,,1946,FALSE,Fell,ok,Ukraine,country,TRUE,2941.469378502108
+12368,Kukschin,,Official,Y,1938,"Chernigov, Ukraine",L6,2250,,,51.15,31.7,,1938,FALSE,Fell,ok,Ukraine,country,TRUE,1168.6801968409368
+12370,Kuleschovka,,Official,Y,1811,"Sumy, Ukraine",L6,6000,,,50.75,33.5,,1811,FALSE,Fell,ok,Ukraine,country,TRUE,46642.645623920434
+12765,Leonovka,,Official,Y,1900,"Chernigov, Ukraine",L6,700,,,52.26667,32.85,,1900,FALSE,Fell,ok,Ukraine,country,TRUE,1554.4556099307827
+16634,Mighei,,Official,Y,1889,"Nikolayev, Ukraine",CM2,8000,,,48.06667,30.96667,,1889,FALSE,Fell,ok,Ukraine,country,TRUE,13387.707656092736
+18002,Okniny,,Official,Y,1834,"Volyn, Ukraine",LL6,12000,,,50.83333,25.5,,1834,FALSE,Fell,ok,Ukraine,country,TRUE,31287.693684482663
+18062,Owrucz,,Official,Y,1775,"Zhitomir, Ukraine",OC,,,,51.33333,28.83333,,1775,FALSE,Fell,ok,Ukraine,country,TRUE,32409.396626159032
+18176,Pavlograd,,Official,Y,1826,"Dnepropetrovsk, Ukraine",L6,40000,,,48.53333,35.98333,,1826,FALSE,Fell,ok,Ukraine,country,TRUE,42937.45583617491
+22791,Ryechki,,Official,Y,1914,"Sumy, Ukraine",L5,13000,,,51.13333,34.5,,1914,FALSE,Fell,ok,Ukraine,country,TRUE,2184.7362173013908
+23190,Savtschenskoje,,Official,Y,1894,"Odessa, Ukraine",LL4,2500,,,47.21667,29.86667,,1894,FALSE,Fell,ok,Ukraine,country,TRUE,832.0255041236782
+24019,Tomakovka,,Official,Y,1905,"Dnepropetrovsk, Ukraine",LL6,600,,,47.85,34.76667,,1905,FALSE,Fell,ok,Ukraine,country,TRUE,9473.795356624443
+24154,Vavilovka,,Official,Y,1876,"Kherson, Ukraine",LL6,1932,,,46.15,32.83333,,1876,FALSE,Fell,ok,Ukraine,country,TRUE,15269.386306795026
+30378,Yurtuk,,Official,Y,1936,"Zaporozh'ye, Ukraine",Howardite,1472,,,47.31667,35.36667,,1936,FALSE,Fell,ok,Ukraine,country,TRUE,6288.202698543047
+30379,Zaborzika,,Official,Y,1818,"Zhitomir, Ukraine",L6,3867,,,50.28333,27.68333,,1818,FALSE,Fell,ok,Ukraine,country,TRUE,21632.75076432511
+30407,Zhovtnevyi,,Official,Y,1938,"Donetsk, Ukraine",H6,107000,,,47.58333,37.25,,1938,FALSE,Fell,ok,Ukraine,country,TRUE,2996.048141165326
+30415,Zvonkov,,Official,Y,1955,"Kiev, Ukraine",H6,2568,6,,50.2,30.25,,1955,FALSE,Fell,ok,Ukraine,country,TRUE,50683.33808218244
+461,Aldsworth,,Official,Y,1835,"England, United Kingdom",LL5,700,,,51.78333,-1.78333,,1835,FALSE,Fell,ok,United Kingdom,country,TRUE,10324.23451237219
+2318,Appley Bridge,,Official,Y,1914,"England, United Kingdom",LL6,15000,,,53.58333,-2.71667,,1914,FALSE,Fell,ok,United Kingdom,country,TRUE,218699.20846101228
+2346,Ashdon,,Official,Y,1923,"England, United Kingdom",L6,1300,,,52.05,0.3,,1923,FALSE,Fell,ok,United Kingdom,country,TRUE,35685.29520583492
+4954,Barwell,,Official,Y,1965,"England, United Kingdom",L5,44000,35,,52.56528,-1.33972,,1965,FALSE,Fell,ok,United Kingdom,country,TRUE,99901.19507113402
+4993,Beddgelert,,Official,Y,1949,"Wales, United Kingdom",H5,794,,,53.01667,-4.1,,1949,FALSE,Fell,ok,United Kingdom,country,TRUE,2981.6639824965187
+5121,Bovedy,,Official,Y,1969,"Northern Ireland, United Kingdom",L3,5460,46,,54.56667,-6.33333,,1969,FALSE,Fell,ok,United Kingdom,country,TRUE,9789.110287074916
+5477,Crumlin,,Official,Y,1902,"Northern Ireland, United Kingdom",L5,4255,,,54.61667,-6.21667,,1902,FALSE,Fell,ok,United Kingdom,country,TRUE,23235.57753670702
+10930,Glatton,,Official,Y,1991,"England, United Kingdom",L6,767,71,,52.45972,-0.3,,1991,FALSE,Fell,ok,United Kingdom,country,TRUE,53200.19269712116
+11855,Hatford,,Official,Y,1628,"England, United Kingdom",Stone-uncl,29000,,,51.65,-1.51667,,1628,FALSE,Fell,ok,United Kingdom,country,TRUE,25578.044582372037
+11884,High Possil,,Official,Y,1804,"Scotland, United Kingdom",L6,4500,,,55.9,-4.23333,,1804,FALSE,Fell,ok,United Kingdom,country,TRUE,485890.5113398597
+12740,Launton,,Official,Y,1830,"England, United Kingdom",L6,1060,,,51.9,-1.11667,,1830,FALSE,Fell,ok,United Kingdom,country,TRUE,50175.69196392336
+16632,Middlesbrough,,Official,Y,1881,"England, United Kingdom",L6,1600,,,54.56667,-1.16667,,1881,FALSE,Fell,ok,United Kingdom,country,TRUE,194604.22092025864
+18797,Perth,,Official,Y,1830,"Scotland, United Kingdom",LL5,2,,,56.4,-3.43333,,1830,FALSE,Fell,ok,United Kingdom,country,TRUE,67448.86858040611
+18865,Pontlyfni,,Official,Y,1931,"Wales, United Kingdom",Winonaite,157,,,53.03639,-4.31944,,1931,FALSE,Fell,ok,United Kingdom,country,TRUE,11359.257233274584
+22773,Rowton,,Official,Y,1876,"England, United Kingdom","Iron, IIIAB",3500,,,52.76667,-2.51667,,1876,FALSE,Fell,ok,United Kingdom,country,TRUE,82557.91609941705
+23729,Strathmore,,Official,Y,1917,"Scotland, United Kingdom",L6,13400,,,56.58333,-3.25,,1917,FALSE,Fell,ok,United Kingdom,country,TRUE,15717.73794823731
+23732,Stretchleigh,,Official,Y,1623,"England, United Kingdom",Stone-uncl,10400,,,50.38333,-3.95,,1623,FALSE,Fell,ok,United Kingdom,country,TRUE,37326.987002923066
+24325,Wold Cottage,,Official,Y,1795,"England, United Kingdom",L6,25000,,,54.13667,-0.41333,,1795,FALSE,Fell,ok,United Kingdom,country,TRUE,5585.13997654287
+74388,Winchcombe,,Official,Yc,2021,"England, United Kingdom",CM2,602,110,,51.945,-2.032,,2021,FALSE,Fell,ok,United Kingdom,country,TRUE,140340.27429726053
+2276,Allegan,,Official,Y,1899,"Michigan, United States",H5,32000,,,42.53333,-85.88333,,1899,FALSE,Fell,ok,United States,country,TRUE,16145.071142047522
+2295,Andover,,Official,Y,1898,"Maine, United States",L6,3200,,,44.61667,-70.75,,1898,FALSE,Fell,ok,United States,country,TRUE,1096.4826231039026
+2329,Archie,,Official,Y,1932,"Missouri, United States",H6,5070,,,38.5,-94.3,,1932,FALSE,Fell,ok,United States,country,TRUE,4016.4236914718776
+4885,Athens,,Official,Y,1933,"Alabama, United States",LL6,265,,,34.75,-87.0,,1933,FALSE,Fell,ok,United States,country,TRUE,37436.2010069846
+4888,Atoka,,Official,Y,1945,"Oklahoma, United States",L6,1384.2,,,34.31667,-96.15,,1945,FALSE,Fell,ok,United States,country,TRUE,6686.048430903707
+4913,Aztec,,Official,Y,1938,"New Mexico, United States",L6,2830,,,36.8,-108.0,,1938,FALSE,Fell,ok,United States,country,TRUE,24275.363396187
+4925,Bald Mountain,,Official,Y,1929,"North Carolina, United States",L4,3700,,,35.96667,-82.48333,,1929,FALSE,Fell,ok,United States,country,TRUE,5088.869000117819
+4926,Baldwyn,,Official,Y,1922,"Mississippi, United States",L6,345,,,34.5,-88.66667,,1922,FALSE,Fell,ok,United States,country,TRUE,10595.642184716782
+4974,Bath,,Official,Y,1892,"South Dakota, United States",H4,21000,,,45.41667,-98.31667,,1892,FALSE,Fell,ok,United States,country,TRUE,950.170215935008
+4975,Bath Furnace,,Official,Y,1902,"Kentucky, United States",L6,86000,,,38.25,-83.75,,1902,FALSE,Fell,ok,United States,country,TRUE,2563.7326924327645
+4977,Baxter,,Official,Y,1916,"Missouri, United States",L6,611,,,36.75,-93.5,,1916,FALSE,Fell,ok,United States,country,TRUE,5348.043041248146
+4984,Beardsley,,Official,Y,1929,"Kansas, United States",H5,16000,,,39.8,-101.2,,1929,FALSE,Fell,ok,United States,country,TRUE,119.85075109762127
+5005,Bells,,Official,Y,1961,"Texas, United States",C2-ung,375,28,,33.6,-96.46667,,1961,FALSE,Fell,ok,United States,country,TRUE,7918.512866747073
+5021,Benld,,Official,Y,1938,"Illinois, United States",H6,1770.5,,,39.08333,-89.15,,1938,FALSE,Fell,ok,United States,country,TRUE,4209.24998401226
+5032,Bethlehem,,Official,Y,1859,"New York, United States",H6,13.9,,,42.577778,-73.822222,,1859,FALSE,Fell,ok,United States,country,TRUE,118557.20146536687
+5059,Bishopville,,Official,Y,1843,"South Carolina, United States",Aubrite,6000,,,34.16667,-80.28333,,1843,FALSE,Fell,ok,United States,country,TRUE,12251.231094761764
+5065,Black Moshannan Park,,Official,Y,1941,"Pennsylvania, United States",L5,705,,,40.91667,-78.08333,,1941,FALSE,Fell,ok,United States,country,TRUE,3468.337427156311
+5068,Blackwell,,Official,Y,1906,"Oklahoma, United States",L5,2381,,,36.83333,-97.33333,,1906,FALSE,Fell,ok,United States,country,TRUE,8018.117622786955
+5071,Blanket,,Official,Y,1909,"Texas, United States",L6,5100,,,31.83333,-98.83333,,1909,FALSE,Fell,ok,United States,country,TRUE,2298.475319459129
+5076,Bloomington,,Official,Y,1938,"Illinois, United States",LL6,67.8,53,,40.48,-89.00417,,1938,FALSE,Fell,ok,United States,country,TRUE,120856.9252709503
+5128,Bradford Woods,,Official,Y,1886,"Pennsylvania, United States",L,762,,,40.5,-80.08333,,1886,FALSE,Fell,ok,United States,country,TRUE,204310.9910809754
+5175,Burnwell,,Official,Y,1990,"Kentucky, United States",H4-an,1504,82,,37.62194,-82.23722,,1990,FALSE,Fell,ok,United States,country,TRUE,16293.031070540943
+5186,Cabin Creek,,Official,Y,1886,"Arkansas, United States","Iron, IIIAB",48500,,,35.5,-93.5,,1886,FALSE,Fell,ok,United States,country,TRUE,15991.202707021046
+5253,Canon City,,Official,Y,1973,"Colorado, United States",H6,1400,52,,38.47028,-105.24139,,1973,FALSE,Fell,ok,United States,country,TRUE,30030.402974165238
+5260,Cape Girardeau,,Official,Y,1846,"Missouri, United States",H6,2300,,,37.26667,-89.58333,,1846,FALSE,Fell,ok,United States,country,TRUE,51746.44991634261
+5291,Castalia,,Official,Y,1874,"North Carolina, United States",H5,7300,,,36.08333,-78.06667,,1874,FALSE,Fell,ok,United States,country,TRUE,6512.255622379243
+5293,Castine,,Official,Y,1848,"Maine, United States",L6,94,,,44.38333,-68.75,,1848,FALSE,Fell,ok,United States,country,TRUE,3746.983328739116
+5296,Caswell County,,Official,Y,1810,"North Carolina, United States",OC,1360,,,36.5,-79.25,,1810,FALSE,Fell,ok,United States,country,TRUE,6591.064380818705
+5307,Centerville,,Official,Y,1956,"South Dakota, United States",H5,45.6,26,,43.2,-96.91667,,1956,FALSE,Fell,ok,United States,country,TRUE,1478.1047316024792
+5328,Charlotte,,Official,Y,1835,"Tennessee, United States","Iron, IVA",4300,,,36.16667,-87.33333,,1835,FALSE,Fell,ok,United States,country,TRUE,13347.043079258092
+5340,Cherokee Springs,,Official,Y,1933,"South Carolina, United States",LL6,8400,,,35.03333,-81.88333,,1933,FALSE,Fell,ok,United States,country,TRUE,80198.22351634385
+5349,Chicora,,Official,Y,1938,"Pennsylvania, United States",LL6,303,,,40.93333,-79.73333,,1938,FALSE,Fell,ok,United States,country,TRUE,11612.373916041626
+5374,Claxton,,Official,Y,1984,"Georgia, United States",L6,1455,63,,32.1025,-81.87278,,1984,FALSE,Fell,ok,United States,country,TRUE,8216.100085510452
+5395,Colby (Wisconsin),,Official,Y,1917,"Wisconsin, United States",L6,104000,,,44.9,-90.28333,,1917,FALSE,Fell,ok,United States,country,TRUE,7151.194129534146
+5401,Coleman,,Official,Y,1994,"Michigan, United States",L6,469,80,,43.76111,-84.50778,,1994,FALSE,Fell,ok,United States,country,TRUE,5845.049308052157
+5470,Crescent,,Official,Y,1936,"Oklahoma, United States",CM2,78.4,,,35.95,-97.58333,,1936,FALSE,Fell,ok,United States,country,TRUE,3877.0941137684745
+5476,Cross Roads,,Official,Y,1892,"North Carolina, United States",H5,167,,,35.63333,-78.13333,,1892,FALSE,Fell,ok,United States,country,TRUE,14572.473319852932
+5496,Cumberland Falls,,Official,Y,1919,"Kentucky, United States",Aubrite,17000,,,36.83333,-84.35,,1919,FALSE,Fell,ok,United States,country,TRUE,2333.9551151016367
+5500,Cynthiana,,Official,Y,1877,"Kentucky, United States",L/LL4,6000,,,38.4,-84.25,,1877,FALSE,Fell,ok,United States,country,TRUE,12598.192799807428
+5514,Danville,,Official,Y,1868,"Alabama, United States",L6,2000,,,34.4,-87.06667,,1868,FALSE,Fell,ok,United States,country,TRUE,7825.797817594377
+6634,Deal,,Official,Y,1829,"New Jersey, United States",L6,28,,,40.25,-74.0,,1829,FALSE,Fell,ok,United States,country,TRUE,196276.94448869006
+6660,Denver,,Official,Y,1967,"Colorado, United States",L6,230,43,,39.7825,-104.93056,,1967,FALSE,Fell,ok,United States,country,TRUE,545009.9225479431
+7728,Drake Creek,,Official,Y,1827,"Tennessee, United States",L6,5000,,,36.4,-86.5,,1827,FALSE,Fell,ok,United States,country,TRUE,56835.23529269859
+7760,Eagle,,Official,Y,1947,"Nebraska, United States",EL6,10000,67,,40.78167,-96.47167,,1947,FALSE,Fell,ok,United States,country,TRUE,4934.810263167535
+7822,Elbert,,Official,Y,1998,"Colorado, United States",LL6,680.5,87,,39.24667,-104.58817,,1998,FALSE,Fell,ok,United States,country,TRUE,2662.6890809937095
+10059,Estherville,,Official,Y,1879,"Iowa, United States",Mesosiderite-A3/4,320000,,,43.41667,-94.83333,,1879,FALSE,Fell,ok,United States,country,TRUE,7207.784966918834
+10074,Farmington,,Official,Y,1890,"Kansas, United States",L5,89400,,,39.75,-97.03333,,1890,FALSE,Fell,ok,United States,country,TRUE,2329.8493242295162
+10075,Farmville,,Official,Y,1934,"North Carolina, United States",H4,56000,,,35.55,-77.53333,,1934,FALSE,Fell,ok,United States,country,TRUE,19530.93731665804
+10079,Fayetteville,,Official,Y,1934,"Arkansas, United States",H4,2360,,,36.05,-94.16667,,1934,FALSE,Fell,ok,United States,country,TRUE,107881.11987757662
+10081,Felix,,Official,Y,1900,"Alabama, United States",CO3.3,3200,,,32.53333,-87.16667,,1900,FALSE,Fell,ok,United States,country,TRUE,1423.8107225830868
+10088,Ferguson,,Official,Y,1889,"North Carolina, United States",OC,220,,,36.1,-81.41667,,1889,FALSE,Fell,ok,United States,country,TRUE,3745.4080321619667
+10107,Fisher,,Official,Y,1894,"Minnesota, United States",L6,17600,,,47.81667,-96.85,,1894,FALSE,Fell,ok,United States,country,TRUE,1115.2252041139373
+10111,Florence,,Official,Y,1922,"Texas, United States",H3,3640,,,30.83333,-97.76667,,1922,FALSE,Fell,ok,United States,country,TRUE,4820.178003694765
+10119,Forest City,,Official,Y,1890,"Iowa, United States",H5,152000,,,43.25,-93.66667,,1890,FALSE,Fell,ok,United States,country,TRUE,5817.97061570607
+10123,Forksville,,Official,Y,1924,"Virginia, United States",L6,6067,,,36.78333,-78.08333,,1924,FALSE,Fell,ok,United States,country,TRUE,8818.910096991822
+10164,Forsyth,,Official,Y,1829,"Georgia, United States",L6,16300,,,33.01667,-83.96667,,1829,FALSE,Fell,ok,United States,country,TRUE,10639.32917811865
+10177,Frankfort (stone),,Official,Y,1868,"Alabama, United States",Howardite,650,,,34.48333,-87.83333,,1868,FALSE,Fell,ok,United States,country,TRUE,3255.0392405397333
+10861,Garland,,Official,Y,1950,"Utah, United States",Diogenite-pm,102,,,41.68333,-112.13333,,1950,FALSE,Fell,ok,United States,country,TRUE,12231.188069915246
+11485,Hamlet,,Official,Y,1959,"Indiana, United States",LL4,3710,34,,41.38333,-86.6,,1959,FALSE,Fell,ok,United States,country,TRUE,4406.85324081378
+11830,Harleton,,Official,Y,1961,"Texas, United States",L6,8360,22,,32.675,-94.51167,,1961,FALSE,Fell,ok,United States,country,TRUE,3624.3495792272543
+11842,Harrison County,,Official,Y,1859,"Indiana, United States",L6,680,,,38.25,-86.16667,,1859,FALSE,Fell,ok,United States,country,TRUE,16294.953211000446
+11894,Holbrook,,Official,Y,1912,"Arizona, United States",L/LL6,220000,,,34.9,-110.18333,,1912,FALSE,Fell,ok,United States,country,TRUE,5030.319469555495
+11901,Homestead,,Official,Y,1875,"Iowa, United States",L5,230000,,,41.745278,-91.914167,,1875,FALSE,Fell,ok,United States,country,TRUE,3465.8398875131743
+11904,Honolulu,,Official,Y,1825,"Hawaii, United States",L5,2420,,,21.3,-157.86667,,1825,FALSE,Fell,ok,United States,country,TRUE,426100.0745669412
+11915,Hoxie,,Official,Y,1963,"Kansas, United States",OC,266.1,29,,39.35,-100.45,,1963,FALSE,Fell,ok,United States,country,TRUE,1422.5182237344754
+12028,Independence,,Official,Y,1917,"Missouri, United States",L6,880,85,,39.08333,-94.4,,1917,FALSE,Fell,ok,United States,country,TRUE,183617.97137041375
+57486,Indian Butte,,Official,Y,1998,"Arizona, United States",H5,1721,102,,32.86433,-112.04867,,1998,FALSE,Fell,ok,United States,country,TRUE,3946.9911265037194
+12198,Johnstown,,Official,Y,1924,"Colorado, United States",Diogenite,40300,,,40.35,-104.9,,1924,FALSE,Fell,ok,United States,country,TRUE,23010.262386310478
+12275,Kendleton,,Official,Y,1939,"Texas, United States",L4,6937,,,29.45,-96.0,,1939,FALSE,Fell,ok,United States,country,TRUE,6511.4202436531095
+12308,Kilbourn,,Official,Y,1911,"Wisconsin, United States",H5,772,,,43.58333,-89.6,,1911,FALSE,Fell,ok,United States,country,TRUE,2140.0302220258745
+12321,Kirbyville,,Official,Y,1906,"Texas, United States",Eucrite-mmict,97.7,,,30.75,-95.95,,1906,FALSE,Fell,ok,United States,country,TRUE,2197.8618434127616
+12755,Leedey,,Official,Y,1943,"Oklahoma, United States",L6,51500,,,35.88333,-99.33333,,1943,FALSE,Fell,ok,United States,country,TRUE,640.5423292550355
+12760,Leighton,,Official,Y,1907,"Alabama, United States",H5,877,,,34.58333,-87.5,,1907,FALSE,Fell,ok,United States,country,TRUE,4372.611201149011
+14664,Little Piney,,Official,Y,1839,"Missouri, United States",L5,491,,,37.91667,-92.08333,,1839,FALSE,Fell,ok,United States,country,TRUE,11402.541135135649
+14711,Lost City,,Official,Y,1970,"Oklahoma, United States",H5,17000,49,,36.00833,-95.15,,1970,FALSE,Fell,ok,United States,country,TRUE,4701.459687127279
+14716,Louisville,,Official,Y,1977,"Kentucky, United States",L6,1300,55,,38.25,-85.75,,1977,FALSE,Fell,ok,United States,country,TRUE,384104.9768567186
+14753,Lumpkin,,Official,Y,1869,"Georgia, United States",L6,340,,,32.03333,-84.76667,,1869,FALSE,Fell,ok,United States,country,TRUE,3374.0558806317144
+15393,Malaga,,Official,Y,1933,"New Mexico, United States",OC,150,,,32.21667,-104.0,,1933,FALSE,Fell,ok,United States,country,TRUE,501.80574873023176
+15419,Mariaville,,Official,Y,1898,"Nebraska, United States",Iron,340,,,42.71667,-99.38333,,1898,FALSE,Fell,ok,United States,country,TRUE,65.08074651422379
+15424,Marion (Iowa),,Official,Y,1847,"Iowa, United States",L6,28400,,,41.9,-91.6,,1847,FALSE,Fell,ok,United States,country,TRUE,53094.62396628384
+15436,Maryville,,Official,Y,1983,"Tennessee, United States",L6,1443,62,,35.8,-84.1,,1983,FALSE,Fell,ok,United States,country,TRUE,68595.28637511855
+16645,Miller (Arkansas),,Official,Y,1930,"Arkansas, United States",H5,16700,,,35.4,-92.05,,1930,FALSE,Fell,ok,United States,country,TRUE,7615.498179068782
+16711,Modoc (1905),,Official,Y,1905,"Kansas, United States",L6,35000,,,38.5,-101.1,,1905,FALSE,Fell,ok,United States,country,TRUE,139.2632398402396
+16719,Monahans (1998),,Official,Y,1998,"Texas, United States",H5,2587,82,,31.60833,-102.85833,,1998,FALSE,Fell,ok,United States,country,TRUE,8246.170350087134
+16720,Monroe,,Official,Y,1849,"North Carolina, United States",H4,8600,,,35.25,-80.5,,1849,FALSE,Fell,ok,United States,country,TRUE,23239.93850667495
+16736,Moore County,,Official,Y,1913,"North Carolina, United States",Eucrite-cm,1880,,,35.41667,-79.38333,,1913,FALSE,Fell,ok,United States,country,TRUE,6545.743654050903
+16882,Murray,,Official,Y,1950,"Kentucky, United States",CM2,12600,8,,36.6,-88.1,,1950,FALSE,Fell,ok,United States,country,TRUE,2797.1662693376093
+16904,Nanjemoy,,Official,Y,1825,"Maryland, United States",H6,7500,,,38.41667,-77.16667,,1825,FALSE,Fell,ok,United States,country,TRUE,5380.354552770028
+16953,New Concord,,Official,Y,1860,"Ohio, United States",L6,230000,,,40.0,-81.76667,,1860,FALSE,Fell,ok,United States,country,TRUE,7884.6530834106925
+16984,Nobleborough,,Official,Y,1823,"Maine, United States",Eucrite-pmict,2300,,,44.08333,-69.48333,,1823,FALSE,Fell,ok,United States,country,TRUE,7495.62584294828
+16985,Noblesville,,Official,Y,1991,"Indiana, United States",H4-6,483.7,72,,40.08528,-86.055,,1991,FALSE,Fell,ok,United States,country,TRUE,93641.72388211433
+16994,Norfork,,Official,Y,1918,"Arkansas, United States","Iron, IIIAB",1050,,,36.21667,-92.26667,,1918,FALSE,Fell,ok,United States,country,TRUE,4947.487563199164
+17922,Norton County,,Official,Y,1948,"Kansas, United States",Aubrite,1100000,,,39.68333,-99.86667,,1948,FALSE,Fell,ok,United States,country,TRUE,163.7569179888976
+18046,Ottawa,,Official,Y,1896,"Kansas, United States",LL6,840,,,38.6,-95.21667,,1896,FALSE,Fell,ok,United States,country,TRUE,15048.465996469644
+18073,Palahatchie,,Official,Y,1910,"Mississippi, United States",OC,,,,32.31667,-89.71667,,1910,FALSE,Fell,ok,United States,country,TRUE,9472.909973321232
+18079,Palmyra,,Official,Y,1926,"Missouri, United States",L3,135,66,,39.8,-91.5,,1926,FALSE,Fell,ok,United States,country,TRUE,5717.23301909695
+18082,Palolo Valley,,Official,Y,1949,"Hawaii, United States",H5,682,39,,21.3,-157.78333,,1949,FALSE,Fell,ok,United States,country,TRUE,375938.4347103712
+18101,Paragould,,Official,Y,1930,"Arkansas, United States",LL5,408000,,,36.06667,-90.5,,1930,FALSE,Fell,ok,United States,country,TRUE,33836.54988076721
+18110,Pasamonte,,Official,Y,1933,"New Mexico, United States",Eucrite-pmict,5100,,,36.21667,-103.4,,1933,FALSE,Fell,ok,United States,country,TRUE,29.927963292653054
+18782,Peekskill,,Official,Y,1992,"New York, United States",H6,12570,75,,41.28333,-73.91667,,1992,FALSE,Fell,ok,United States,country,TRUE,116464.58311846222
+18786,Peña Blanca Spring,,Official,Y,1946,"Texas, United States",Aubrite,70000,,,30.125,-103.11667,,1946,FALSE,Fell,ok,United States,country,TRUE,0.5383349880576134
+18801,Petersburg,,Official,Y,1855,"Tennessee, United States",Eucrite-pmict,1800,,,35.3,-86.63333,,1855,FALSE,Fell,ok,United States,country,TRUE,3634.3287074401806
+18808,Phillips County (stone),,Official,Y,1901,"Kansas, United States",L6,57900,47,,40.0,-99.25,,1901,FALSE,Fell,ok,United States,country,TRUE,218.5789608690215
+18837,Pitts,,Official,Y,1921,"Georgia, United States","Iron, IAB-ung",3760,,,31.95,-83.51667,,1921,FALSE,Fell,ok,United States,country,TRUE,3117.2006926497074
+18846,Plantersville,,Official,Y,1930,"Texas, United States",H6,2085,,,30.7,-96.11667,,1930,FALSE,Fell,ok,United States,country,TRUE,2583.976217452335
+18874,Portales Valley,,Official,Y,1998,"New Mexico, United States",H6,71400,83,,34.175,-103.295,,1998,FALSE,Fell,ok,United States,country,TRUE,16556.84986498199
+18888,Pricetown,,Official,Y,1893,"Ohio, United States",L6,900,,,39.11667,-83.85,,1893,FALSE,Fell,ok,United States,country,TRUE,6666.318200943235
+22597,Rich Mountain,,Official,Y,1903,"North Carolina, United States",L6,668,,,35.03333,-83.03333,,1903,FALSE,Fell,ok,United States,country,TRUE,2496.4608823116837
+22599,Richardton,,Official,Y,1918,"North Dakota, United States",H5,90000,,,46.88333,-102.31667,,1918,FALSE,Fell,ok,United States,country,TRUE,858.2587619004316
+22602,Richland Springs,,Official,Y,1980,"Texas, United States",H5,1900,62,,31.25,-99.03333,,1980,FALSE,Fell,ok,United States,country,TRUE,250.22264332567443
+22603,Richmond,,Official,Y,1828,"Virginia, United States",LL5,1800,,,37.46667,-77.5,,1828,FALSE,Fell,ok,United States,country,TRUE,287378.0177957956
+22637,Rochester,,Official,Y,1876,"Indiana, United States",H6,340,,,41.08333,-86.28333,,1876,FALSE,Fell,ok,United States,country,TRUE,9078.565622454698
+22766,Rose City,,Official,Y,1921,"Michigan, United States",H5,10600,,,44.51667,-83.95,,1921,FALSE,Fell,ok,United States,country,TRUE,654.3162360586447
+23089,St. Louis,,Official,Y,1950,"Missouri, United States",H4,1000,30,,38.7,-90.23333,,1950,FALSE,Fell,ok,United States,country,TRUE,365537.1951088882
+23091,St. Mary's County,,Official,Y,1919,"Maryland, United States",LL3.3,24.3,,,38.16667,-76.38333,,1919,FALSE,Fell,ok,United States,country,TRUE,16864.211764543023
+23107,Salem,,Official,Y,1981,"Oregon, United States",L6,61.4,60,,44.97917,-122.96944,,1981,FALSE,Fell,ok,United States,country,TRUE,207529.27450227138
+23128,San Juan Capistrano,,Official,Y,1973,"California, United States",H6,56,53,,33.48472,-117.6625,,1973,FALSE,Fell,ok,United States,country,TRUE,277946.06732511555
+23458,Schenectady,,Official,Y,1968,"New York, United States",H5,283.3,44,,42.86083,-73.95028,,1968,FALSE,Fell,ok,United States,country,TRUE,147339.9873949981
+23472,Searsmont,,Official,Y,1871,"Maine, United States",H5,5400,,,44.36667,-69.2,,1871,FALSE,Fell,ok,United States,country,TRUE,4645.895879837966
+23525,Sharps,,Official,Y,1921,"Virginia, United States",H3.4,1265,,,37.83333,-76.7,,1921,FALSE,Fell,ok,United States,country,TRUE,3218.480731912533
+23614,Sioux County,,Official,Y,1933,"Nebraska, United States",Eucrite-mmict,4100,,,42.58333,-103.66667,,1933,FALSE,Fell,ok,United States,country,TRUE,42.03742720358957
+23728,Stratford,,Official,Y,1974,"Connecticut, United States",L6,50,53,,41.2,-73.13333,,1974,FALSE,Fell,ok,United States,country,TRUE,269490.506524983
+23736,Success,,Official,Y,1924,"Arkansas, United States",L6,3500,5,,36.48333,-90.66667,,1924,FALSE,Fell,ok,United States,country,TRUE,4259.029164755128
+23773,Sylacauga,,Official,Y,1954,"Alabama, United States",H4,5560,8,,33.18836,-86.2945,,1954,FALSE,Fell,ok,United States,country,TRUE,25109.630161059606
+23973,Thomson,,Official,Yc,1888,"Georgia, United States",L6,218,,,33.435,-82.474,,1888,FALSE,Fell,ok,United States,country,TRUE,17576.246319552236
+23998,Tilden,,Official,Y,1927,"Illinois, United States",L6,74800,,,38.2,-89.68333,,1927,FALSE,Fell,ok,United States,country,TRUE,8938.694165374636
+24032,Torrington,,Official,Y,1944,"Wyoming, United States",H6,259.1,,,42.06667,-104.16667,,1944,FALSE,Fell,ok,United States,country,TRUE,9838.527602076658
+24054,Troup,,Official,Y,1917,"Texas, United States",L6,1020,,,32.16667,-95.1,,1917,FALSE,Fell,ok,United States,country,TRUE,8424.708511054301
+47343,Turtle Lake,,Official,Y,1996,"Wisconsin, United States",L5,89.3,93,,45.34583,-92.05167,,1996,FALSE,Fell,ok,United States,country,TRUE,3194.120728976797
+24168,Vernon County,,Official,Y,1865,"Wisconsin, United States",H6,1500,,,43.5,-91.16667,,1865,FALSE,Fell,ok,United States,country,TRUE,2279.218206488867
+24210,Walters,,Official,Y,1946,"Oklahoma, United States",L6,28100,,,34.33333,-98.3,,1946,FALSE,Fell,ok,United States,country,TRUE,4276.644098372346
+24215,Warrenton,,Official,Y,1877,"Missouri, United States",CO3.7,1600,,,38.68333,-91.15,,1877,FALSE,Fell,ok,United States,country,TRUE,6011.137548618076
+24218,Washougal,,Official,Y,1939,"Washington, United States",Howardite,225,,,45.58333,-122.35,,1939,FALSE,Fell,ok,United States,country,TRUE,104253.16641741118
+24249,Weston,,Official,Y,1807,"Connecticut, United States",H4,150000,,,41.266667,-73.266667,,1807,FALSE,Fell,ok,United States,country,TRUE,156021.19598815264
+24250,Wethersfield (1971),,Official,Y,1971,"Connecticut, United States",L6,350,62,,41.7,-72.65,,1971,FALSE,Fell,ok,United States,country,TRUE,306008.47310641257
+24251,Wethersfield (1982),,Official,Y,1982,"Connecticut, United States",L6,2756,62,,41.71056,-72.67361,,1982,FALSE,Fell,ok,United States,country,TRUE,332078.7138045008
+24337,Worden,,Official,Y,1997,"Michigan, United States",L5,1551,85,,42.38467,-83.6115,,1997,FALSE,Fell,ok,United States,country,TRUE,51292.38126883884
+30370,Yorktown (New York),,Official,Y,1869,"New York, United States",L5,250,30,,41.28333,-73.81667,,1869,FALSE,Fell,ok,United States,country,TRUE,106015.10136943134
+83275,Addison,,Official,Yc,2012,"Alabama, United States",H4,44.6,113,,34.33706,-87.19978,,2012,FALSE,Fell,ok,United States,country,TRUE,1917.1001967738462
+84823,Amo,,Official,Yc,2024,"Indiana, United States",L5,66800,114,,39.67167,-86.64796,,2024,FALSE,Fell,ok,United States,country,TRUE,9299.00555106876
+48954,Ash Creek,,Official,Y,2009,"Texas, United States",L6,9500,96,,31.805,-97.01,,2009,FALSE,Fell,ok,United States,country,TRUE,5368.420231644329
+56133,Battle Mountain,,Official,Y,2012,"Nevada, United States",L6,2900,101,,40.66813,-117.18913,,2012,FALSE,Fell,ok,United States,country,TRUE,0.02905794905857373
+47355,Berthoud,,Official,Y,2004,"Colorado, United States",Eucrite-mmict,960,94,,40.30583,-105.02325,,2004,FALSE,Fell,ok,United States,country,TRUE,31905.62340949106
+85065,Black Silver Mine,,Official,Yc,2024,"Arizona, United States",CK6,456.4,114,,33.29745,-113.30318,,2024,FALSE,Fell,ok,United States,country,TRUE,44.55684327861915
+62516,Cartersville,,Official,Yc,2009,"Georgia, United States",L5,294,104,,34.20161,-84.8325,,2009,FALSE,Fell,ok,United States,country,TRUE,60204.17491201587
+77793,Cranfield,,Official,Yc,2022,"Mississippi, United States",H3-5,596.83,111,,31.55169,-91.1935,,2022,FALSE,Fell,ok,United States,country,TRUE,4348.370540185502
+62546,Creston,,Official,Yc,2015,"California, United States",L6,688,104,,35.57028,-120.4725,,2015,FALSE,Fell,ok,United States,country,TRUE,3719.866987332189
+65525,Dishchii'bikoh,,Official,Yc,2016,"Arizona, United States",LL7,79.46,106,,33.88347,-110.63561,,2016,FALSE,Fell,ok,United States,country,TRUE,0.3914413936436176
+80135,El Sauz,,Official,Yc,2023,"Texas, United States",L6,5230,112,,26.60697,-98.745,,2023,FALSE,Fell,ok,United States,country,TRUE,116.14828932236647
+74989,Glendale,,Official,Yc,2018,"Arizona, United States",L6,85.23,110,,33.68769,-112.21856,,2018,FALSE,Fell,ok,United States,country,TRUE,359573.75199530664
+78557,Great Salt Lake,,Official,Yc,2022,"Utah, United States",H5,3466,111,,40.7315,-112.43902,,2022,FALSE,Fell,ok,United States,country,TRUE,56.56651905398111
+66772,Hamburg,,Official,Yc,2018,"Michigan, United States",H4,1000,107,,42.447,-83.84167,,2018,FALSE,Fell,ok,United States,country,TRUE,55658.36846943904
+87290,Hillsborough,,Official,Yc,2024,"New Jersey, United States",CM1/2,1350,115,,40.483333,-74.583333,,2024,FALSE,Fell,ok,United States,country,TRUE,183233.09460375967
+83384,Junction City,,Official,Yc,2022,"Georgia, United States",L5,1950.8,113,,32.63747,-84.41596,,2022,FALSE,Fell,ok,United States,country,TRUE,1078.0896430874582
+82177,La Posa Plain,,Official,Yc,2023,"Arizona, United States",LL3-6,564.5,113,,33.83232,-114.26473,,2023,FALSE,Fell,ok,United States,country,TRUE,1.569863335462287
+52843,Lorton,,Official,Y,2010,"Virginia, United States",L6,329.7,99,,38.70066,-77.21163,,2010,FALSE,Fell,ok,United States,country,TRUE,301817.14622467005
+85405,McDonough,,Official,Yc,2025,"Georgia, United States",L6,5391,114,,33.39219,-84.20694,,2025,FALSE,Fell,ok,United States,country,TRUE,96316.68263609962
+52090,Mifflin,,Official,Y,2010,"Wisconsin, United States",L5,3584,99,,42.9075,-90.36556,,2010,FALSE,Fell,ok,United States,country,TRUE,3790.843041636344
+63210,Mount Blanco,,Official,Yc,2016,"Texas, United States",L5,36.2,105,,33.75627,-101.24895,,2016,FALSE,Fell,ok,United States,country,TRUE,121.293010512838
+81832,Mvskoke Merkv,,Official,Yc,2023,"Oklahoma, United States",L6,1420.84,113,,35.72194,-95.31111,,2023,FALSE,Fell,ok,United States,country,TRUE,44777.72436614304
+16960,New Orleans,,Official,Y,2003,"Louisiana, United States",H5,19256,88,,29.94718,-90.10976,,2003,FALSE,Fell,ok,United States,country,TRUE,538979.3163263038
+58685,Novato,,Official,Y,2012,"California, United States",L6,314,103,,38.109,-122.61053,,2012,FALSE,Fell,ok,United States,country,TRUE,61022.33662167931
+34489,Orlando,,Official,Y,2004,"Florida, United States",Eucrite,180,90,,28.5475,-81.36222,,2004,FALSE,Fell,ok,United States,country,TRUE,562518.0410563031
+63109,Osceola,,Official,Yc,2016,"Florida, United States",L6,1099,105,,30.45267,-82.45417,,2016,FALSE,Fell,ok,United States,country,TRUE,0.0
+18106,Park Forest,,Official,Y,2003,"Illinois, United States",L5,18000,87,,41.48472,-87.67917,,2003,FALSE,Fell,ok,United States,country,TRUE,193596.02137381106
+53502,Red Canyon Lake,,Official,Y,2007,"California, United States",H5,18.41,99,,38.13742,-119.75812,,2007,FALSE,Fell,ok,United States,country,TRUE,6.876096282035481
+55529,Sutter's Mill,,Official,Y,2012,"California, United States",C,992.5,100,,38.80389,-120.90806,,2012,FALSE,Fell,ok,United States,country,TRUE,16833.392938772333
+84822,Titusville,,Official,Yc,2023,"New Jersey, United States",H6,999.5,114,,40.30806,-74.84361,,2023,FALSE,Fell,ok,United States,country,TRUE,116849.56191550431
+86956,Wadsworth,,Official,Yc,2026,"Ohio, United States",Eucrite-mmict,1728,115,,41.04496,-81.75718,,2026,FALSE,Fell,ok,United States,country,TRUE,63197.9930314921
+49514,Whetstone Mountains,,Official,Y,2009,"Arizona, United States",H5,2138.74,99,,31.938626,-110.424477,,2009,FALSE,Fell,ok,United States,country,TRUE,3361.1124486891326
+60306,Wolcott,,Official,Y,2013,"Connecticut, United States",L5,838,103,,41.60753,-73.01237,,2013,FALSE,Fell,ok,United States,country,TRUE,197981.16700710726
+24098,Uchkuduk,,Official,Y,1989,"Navoi, Uzbekistan",L6,1000,75,,41.76667,62.51667,,1989,FALSE,Fell,ok,Uzbekistan,country,TRUE,48.928453360218555
+30448,Bukhara,,Official,Y,2001,"Bukhara, Uzbekistan",CV3,5300,89,,39.77978,64.60035,,2001,FALSE,Fell,ok,Uzbekistan,country,TRUE,108046.79716200141
+24097,Ucera,,Official,Y,1970,"Falcon, Venezuela",H5,4590,50,,11.05,-69.85,,1970,FALSE,Fell,ok,Venezuela,country,TRUE,3511.1871076234424
+24149,Valera,,Official,Y,1972,"Trujillo, Venezuela",L5,50000,85,,9.31667,-70.62833,,1972,FALSE,Fell,ok,Venezuela,country,TRUE,216430.79040612915
+18809,Phu Hong,,Official,Y,1887,"Binh Thuan, Vietnam",H4,500,,,11.25,108.58333,,1887,FALSE,Fell,ok,Vietnam,country,TRUE,102808.1378234312
+18812,Phuoc-Binh,,Official,Y,1941,"Quang Nam-Da Nang, Vietnam",L5,11000,73,,15.71667,108.1,,1941,FALSE,Fell,ok,Vietnam,country,TRUE,44518.086347163364
+24060,Tuan Tuc,,Official,Y,1921,"Can Tho, Vietnam",L6,13100,,,9.66667,105.66667,,1921,FALSE,Fell,ok,Vietnam,country,TRUE,121942.05007774298
+30384,Zag,,Official,Y,1998,"Saguia el Hamra, Western Sahara",H3-6,175000,83,,27.33333,-9.33333,,1998,FALSE,Fell,ok,Western Sahara,country,TRUE,0.0
+72326,Al Farciya,,Official,Yc,2019,Western Sahara,L6,1300,109,,27.02433,-9.74433,,2019,FALSE,Fell,ok,Western Sahara,country,TRUE,0.0
+68655,Gueltat Zemmour,,Official,Yc,2018,Western Sahara,L4,8000,107,,25.09222,-12.62331,,2018,FALSE,Fell,ok,Western Sahara,country,TRUE,0.0
+68602,Mahbas Arraid,,Official,Yp,2013,"Guelmim Smara, Western Sahara",LL6,5500,107,,27.63888,-9.46873,,2013,FALSE,Fell,ok,Western Sahara,country,TRUE,0.0
+65515,Oudiyat Sbaa,,Official,Yc,2016,Western Sahara,EH5,23845,106,,25.546,-12.418,,2016,FALSE,Fell,ok,Western Sahara,country,TRUE,0.0
+31282,Oum Dreyga,,Official,Y,2003,"Rio de Oro, Western Sahara",H3-5,17000,89,,24.3,-13.1,,2003,FALSE,Fell,ok,Western Sahara,country,TRUE,0.0
+72327,Wad Lahteyba,,Official,Yc,2019,Western Sahara,H5,20000,109,,27.3731,-8.98104,,2019,FALSE,Fell,ok,Western Sahara,country,TRUE,87.78159558711107
+12228,Kaidun,,Official,Y,1980,"Hadhramaut, Yemen",CR2,2000,60,,15.0,48.3,,1980,FALSE,Fell,ok,Yemen,country,TRUE,2551.7589529937504
+24351,Yafa,,Official,Y,2000,"Abyan, Yemen",H5,5700,86,,13.71111,45.17,,2000,FALSE,Fell,ok,Yemen,country,TRUE,112409.1648967409
+16733,Monze,,Official,Y,1950,"Southern, Zambia",L6,,,,-15.96667,27.35,,1950,FALSE,Fell,ok,Zambia,country,TRUE,14288.693456312083
+15387,Magombedze,,Official,Y,1990,"Masvingo, Zimbabwe",H3-5,666.6,71,,-19.48333,31.65,,1990,FALSE,Fell,ok,Zimbabwe,country,TRUE,15278.268279977887
+15405,Mangwendi,,Official,Y,1934,"Mashonaland East, Zimbabwe",LL6,22300,,,-17.65,31.6,,1934,FALSE,Fell,ok,Zimbabwe,country,TRUE,44631.50362030193
+61585,Nkayi,,Official,Yc,2009,"Matabeleland North, Zimbabwe",L6,100000,104,,-18.93333,28.6,,2009,FALSE,Fell,ok,Zimbabwe,country,TRUE,7041.997335669343

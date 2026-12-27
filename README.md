@@ -3,17 +3,23 @@
 Repository of my project work and of the exercises for the course *Data Visualization 2026/27*.
 It gives access to my methodology, my raw data and the transformations I applied, so that every chart in the PDF can be followed back to the raw data.
 
-> Work in progress: the structure is ready, the content is added step by step.
+> Work in progress (27 December 2026): data, cleaning, integration, charts and exercises 1, 4, 7 and 11 are in; the PDF is being written.
 
 ## Topic and research questions
-_To be chosen._
+**Meteorites on Earth: where they fall, and where we find them.**
+Main source: the Meteoritical Bulletin Database of The Meteoritical Society (one row per meteorite), integrated with country borders, a climate map and a population grid (see [`sources/`](sources/)).
+
+- **Q1** Are meteorites found where they fall, or where they are easy to find? (meteorites × Köppen-Geiger climate map; Fell vs Found)
+- **Q2** Are the meteorites seen falling close to where people live? (meteorites × GHSL population grid; Fell vs Found vs random points on land)
+- **Q3** Does the country written in a record match the country of its coordinates? (meteorites × Natural Earth country borders: a check of the quality of the data)
 
 ## Structure
 
 | Folder | What it contains |
 |---|---|
 | [`raw/`](raw/) | The original data files, unchanged, as downloaded. If a source may not be redistributed: the link and the steps to download it, not the data. |
-| [`transformations/`](transformations/) | Scripts, formulas and intermediate/merged files, in order, plus the cleaning log. |
+| [`transformations/`](transformations/) | Intermediate and integrated files, in order (the cleaning log is with Exercise 4). |
+| [`notebooks/`](notebooks/) | Python notebooks (Google Colab) for the integrations, the maps and the colour-blindness check. |
 | [`charts/`](charts/) | The data of each chart and the charts themselves (one data file per chart). |
 | [`sources/`](sources/) | `README.md` with, for each source: who publishes it, link to the data, licence, link to the terms of use and what I checked in them. |
 | [`permissions/`](permissions/) | Written permissions from authors, if a licence does not allow reuse (without the signer's personal data). |
@@ -21,12 +27,18 @@ _To be chosen._
 | [`ai-conversations/`](ai-conversations/) | Exports of (or links to) the complete conversations with generative AI tools, one file per row of Appendix A. |
 
 ## Method
-_To be written as the work goes on: collection, transformations, charts._
+1. **Collect**: two CSV exports of the whole Meteoritical Bulletin Database and one of the observed falls (`raw/`), with written permission of the editor (`permissions/`).
+2. **Clean** in Google Sheets, step by step, without deleting rows: new columns for year, Fell/Found, coordinate status, written country, records to include (Exercise 4).
+3. **Integrate** in Python on Google Colab (`notebooks/`): spatial join with country borders (Q3), climate class at each point (Q1), people within about 10 km (Q2), with counts of matched and unmatched records.
+4. **Visualize** with two tools, Datawrapper and Python, after paper sketches (Exercise 7), then check accessibility (Exercise 11). Final charts in `charts/`.
 
 ## Exercises
 | # | Exercise | Mandatory / optional | Proof |
 |---|---|---|---|
 | 1 | Your Learning Agreement | mandatory | [`exercises/01-personal-statement.md`](exercises/01-personal-statement.md) |
+| 4 | Quality assessment and cleaning of your data | mandatory | [`exercises/04-cleaning/04-cleaning-report.md`](exercises/04-cleaning/04-cleaning-report.md) |
+| 7 | Tests with several tools and libraries | mandatory | [`exercises/07-tests/07-log-of-tests.md`](exercises/07-tests/07-log-of-tests.md) |
+| 11 | Accessibility check | mandatory | [`exercises/11-accessibility/11-accessibility-report.md`](exercises/11-accessibility/11-accessibility-report.md) |
 
 ## Licence
-_«[Title of the work]» by [Name] is licensed under [Creative Commons licence and version]._ The licence must be compatible with the licences of the data (see `sources/`).
+_Not chosen yet (section 9 of the PDF)._ _«[Title of the work]» by [Name] is licensed under [Creative Commons licence and version]._ The licence must be compatible with the licences of the data (see `sources/`).
