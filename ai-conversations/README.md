@@ -5,5 +5,5 @@ If no generative AI was used, Appendix A says so explicitly.
 ## Tools used so far (27 December 2026)
 - **Claude** (Anthropic): explanations, cleaning suggestions and formulas, Python code for the notebooks, drafts of reports. Conversation export to add.
 - **ChatGPT** (OpenAI): summary of where Datawrapper stores data and what the free plan exports (27 December 2026); checked against Datawrapper's pages.
-- **Gemini** (Google, version not recorded): wrote the Italian alternative texts of the four charts (Exercise 11), checked by Sara, 27 December 2026.
+- **Gemini** (Google, version not recorded): wrote the Italian alternative texts of the four charts (Exercise 11), read by Sara, 27 December 2026.
 - **DeepL**: translation into English of the four alternative texts (Exercise 11).
