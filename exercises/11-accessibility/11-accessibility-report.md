@@ -2,7 +2,7 @@
 
 Contrast measured by Sara with the WebAIM Contrast Checker (https://webaim.org/resources/contrastchecker/). Thresholds (WCAG 2.2, used as a reference): text 4.5:1; large text and the parts of the chart needed to understand it 3:1. Colour codes read from the exported PNG files.
 
-**Summary (27 December 2026):** four charts checked (two in Datawrapper, two maps in Python). All colour pairs pass the WCAG reference thresholds after the fixes; all four pass the colour-blindness simulations; each has a short alternative text and a long description written by Sara (English translated with DeepL). Declared limits: in chart 2 the labels 1.7 and 2.8 spill over their thin segments; in map 1, in greyscale, Fell and Found dots mix where they overlap; Fell on the grey land passes 3:1 only just (3.09:1).
+**Summary (27 December 2026):** four charts checked (two in Datawrapper, two maps in Python). All colour pairs pass the WCAG reference thresholds after the fixes; all four pass the colour-blindness simulations; each has a short alternative text and a long description written by Sara (Italian text with help from Gemini, English translated with DeepL, wording corrected with Claude). Declared limits: in chart 2 the labels 1.7 and 2.8 spill over their thin segments; in map 1, in greyscale, Fell and Found dots mix where they overlap; Fell on the grey land passes 3:1 only just (3.09:1).
 
 ## Chart 1 · Found meteorites pile up in deserts and ice (Datawrapper)
 File: `exercises/07-tests/tests/03_datawrapper_q1-climates_value-labels_v3.png`
@@ -45,7 +45,7 @@ Second fix to try: Fell #D55E00, Land #525252, Found #00204D (on white 3.87, 7.8
 | Found bar (navy) | #00204D | #FFFFFF | 15.98:1 | 3:1 | Passes | Also supporting the reading: the same bar order in every group (Land, Fell, Found), the legend, and a value label on every bar.
 
 ### Alternative text
-Written by Sara on 27 December 2026 (English translated with DeepL; numbers checked against the chart: 65.1, 32.5, 97.6, 43, 12.1). Changes accepted by Sara: "land area" instead of "Earth's surface" (the bars are shares of land, oceans excluded), and the last clause turned into a likely reason, since the chart does not show it.
+Written by Sara on 27 December 2026 (Italian text written with help from Gemini; English translated with DeepL; wording corrected with Claude; numbers checked against the chart: 65.1, 32.5, 97.6, 43, 12.1). Changes accepted by Sara: "land area" instead of "Earth's surface" (the bars are shares of land, oceans excluded), and the last clause turned into a likely reason, since the chart does not show it.
 
 **Short:** A grouped bar chart comparing land area, observed meteorite falls, and recovered meteorites, expressed as percentages, for five climate groups.
 
@@ -81,7 +81,7 @@ Version 4 (`exercises/07-tests/tests/13_datawrapper_q2-people_purples-darker_v4.
 Limit: the labels 1.7 (Found, top) and 2.8 (Fell, bottom) are taller than their thin segments, so the white digits spill over the edge. Datawrapper's free plan offers no per-label placement for stacked columns, so it is left as it is: both values are in the alternative text.
 
 ### Alternative text
-Written by Sara on 27 December 2026 (English translated with DeepL; the six percentages checked against the chart). Translation fixed: "random points on land" instead of "random impact sites" / "random points across the territory", because nothing fell there.
+Written by Sara on 27 December 2026 (Italian text written with help from Gemini; English translated with DeepL; wording corrected with Claude; the six percentages checked against the chart). Translation fixed: "random points on land" instead of "random impact sites" / "random points across the territory", because nothing fell there.
 
 **Short:** A stacked bar chart showing the number of people living within a 10-kilometer radius of locations where meteorite falls were reported, locations where meteorites were found on the ground, and random points on land.
 
@@ -108,7 +108,7 @@ Title and legend text are black on white (21:1). Fell dots also have a white edg
 Simulated by Sara on 27 December 2026 with `notebooks/05_colourblind_check_maps.ipynb` (DaltonLens, Machado et al. 2009 model; greyscale for Achromatopsia; runs inside Colab, images not uploaded anywhere). Result sheet: `exercises/11-accessibility/evidence/map1_v3_colourblind-check.png`. Sara (translated): «it takes slightly more effort, but I would say they can be told apart». Passed. Declared limit: in greyscale (Achromatopsia, very rare) Fell and Found dots mix where they overlap, mainly in the eastern United States; the size difference and the legend help, and the overall pattern stays readable.
 
 ### Alternative text
-Written by Sara on 27 December 2026 (English translated with DeepL); numbers checked against the map (52,458; 51,185; 1,273).
+Written by Sara on 27 December 2026 (Italian text written with help from Gemini; English translated with DeepL; wording corrected with Claude); numbers checked against the map (52,458; 51,185; 1,273).
 
 **Short:** A dot map of the world showing the locations where meteorites were seen falling (in orange) and those where they were later found (in dark blue).
 
@@ -128,7 +128,7 @@ Same colours as map 1, measured by Sara (see above): Different country #D55E00 o
 Same simulation. Result sheet: `exercises/11-accessibility/evidence/map2_v3_colourblind-check.png`. Passed (Sara's judgement above, given for both sheets): the two kinds also differ by shape, X and triangle.
 
 ### Alternative text
-Written by Sara on 27 December 2026 (English translated with DeepL); numbers checked against the map. Changes accepted by Sara: "agree on the country" instead of "show an exact match" (different spellings and disputed territories also count as agreeing); the sentence on the 207 disputed territories made clear; the ending limited to records that have both a country and coordinates (about 32,800 records have no coordinates and could not be checked).
+Written by Sara on 27 December 2026 (Italian text written with help from Gemini; English translated with DeepL; wording corrected with Claude); numbers checked against the map. Changes accepted by Sara: "agree on the country" instead of "show an exact match" (different spellings and disputed territories also count as agreeing); the sentence on the 207 disputed territories made clear; the ending limited to records that have both a country and coordinates (about 32,800 records have no coordinates and could not be checked).
 
 **Short:** This world map shows only those meteorites for which the country listed in the registry does not match their geographic coordinates.
 
