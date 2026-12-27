@@ -31,4 +31,4 @@ For each data source: publisher, link, licence, terms of use and what was checke
 - NASA "Meteorite Landings" (data.nasa.gov): licence not specified; the MetBull editor advised not to use it (not produced by The Meteoritical Society, out of date).
 
 ## Licence of this work
-Not chosen yet: it will be decided with section 9 of the PDF and must be compatible with the sources above (the Köppen map points to a non-commercial licence).
+CC BY-NC 4.0, chosen by Sara on 27 December 2026: non-commercial, with credit, so it respects the stricter reading of the Köppen-Geiger licence and the conditions of all the other sources. Details in the main `README.md`.

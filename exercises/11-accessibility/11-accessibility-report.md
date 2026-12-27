@@ -132,7 +132,7 @@ Written by Sara on 27 December 2026 (English translated with DeepL); numbers che
 
 **Short:** This world map shows only those meteorites for which the country listed in the registry does not match their geographic coordinates.
 
-**Long description:** Of the 52,453 meteorites examined, 99.8% agree on the country between the reported country and the location indicated by the coordinates. The map highlights only the 82 cases where there is a discrepancy: 32 are located in a country other than the one recorded (orange crosses), and 50 are located at sea or along the coast (blue triangles). The 99.8% includes 207 meteorites in disputed or dependent territories, such as Western Sahara, which are counted as agreeing. Overall, when a record has both a country and coordinates, the two almost always agree. Most of the discrepancies, 50 out of 82, are points at sea or on the coast.
+**Long description:** For 99.8% of the 52,453 meteorites examined, the reported country and the location indicated by the coordinates agree. The map highlights only the 82 cases where there is a discrepancy: 32 are located in a country other than the one recorded (orange crosses), and 50 are located at sea or along the coast (blue triangles). The 99.8% includes 207 meteorites in disputed or dependent territories, such as Western Sahara, which are counted as agreeing. Overall, when a record has both a country and coordinates, the two almost always agree. Most of the discrepancies, 50 out of 82, are points at sea or on the coast.
 
 ### What I changed
 Version 2 → 3 as described above.
