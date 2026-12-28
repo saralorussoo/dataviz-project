@@ -27,6 +27,9 @@ For each data source: publisher, link, licence, terms of use and what was checke
 - **Licence**: CC BY 4.0 according to the Registry of Open Data on AWS (https://registry.opendata.aws/ghs-pop/: «GHSL data are provided under the Creative Commons Attribution 4.0 International (CC BY 4.0) license»), checked 27 December 2026. The official GHSL and JRC pages were temporarily unavailable on that day: **to check again on the official page** before the final version.
 - **In this repository**: only the number of people within about 10 km of each observed fall (`transformations/q2_fell_population.csv`) and the summary table of chart 2, not the grid itself.
 
+## Other materials
+- Fonts of the web article (Exercise 9): Unbounded and Figtree, SIL Open Font License 1.1 (texts in `exercises/09-alternative-output/fonts/`).
+
 ## Not used
 - NASA "Meteorite Landings" (data.nasa.gov): licence not specified; the MetBull editor advised not to use it (not produced by The Meteoritical Society, out of date).
 

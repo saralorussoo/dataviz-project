@@ -1,14 +1,14 @@
 # Conversation: last corrections of the PDF, exports and final check
 
-- **Date:** 27 December 2026, 23:17 to 28 December 2026, 10:11 (Italian time)
+- **Date:** 27 December 2026, 23:17 to 28 December 2026, 13:10 (Italian time)
 - **Tool and model:** Claude (Anthropic), Claude Opus 5.6 in the project chat and in the final check (model of the export thread not recorded), in a Claude project on claude.ai
 - **Phase and purpose:** Present (links of Appendix A, corrections and layout of the PDF, final check of PDF and repository)
 - **Appendix A:** row 8
-- **In this file:** 9 messages by Sara, 15 messages by Claude
-- **Left out:** automatic notices, progress checklists and notes saved by Claude to the project memory (not shown); 3 internal messages between two Claude sessions (marked at their place, text not included)
-- **Redactions:** private ChatGPT link (1; the shared link is shown); text of an e-mail from the professor (1); links to private project files, replaced by the file names (1)
+- **In this file:** 9 messages by Sara, 16 messages by Claude
+- **Left out:** automatic notices, progress checklists and notes saved by Claude to the project memory (not shown); 4 internal messages between two Claude sessions (marked at their place, text not included)
+- **Redactions:** private ChatGPT link (1; the shared link is shown); text of an e-mail from the professor (1); links to private project files, replaced by the file names (2)
 
-Transcript exported by Claude from the project, message by message, with the original wording. The conversation is mostly in Italian. Tool calls and the internal work of Claude (reading files, running code) are not part of the visible conversation. Attached files are listed by name. It continues [`2026-12-27-meteorites-project-chat.md`](2026-12-27-meteorites-project-chat.md). **It stops at 10:11 on 28 December 2026**: messages written after that time are not included.
+Transcript exported by Claude from the project, message by message, with the original wording. The conversation is mostly in Italian. Tool calls and the internal work of Claude (reading files, running code) are not part of the visible conversation. Attached files are listed by name. It continues [`2026-12-27-meteorites-project-chat.md`](2026-12-27-meteorites-project-chat.md). The project chat after 10:11 continues in [`2026-12-28-meteorites-project-chat.md`](2026-12-28-meteorites-project-chat.md). **It stops at 13:10 on 28 December 2026**: messages written after that time are not included.
 
 ---
 
@@ -298,3 +298,15 @@ Quasi: mancavano quelle dopo le 23:16 di ieri.
 *[attached: `project-work-draft_v3.pdf`, `project-work-draft_v3.pptx`, `2026-12-28-final-check.md`]*
 
 *[10:11:45: internal message between two Claude sessions, text not included]*
+
+**Claude (10:12:35):**
+
+**Fatto: la [PR 18](https://github.com/saralorussoo/dataviz-project/pull/18) è unita e il repository è completo.** Le conversazioni con Claude ora arrivano alle 10:11 di oggi, comprese le tue ultime risposte. Ho anche scritto nel README che le quattro chat di Gemini riguardano solo i testi alternativi. La pagina a cui porta il nuovo link della riga 8 si apre senza accesso.
+
+**La bozza da consegnare è la versione 3 in PDF (`project-work-draft_v3.pdf`).** Prima rileggi la riga 8, a pagina 16. Quando la carichi, premi **«Submit assignment»** e controlla che lo stato sia **«Submitted for grading»**.
+
+Resta aperta solo la licenza GHSL, segnata "da confermare". Prima di consegnare, riprova [la pagina ufficiale](https://human-settlement.emergency.copernicus.eu/ghs_pop2023.php): se si apre, mandami uno screenshot della parte sulla licenza e aggiorno il PDF.
+
+Quello che ci scriviamo da adesso in poi lo aggiungeremo al repository prima della versione finale per l'esame.
+
+*[13:10:15: internal message between two Claude sessions, text not included]*
