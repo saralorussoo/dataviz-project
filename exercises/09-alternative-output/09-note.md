@@ -9,7 +9,7 @@ Audience: the one of my communication plan (Exercise 10), adults who are passion
 
 Form: an article on a web page, the form I chose in that plan, because my readers are already online and the map that fascinates them stays at the centre. The reader follows a set order that I control: the map first, then climates, then people nearby. Those who want to explore can choose the group of meteorites on the map, switch from each animated chart to the original one, open the descriptions in words, and find the country check and my repository at the end.
 
-Style: I asked for a younger and more eye-catching page than the first version, which was plain and white, and gave https://www.turionspace.com as inspiration. Claude proposed the design (dark space, purple light, floating rocks) and I approved it. No text, image, logo or code comes from that site.
+Style: I asked for a younger and more eye-catching page than the first version, which was plain and white, and gave https://www.turionspace.com as inspiration. Claude proposed the design (dark space, purple light, floating rocks) and I approved it. Why: my audience is made of adults, but I think that a more unusual page catches their attention even more. It is eye-catching and still easy to read, like an abstract. No text, image, logo or code comes from that site.
 
 The page keeps a headline, an introduction and the context. It uses the same data and results as the PDF, and no number changed. Some percentages are also said in simpler words («about 1 in 40», «two out of three»). The charts are redrawn for the page (animated, readable on a phone, lighter colours on a dark background). A switch above each of them, which was my idea, shows the original chart, made with Datawrapper or Python.
 
