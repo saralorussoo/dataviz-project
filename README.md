@@ -3,7 +3,7 @@
 Repository of my project work and of the exercises for the course *Data Visualization 2026/27*.
 It gives access to my methodology, my raw data and the transformations I applied, so that every chart in the PDF can be followed back to the raw data.
 
-> Work in progress (27 December 2026): data, cleaning, integration, charts and exercises 1, 4, 7 and 11 are in; the PDF is being written.
+> Status (28 December 2026): data, cleaning, integration, charts, exercises 1, 4, 7 and 11 and the AI conversations are in; the draft of the PDF is written. Still open: the licence of the GHSL population grid has to be confirmed on the official page (see [`sources/`](sources/)).
 
 ## Topic and research questions
 **Meteorites on Earth: where they fall, and where we find them.**
