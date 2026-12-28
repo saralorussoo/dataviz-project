@@ -3,7 +3,7 @@
 Repository of my project work and of the exercises for the course *Data Visualization 2026/27*.
 It gives access to my methodology, my raw data and the transformations I applied, so that every chart in the PDF can be followed back to the raw data.
 
-> Status (28 December 2026): data, cleaning, integration, charts, exercises 1, 4, 5, 6, 7, 10 and 11 and the AI conversations are in; the draft of the PDF is written. Still open: the licence of the GHSL population grid has to be confirmed on the official page (see [`sources/`](sources/)).
+> Status (28 December 2026): data, cleaning, integration, charts, exercises 1, 4, 5, 6, 7, 9, 10 and 11 and the AI conversations are in; the draft of the PDF is written. Still open: the licence of the GHSL population grid has to be confirmed on the official page (see [`sources/`](sources/)).
 
 ## Topic and research questions
 **Meteorites on Earth: where they fall, and where we find them.**
@@ -40,6 +40,7 @@ Main source: the Meteoritical Bulletin Database of The Meteoritical Society (one
 | 5 | How the publishers of your data judge its quality | optional | [`exercises/05-publishers-quality/05-quality-comparison-report.pdf`](exercises/05-publishers-quality/05-quality-comparison-report.pdf) |
 | 6 | Merge different datasets | optional | [`exercises/06-merge/06-merge-log.md`](exercises/06-merge/06-merge-log.md) |
 | 7 | Tests with several tools and libraries | mandatory | [`exercises/07-tests/07-log-of-tests.md`](exercises/07-tests/07-log-of-tests.md) |
+| 9 | An alternative output | optional | [`exercises/09-alternative-output/09-note.md`](exercises/09-alternative-output/09-note.md) ([article on a web page](https://saralorussoo.github.io/dataviz-project/exercises/09-alternative-output/)) |
 | 10 | A communication plan | optional | [`exercises/10-communication-plan/10-communication-plan.md`](exercises/10-communication-plan/10-communication-plan.md) |
 | 11 | Accessibility check | mandatory | [`exercises/11-accessibility/11-accessibility-report.md`](exercises/11-accessibility/11-accessibility-report.md) |
 

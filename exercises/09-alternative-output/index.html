@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Where meteorites are found</title>
+<meta name="claude:search" content="A short illustrated article on where meteorites are seen falling and where they are found later. The reader scrolls past rocks floating in dark space with purple light, an animated world map, bar charts and a data check. Also: data story, science article, web feature.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Meteorites are found where they are easy to find: a data story on 52,458 meteorites.">
+<style>
+@font-face{font-family:Unbounded;src:url(fonts/unbounded-latin-wght-normal.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree-latin-wght-normal.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:dark;--bg:#07040d;--panel:#110b1f;--line:#3a3050;--ink:#f3effb;--soft:#b9b0cc;--seen:#ff7a2e;--found:#cfe0ff;--land:#7a7390}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:18px/1.6 Figtree,system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;position:relative}
+#rocks{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+header,main>section,footer{padding-inline:max(16px,calc((100% - 1120px)/2))}
+h1,h2,h3,.pair strong{font-family:Unbounded,"Arial Black",system-ui,sans-serif;text-wrap:balance}
+h1{font-size:clamp(30px,4.4vw,58px);line-height:1.1;font-weight:600;margin:0 0 22px;max-width:11.5em}
+h2{font-size:clamp(23px,3.2vw,38px);line-height:1.2;font-weight:500;margin:0 0 16px;max-width:22em}
+h3{font-size:clamp(17px,2vw,21px);line-height:1.3;font-weight:500;margin:0 0 4px}
+p{margin:0 0 16px;max-width:60ch}
+a{color:inherit;text-underline-offset:3px}
+button,.btn{display:inline-flex;align-items:center;font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:46px;padding:10px 20px;border-radius:23px;border:1px solid #8d80a8;background:#110b1fcc;color:var(--ink);cursor:pointer;text-decoration:none}
+.btn,.pick button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#07040d}
+:focus-visible{outline:3px solid var(--seen);outline-offset:3px}
+header{min-height:min(100svh,860px);display:flex;align-items:center;padding-block:48px}
+header,.pair,.us{position:relative}
+header::before,.pair::before,.us::before{content:"";position:absolute;inset:-25% 0;z-index:-2;pointer-events:none;background:radial-gradient(48% 48% at 84% 50%,#7a2ff270,#4a18a838 50%,transparent)}
+header::before{top:0}
+.pair::before{background:radial-gradient(50% 50%,#6b27d955,transparent)}
+.lead{font-size:clamp(18px,1.7vw,21px);line-height:1.5;max-width:28em}
+.by,figcaption{color:var(--soft);font-size:15px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+main>section{padding-block:clamp(52px,7.5vw,110px)}
+figure{margin:0 0 32px;padding:clamp(16px,2.6vw,36px);background:var(--panel);border:1px solid var(--line);border-radius:18px}
+figcaption{margin:14px 0 0;max-width:80ch}
+.sub{margin:0 0 18px;font-size:17px}
+details{font-size:16px;margin-top:6px}
+summary{cursor:pointer;padding:10px 0;text-decoration:underline;text-underline-offset:3px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.dot{display:inline-block;width:.7em;height:.7em;border-radius:50%;background:var(--found);margin-right:.4em;flex:none}
+.dot.o{background:var(--seen)}
+[aria-pressed=true] .dot{box-shadow:0 0 0 2px #07040d}
+[hidden]{display:none!important}
+.switch{display:inline-flex;max-width:100%;padding:4px;margin:0 0 20px;border:1px solid #8d80a8;border-radius:27px}
+.switch button{border:0;background:none;justify-content:center;padding:8px 18px}
+.switch button[aria-pressed=true]{background:#a583ee;color:#07040d}
+.orig>div{background:#fff;border-radius:10px;padding:clamp(8px,1.5vw,20px)}
+.orig img{display:block;width:100%;height:auto}
+.orig .scroll{max-width:860px}
+.made,.swipe{font-size:15px;margin:12px 0 0}
+.swipe{display:none}
+.map{display:block;width:100%;aspect-ratio:1000/505}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;font-size:20px;line-height:1.4}
+.pair strong{display:block;font-weight:600;font-size:clamp(46px,8vw,104px);line-height:1;margin-bottom:14px;color:var(--found)}
+.pair div:last-child strong{color:var(--seen)}
+.pair p{margin:0;max-width:22em}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0 0 20px;padding:0;list-style:none;font-size:16px}
+.key i{display:inline-block;width:15px;height:15px;border-radius:4px;margin-right:7px;vertical-align:-2px}
+.key .tri{border-radius:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+.key .x{border-radius:0;clip-path:polygon(20% 0,50% 30%,80% 0,100% 20%,70% 50%,100% 80%,80% 100%,50% 70%,20% 100%,0 80%,30% 50%,0 20%)}
+.group{display:grid;grid-template-columns:130px minmax(0,1fr);gap:4px 16px;align-items:center;margin-bottom:22px}
+.group b,.stack b{font-size:17px}
+.bar{display:flex;align-items:center;gap:8px;font-size:15px;line-height:1;margin:4px 0;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:20px;border-radius:0 5px 5px 0;flex:none}
+.stack{margin-bottom:26px}
+.stack b{display:block;margin-bottom:6px}
+.track{display:flex;height:64px;border-radius:8px;overflow:hidden}
+.track span{display:grid;place-items:center;color:#07040d;font-weight:700;font-size:17px;flex:none;border-right:2px solid var(--panel)}
+.track span:first-child{color:#fff}
+.track span:last-child{border:0}
+.tiny{font-size:15px;margin-top:4px;max-width:none}
+.tiny.r{text-align:right}
+.us{min-height:min(90svh,760px);display:flex;flex-direction:column;justify-content:center}
+.big{font-weight:600;font-size:clamp(28px,4.6vw,58px);line-height:1.18;max-width:14em;margin:0 0 28px}
+footer{background:#110b1f;border-top:1px solid var(--line);padding-block:48px;font-size:16px}
+footer h2{font-size:22px}
+footer li{margin-bottom:8px;max-width:76ch}
+footer ul{padding-left:20px}
+@media(max-width:899px){
+ header{align-items:flex-start;min-height:0;padding-bottom:300px}
+ header::before,.us::before{background:radial-gradient(90% 33% at 74% 67%,#7a2ff27a,#4a18a838 50%,transparent)}
+ .us{justify-content:flex-start;padding-bottom:240px!important}
+}
+@media(max-width:640px){
+ .pair,.group{grid-template-columns:1fr}
+ .switch button{padding-inline:12px;font-size:15px}
+ .orig .scroll{overflow-x:auto}
+ .orig .scroll img{width:600px;max-width:none}
+ .swipe{display:block}
+ .pick button{padding-inline:14px;font-size:15px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:no-preference){
+ .bar i,.track span{transition:width 1s cubic-bezier(.2,.8,.2,1)}
+ .wait .bar i,.wait .track span{width:0!important}
+}
+</style>
+</head>
+<body>
+<canvas id="rocks" aria-hidden="true"></canvas>
+<header id="hero">
+<div class="words">
+<h1>Meteorites are found where they are easy to find</h1>
+<p class="lead">Look at a map of meteorites and you will want to ask: where do most of them fall? This map cannot tell you. It shows something else: where people see them fall, and where people find them.</p>
+<p class="by">By Sara Lo Russo · December 2026</p>
+<p class="go"><a class="btn" href="#map-section">See the map</a><button id="motion" type="button" hidden>Pause the rocks</button></p>
+</div>
+</header>
+<main>
+<section id="map-section">
+<h2>Meteorites are found in deserts and ice, but seen falling where people live</h2>
+<p class="sub">This map shows where meteorites are seen or found, not where more of them fall.</p>
+<figure>
+<div class="switch" role="group" aria-label="Version of the chart" hidden><button type="button" aria-pressed="true">Animated</button><button type="button" aria-pressed="false">Original (Python)</button></div>
+<div class="new">
+<div class="pick" id="pick" role="group" aria-label="Choose the meteorites on the map" hidden>
+<button type="button" data-v="seen" aria-pressed="false"><span class="dot o"></span>Seen falling (1,273)</button>
+<button type="button" data-v="found" aria-pressed="false"><span class="dot"></span>Found later (51,185)</button>
+<button type="button" data-v="both" aria-pressed="true">Both</button>
+</div>
+<canvas id="map" class="map" role="img" aria-label="A dot map of the world showing the locations where meteorites were seen falling (in orange) and those where they were later found (in light blue)."></canvas>
+<noscript><img src="images/chart3_map-fell-found_python.png" width="1900" height="1114" alt="A dot map of the world: meteorites seen falling in orange, meteorites found later in dark blue."></noscript>
+</div>
+<div class="orig" hidden>
+<div><img src="images/chart3_map-fell-found_python.png" width="1900" height="1114" loading="lazy" alt="A dot map of the world showing the locations where meteorites were seen falling (in orange) and those where they were later found (in dark blue)."></div>
+<p class="made">The original chart of my project, made with Python, on Google Colab.</p>
+</div>
+<figcaption>Data: The Meteoritical Society, extracted 16 December 2026; Natural Earth. Meteorites with usable coordinates only. <a href="images/chart3_map-fell-found_python.png">Open the original map in full size</a>.</figcaption>
+<details><summary>Read a description of the map</summary><p>The map shows 52,458 meteorites: 51,185 found later and 1,273 seen falling. Those found later are concentrated in large arid and icy areas, such as the Sahara, Oman, Antarctica, the Atacama Desert in Chile, Australia and the western United States. Those seen falling are spread across densely populated areas, particularly Europe, India, the eastern United States, China and Japan.</p></details>
+</figure>
+</section>
+<section id="worlds">
+<h2>Two different worlds on the same map</h2>
+<p>Every dot is a meteorite, and there are two ways to become a dot. Some were <span class="dot o"></span><b>seen falling</b>: somebody saw the event, and the rock was recovered. The others were <span class="dot"></span><b>found later</b>: somebody came across a rock on the ground, with no confirmed witness to its fall.</p>
+<p>The second group is by far the larger. Of the 52,458 meteorites on this map, only about 1 in 40 was seen falling.</p>
+<p>The two groups live in different places. The light blue dots crowd into the Sahara and Antarctica. The orange dots fill Europe and India. To measure this difference, I compared each meteorite with the climate of its location and with the number of people who live around it.</p>
+</section>
+<section class="pair" id="pair" aria-label="Key numbers">
+<div><p><strong>97.6%</strong>of the meteorites found later come from polar or arid climates.</p></div>
+<div><p><strong>65.6%</strong>of the meteorites seen falling have more than 10,000 people within 10 km.</p></div>
+</section>
+<section>
+<h2>Deserts and ice give us almost all the finds</h2>
+<p>Polar and arid climates cover 43.2% of the land. If meteorites were found evenly across the land, about 43 in 100 would come from there. Instead, almost 98 in 100 do.</p>
+<figure>
+<div class="switch" role="group" aria-label="Version of the chart" hidden><button type="button" aria-pressed="true">Animated</button><button type="button" aria-pressed="false">Original (Datawrapper)</button></div>
+<div class="new">
+<h3>Found meteorites pile up in deserts and ice</h3>
+<p class="sub">Share of land area and of each group of meteorites, by climate</p>
+<ul class="key"><li><i style="background:var(--land)"></i>Land area</li><li><i style="background:var(--seen)"></i>Seen falling</li><li><i style="background:var(--found)"></i>Found later</li></ul><div class="anim" aria-hidden="true"><div class="group"><b>Tropical</b><div><div class="bar"><i style="width:26.13%;background:var(--land)"></i>20.1%</div><div class="bar"><i style="width:15.73%;background:var(--seen)"></i>12.1%</div><div class="bar"><i style="width:0.13%;background:var(--found)"></i>0.1%</div></div></div><div class="group"><b>Arid</b><div><div class="bar"><i style="width:37.83%;background:var(--land)"></i>29.1%</div><div class="bar"><i style="width:26.52%;background:var(--seen)"></i>20.4%</div><div class="bar"><i style="width:42.25%;background:var(--found)"></i>32.5%</div></div></div><div class="group"><b>Temperate</b><div><div class="bar"><i style="width:15.73%;background:var(--land)"></i>12.1%</div><div class="bar"><i style="width:55.90%;background:var(--seen)"></i>43.0%</div><div class="bar"><i style="width:1.30%;background:var(--found)"></i>1.0%</div></div></div><div class="group"><b>Continental</b><div><div class="bar"><i style="width:31.85%;background:var(--land)"></i>24.5%</div><div class="bar"><i style="width:29.25%;background:var(--seen)"></i>22.5%</div><div class="bar"><i style="width:1.56%;background:var(--found)"></i>1.2%</div></div></div><div class="group"><b>Polar</b><div><div class="bar"><i style="width:18.33%;background:var(--land)"></i>14.1%</div><div class="bar"><i style="width:0.52%;background:var(--seen)"></i>0.4%</div><div class="bar"><i style="width:84.63%;background:var(--found)"></i>65.1%</div></div></div></div>
+</div>
+<div class="orig" hidden>
+<div class="scroll" tabindex="0" role="group" aria-label="Original chart, scrolls sideways on small screens"><img src="images/chart1_q1-climates_datawrapper.png" width="1240" height="954" loading="lazy" alt="A grouped bar chart comparing land area, meteorites seen falling and meteorites found later, as percentages, for five climate groups."></div>
+<p class="swipe">Swipe the chart sideways to see all of it.</p><p class="made">The original chart of my project, made with Datawrapper.</p>
+</div>
+<figcaption>Data: The Meteoritical Society; Beck et al. 2023. Climate of 1991–2020. <a href="images/chart1_q1-climates_datawrapper.png">Open the original chart in full size</a>.</figcaption>
+<details><summary>Read a description of the chart</summary><p>Share of land area, of meteorites seen falling and of meteorites found later. Tropical: 20.1%, 12.1%, 0.1%. Arid: 29.1%, 20.4%, 32.5%. Temperate: 12.1%, 43.0%, 1.0%. Continental: 24.5%, 22.5%, 1.2%. Polar: 14.1%, 0.4%, 65.1%.</p></details>
+</figure>
+<p>The orange bars tell another story. Meteorites seen falling peak in temperate climates: 43.0% of them, on only 12.1% of the land. In polar climates there are almost none.</p>
+<p>A likely reason is that a rock is easier to spot, and lasts longer, on bare desert or ice than in a field or a forest. My data fit this explanation, but they do not test it.</p>
+</section>
+<section id="witness">
+<h2>To be seen falling, a meteorite needs a witness</h2>
+<p>I counted the people who live within about 10 km of each meteorite seen falling. Then I did the same for 5,000 meteorites found later, and for random points on land, which show what we would expect by chance.</p>
+<figure>
+<div class="switch" role="group" aria-label="Version of the chart" hidden><button type="button" aria-pressed="true">Animated</button><button type="button" aria-pressed="false">Original (Datawrapper)</button></div>
+<div class="new">
+<h3>Meteorites seen falling land near people</h3>
+<p class="sub">Share of each group, by number of people within 10 km</p>
+<ul class="key"><li><i style="background:#6a5298"></i>Nobody</li><li><i style="background:#a583ee"></i>Up to 10,000 people</li><li><i style="background:#ecdfff"></i>More than 10,000 people</li></ul><div class="anim" aria-hidden="true"><div class="stack"><b>Seen falling</b><div class="track"><span style="width:2.8%;background:#6a5298"></span><span style="width:31.6%;background:#a583ee">31.6%</span><span style="width:65.6%;background:#ecdfff">65.6%</span></div><p class="tiny">Nobody: 2.8%</p></div><div class="stack"><b>Found later</b><div class="track"><span style="width:79.4%;background:#6a5298">79.4%</span><span style="width:18.9%;background:#a583ee">18.9%</span><span style="width:1.7%;background:#ecdfff"></span></div><p class="tiny r">More than 10,000 people: 1.7%</p></div><div class="stack"><b>Random points on land</b><div class="track"><span style="width:35.8%;background:#6a5298">35.8%</span><span style="width:46.5%;background:#a583ee">46.5%</span><span style="width:17.7%;background:#ecdfff">17.7%</span></div></div></div>
+</div>
+<div class="orig" hidden>
+<div class="scroll" tabindex="0" role="group" aria-label="Original chart, scrolls sideways on small screens"><img src="images/chart2_q2-people-within-10km_datawrapper.png" width="1240" height="932" loading="lazy" alt="A stacked bar chart showing the number of people living within 10 kilometres of meteorites seen falling, of meteorites found later and of random points on land."></div>
+<p class="swipe">Swipe the chart sideways to see all of it.</p><p class="made">The original chart of my project, made with Datawrapper.</p>
+</div>
+<figcaption>Data: The Meteoritical Society; GHSL population 2025, European Commission. Many falls are older than 2025. <a href="images/chart2_q2-people-within-10km_datawrapper.png">Open the original chart in full size</a>.</figcaption>
+<details><summary>Read a description of the chart</summary><p>Share with nobody, up to 10,000 people, and more than 10,000 people within 10 km. Seen falling: 2.8%, 31.6%, 65.6%. Found later: 79.4%, 18.9%, 1.7%. Random points on land: 35.8%, 46.5%, 17.7%.</p></details>
+</figure>
+<p>Two out of three meteorites seen falling have more than 10,000 people nearby. For random points on land, it is fewer than one in five. The meteorites found later are the opposite: about eight in ten have nobody living nearby.</p>
+<p>So the orange dots do not mean that Europe or India attract meteorites. More likely, they mean that somebody was there to look up.</p>
+</section>
+<section class="us" id="us">
+<h2 class="big">A map of meteorites is also a map of us: of where we live, and of where we search.</h2>
+<p>These data cannot say whether more meteorites fall in one place than in another. They say where meteorites were seen or found. And they are not complete: about 32,800 records in the database have no coordinates, so they are not on the map.</p>
+</section>
+<section>
+<h2>Going deeper: can we trust the dots?</h2>
+<p>Each record also says in words where the meteorite comes from. I checked whether the country written in the record is the country where the dot falls. The two agree for 99.8% of the 52,453 records I could check.</p>
+<figure>
+<div class="switch" role="group" aria-label="Version of the chart" hidden><button type="button" aria-pressed="true">Animated</button><button type="button" aria-pressed="false">Original (Python)</button></div>
+<div class="new">
+<h3>99.8% of meteorites lie in the country written in their record</h3>
+<p class="sub">The map shows only the 82 records that disagree, out of 52,453.</p>
+<ul class="key"><li><i class="x" style="background:var(--seen)"></i>Different country (32)</li><li><i class="tri" style="background:var(--found)"></i>On the sea or the coast (50)</li></ul>
+<canvas id="check" class="map" role="img" aria-label="A world map showing only the meteorites for which the country written in the record does not match the coordinates."></canvas>
+<noscript><img src="images/chart4_map-country-mismatch_python.png" width="2155" height="1094" alt="A world map showing only the meteorites for which the country written in the record does not match the coordinates."></noscript>
+</div>
+<div class="orig" hidden>
+<div><img src="images/chart4_map-country-mismatch_python.png" width="2155" height="1094" loading="lazy" alt="A world map showing only the meteorites for which the country written in the record does not match the coordinates."></div>
+<p class="made">The original chart of my project, made with Python, on Google Colab.</p>
+</div>
+<figcaption>Data: The Meteoritical Society; Natural Earth. Disputed or dependent territories (207) are counted as agreeing. <a href="images/chart4_map-country-mismatch_python.png">Open the original map in full size</a>.</figcaption>
+<details><summary>Read a description of the map</summary><p>The map shows only the 82 records that do not agree: 32 are in a country other than the one written in the record (orange crosses), and 50 are at sea or on the coast (blue triangles). 207 meteorites in disputed or dependent territories are counted as agreeing.</p></details>
+</figure>
+<p>The data, the code and the reports on cleaning and quality are all in <a href="https://github.com/saralorussoo/dataviz-project">my repository on GitHub</a>.</p>
+</section>
+</main>
+<footer>
+<h2>Sources and licence</h2>
+<ul>
+<li>Meteorites: The Meteoritical Society, <a href="https://www.lpi.usra.edu/meteor/metbull.php">Meteoritical Bulletin Database</a>, extracted 16 December 2026, used with the written permission of the database editor.</li>
+<li>Climate: Beck et al. (2023), <a href="https://doi.org/10.1038/s41597-023-02549-6">Köppen-Geiger maps, Scientific Data 10, 724</a>, used under CC BY-NC 4.0.</li>
+<li>Population: European Commission, Joint Research Centre, <a href="https://human-settlement.emergency.copernicus.eu/ghs_pop2023.php">GHSL population grid 2025 (R2023A)</a>, CC BY 4.0.</li>
+<li>Coastlines and borders: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, public domain.</li>
+</ul>
+<p>Original charts made with Datawrapper and Python. The animated versions show the same data, with lighter colours for the dark background; the buttons above each chart switch between the two. The floating rocks are imaginary, not real meteorites: they are generated with AI, drawn by code written by Claude (Anthropic). Claude also helped to write the text and the page.</p>
+<p>Fonts: Unbounded and Figtree, SIL Open Font License 1.1.</p>
+<p>«Meteorites are found where they are easy to find» by Sara Lo Russo is licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</p>
+</footer>
+<script src="rocks.js"></script>
+<script src="map-data.js"></script>
+<script>
+{
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const $ = id => document.getElementById(id);
+
+/* 2. The map: same dots, colours and labels as the original map */
+const cv = $('map'), ctx = cv.getContext('2d'), H = MAP.height + 6;
+const outline = new Path2D(MAP.land);
+const pairs = a => Array.from({length: a.length / 2}, (_, i) => ({x: a[2 * i], y: a[2 * i + 1], t: Math.random()}));
+const orange = pairs(MAP.seen), blue = pairs(MAP.found);
+let view = 'both', frame = 0, picked = false;
+const FALL = 2600, FILL = 1800, DROP = 450;
+const draw = (seenMs, foundMs) => {
+  if (!cv.clientWidth) return; /* hidden: the original is on show */
+  const k = cv.clientWidth / 1000, dpr = Math.min(devicePixelRatio || 1, 3);
+  const w = Math.round(cv.clientWidth * dpr), h = Math.round(cv.clientWidth * H / 1000 * dpr);
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+  ctx.setTransform(k * dpr, 0, 0, k * dpr, 0, 0);
+  ctx.clearRect(0, 0, 1000, H);
+  ctx.fillStyle = '#2b2340'; ctx.strokeStyle = '#776b92'; ctx.lineWidth = .7;
+  ctx.fill(outline); ctx.stroke(outline);
+  const small = Math.max(1, .5 / k);
+  if (view !== 'seen') {
+    ctx.fillStyle = '#cfe0ff'; ctx.globalAlpha = .85; ctx.beginPath();
+    for (const d of blue) if (d.t * FILL <= foundMs) { ctx.moveTo(d.x + 1.5 * small, d.y); ctx.arc(d.x, d.y, 1.5 * small, 0, 7); }
+    ctx.fill(); ctx.globalAlpha = 1;
+  }
+  if (view !== 'found') {
+    ctx.strokeStyle = '#ff7a2e'; ctx.lineWidth = 1.2 * small; ctx.beginPath();
+    for (const d of orange) {
+      const p = (seenMs - d.t * (FALL - DROP)) / DROP;
+      if (p > 0 && p < 1) { const u = 1 - p, x = d.x + 70 * u, y = d.y - 110 * u; ctx.moveTo(x, y); ctx.lineTo(x + 13, y - 20); }
+    }
+    ctx.stroke();
+    ctx.fillStyle = '#ff7a2e'; ctx.strokeStyle = '#07040d'; ctx.lineWidth = .5 * small;
+    for (const d of orange) if (seenMs >= d.t * (FALL - DROP) + DROP) { ctx.beginPath(); ctx.arc(d.x, d.y, 2.3 * small, 0, 7); ctx.fill(); ctx.stroke(); }
+  }
+  const size = Math.max(17, 11 / k);
+  ctx.font = `700 ${size}px Figtree, sans-serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  for (const [name, x, y, tx, ty] of MAP.labels) {
+    const lines = name.split('\n'), half = Math.max(...lines.map(l => ctx.measureText(l).width)) / 2 + 4;
+    const dx = Math.abs(x - tx) > half ? Math.sign(x - tx) * half : 0, dy = dx ? 0 : Math.sign(y - ty) * size * .7;
+    ctx.strokeStyle = '#f3effb'; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(tx + dx, ty + dy); ctx.lineTo(x, y); ctx.stroke();
+    ctx.fillStyle = '#f3effb';
+    lines.forEach((l, i) => ctx.fillText(l, tx, ty + (i - (lines.length - 1) / 2) * size * 1.05));
+  }
+};
+const show = (v, move) => {
+  view = v; cancelAnimationFrame(frame);
+  for (const b of $('pick').children) b.setAttribute('aria-pressed', b.dataset.v === v);
+  if (!move || calm.matches) return draw(1e9, 1e9);
+  const wait = v === 'both' ? FALL : 0, start = performance.now();
+  const step = now => { const ms = now - start; draw(ms, ms - wait); if (ms < wait + Math.max(FILL, FALL)) frame = requestAnimationFrame(step); };
+  frame = requestAnimationFrame(step);
+};
+$('pick').hidden = false;
+$('pick').onclick = e => { const b = e.target.closest('button'); if (b) { picked = true; show(b.dataset.v, true); } };
+show('both', false);
+document.fonts.ready.then(() => show(view, false));
+/* the country check: crosses and triangles, as on the original map */
+const cv2 = $('check'), c2 = cv2.getContext('2d');
+const drawCheck = () => {
+  if (!cv2.clientWidth) return;
+  const k = cv2.clientWidth / 1000, dpr = Math.min(devicePixelRatio || 1, 3), z = Math.max(5, 3.2 / k);
+  cv2.width = cv2.clientWidth * dpr; cv2.height = cv2.clientWidth * H / 1000 * dpr;
+  c2.setTransform(k * dpr, 0, 0, k * dpr, 0, 0);
+  c2.fillStyle = '#2b2340'; c2.strokeStyle = '#776b92'; c2.lineWidth = .7; c2.fill(outline); c2.stroke(outline);
+  c2.fillStyle = '#cfe0ff'; c2.strokeStyle = '#07040d';
+  for (const d of pairs(MAP.sea)) { c2.beginPath(); c2.moveTo(d.x, d.y - z); c2.lineTo(d.x + z, d.y + z * .8); c2.lineTo(d.x - z, d.y + z * .8); c2.closePath(); c2.fill(); c2.stroke(); }
+  for (const [colour, line] of [['#07040d', z * .95], ['#ff7a2e', z * .6]]) {
+    c2.strokeStyle = colour; c2.lineWidth = line; c2.beginPath();
+    for (const d of pairs(MAP.otherCountry)) { const q = z * .8; c2.moveTo(d.x - q, d.y - q); c2.lineTo(d.x + q, d.y + q); c2.moveTo(d.x + q, d.y - q); c2.lineTo(d.x - q, d.y + q); }
+    c2.stroke();
+  }
+};
+drawCheck();
+let width = cv.clientWidth;
+const resized = new ResizeObserver(() => { if (cv.clientWidth && cv.clientWidth !== width) { width = cv.clientWidth; show(view, false); } });
+resized.observe(cv);
+const resized2 = new ResizeObserver(drawCheck);
+resized2.observe(cv2);
+
+/* the switch between the animated and the original version of each chart */
+for (const box of document.querySelectorAll('.switch')) {
+  const figure = box.parentElement, [animated, original] = box.children;
+  box.hidden = false;
+  box.onclick = e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    const old = b === original;
+    animated.setAttribute('aria-pressed', !old); original.setAttribute('aria-pressed', old);
+    figure.querySelector('.new').hidden = old; figure.querySelector('.orig').hidden = !old;
+    if (!old && figure.contains(cv)) show(view, false);
+  };
+}
+
+/* 3. Things that move the first time they come into view */
+if (!calm.matches) {
+  const charts = document.querySelectorAll('.anim');
+  charts.forEach(c => c.classList.add('wait'));
+  const arrive = new IntersectionObserver(entries => {
+    for (const e of entries) if (e.isIntersecting) {
+      arrive.unobserve(e.target);
+      if (e.target === cv) { if (!picked) show('both', true); } else e.target.classList.remove('wait');
+    }
+  }, {threshold: .25});
+  charts.forEach(c => arrive.observe(c));
+  arrive.observe(cv);
+}
+}
+</script>
+</body>
+</html>
