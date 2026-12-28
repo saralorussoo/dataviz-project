@@ -37,6 +37,7 @@ Main source: the Meteoritical Bulletin Database of The Meteoritical Society (one
 |---|---|---|---|
 | 1 | Your Learning Agreement | mandatory | [`exercises/01-personal-statement.md`](exercises/01-personal-statement.md) |
 | 4 | Quality assessment and cleaning of your data | mandatory | [`exercises/04-cleaning/04-cleaning-report.md`](exercises/04-cleaning/04-cleaning-report.md) |
+| 6 | Merge different datasets | optional | [`exercises/06-merge/06-merge-log.md`](exercises/06-merge/06-merge-log.md) |
 | 7 | Tests with several tools and libraries | mandatory | [`exercises/07-tests/07-log-of-tests.md`](exercises/07-tests/07-log-of-tests.md) |
 | 10 | A communication plan | optional | [`exercises/10-communication-plan/10-communication-plan.md`](exercises/10-communication-plan/10-communication-plan.md) |
 | 11 | Accessibility check | mandatory | [`exercises/11-accessibility/11-accessibility-report.md`](exercises/11-accessibility/11-accessibility-report.md) |
