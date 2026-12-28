@@ -136,3 +136,10 @@ Written on 27 December 2026 (Italian text written by Gemini and read by Sara; En
 
 ### What I changed
 Version 2 → 3 as described above.
+
+## Update of 28 December 2026: new versions after the communication plan (Exercise 10)
+The numbers of the charts are those of this report.
+- **Chart 1** (version 6, `exercises/07-tests/tests/18_datawrapper_q1-climates_plain-labels_v6.png`) and **chart 2** (version 6, `exercises/07-tests/tests/20_datawrapper_q2-people_percent-description_v6.png`): the names changed, «Fell» → «Seen falling», «Found» → «Found later», and chart 2 has a new line under the title that says the numbers are percentages. Data and colours are the same, so the measurements and the colour-blindness checks above still hold.
+- **Chart 3, map 1** (version 5, `exercises/07-tests/tests/17_python_map1_fell-found_labels_v5.png`): seven place labels, and one line under the title: «This map shows where meteorites are seen or found, not where more of them fall.» The dots and their colours are the same. New text colours: labels #222222 on white 15.91:1, line under the title #333333 on white 12.63:1 (both computed by Claude from the colour codes, not measured with WebAIM); threshold 4.5:1, both pass.
+- **Alternative texts:** still correct. They describe the same data; «Fell» is now written «Seen falling» on the charts, and «Found» is «Found later».
+- **Chart 4, map 2:** not changed.
