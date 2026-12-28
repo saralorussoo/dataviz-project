@@ -1,14 +1,14 @@
 # Conversation: last corrections of the PDF, exports and final check
 
-- **Date:** 27 December 2026, 23:17 to 28 December 2026, 10:06 (Italian time)
+- **Date:** 27 December 2026, 23:17 to 28 December 2026, 10:11 (Italian time)
 - **Tool and model:** Claude (Anthropic), Claude Opus 5.6 in the project chat and in the final check (model of the export thread not recorded), in a Claude project on claude.ai
 - **Phase and purpose:** Present (links of Appendix A, corrections and layout of the PDF, final check of PDF and repository)
 - **Appendix A:** row 8
-- **In this file:** 8 messages by Sara, 13 messages by Claude
-- **Left out:** automatic notices, progress checklists and notes saved by Claude to the project memory (not shown); 2 internal messages between two Claude sessions (marked at their place, text not included)
+- **In this file:** 9 messages by Sara, 15 messages by Claude
+- **Left out:** automatic notices, progress checklists and notes saved by Claude to the project memory (not shown); 3 internal messages between two Claude sessions (marked at their place, text not included)
 - **Redactions:** private ChatGPT link (1; the shared link is shown); text of an e-mail from the professor (1); links to private project files, replaced by the file names (1)
 
-Transcript exported by Claude from the project, message by message, with the original wording. The conversation is mostly in Italian. Tool calls and the internal work of Claude (reading files, running code) are not part of the visible conversation. Attached files are listed by name. It continues [`2026-12-27-meteorites-project-chat.md`](2026-12-27-meteorites-project-chat.md). **It stops at 10:06 on 28 December 2026**: messages written after that time are not included.
+Transcript exported by Claude from the project, message by message, with the original wording. The conversation is mostly in Italian. Tool calls and the internal work of Claude (reading files, running code) are not part of the visible conversation. Attached files are listed by name. It continues [`2026-12-27-meteorites-project-chat.md`](2026-12-27-meteorites-project-chat.md). **It stops at 10:11 on 28 December 2026**: messages written after that time are not included.
 
 ---
 
@@ -192,6 +192,32 @@ Hai già caricato la bozza? Se sì, dimmi quale stato vedi e **non premere ancor
 
 Faccio un controllo completo di PDF, repository e conversazioni con l'AI, compresa questa, e ti dico qui cosa manca.
 
+**Claude (10:10:14):**
+
+Ci siamo quasi: mi serve solo il tuo **ok per unire la [PR 18](https://github.com/saralorussoo/dataviz-project/pull/18)**, che aggiunge al repository gli ultimi file.
+
+**1. Il file è pronto?** Sì, ma usa la nuova **versione 3** qui sotto. Nell'Appendice A mancava l'aiuto di Claude per l'Esercizio 1, che va dichiarato: rileggi la riga 8, a pagina 16. Resta da confermare solo la licenza GHSL, perché il sito ufficiale è ancora fuori servizio. Nella bozza può restare segnata così.
+
+**2. Il repository è completo?** Con la PR 18 sì. Restano fuori apposta la tabella NASA che non usi, i due schizzi con lo sfondo di pixers e l'email con il nome dell'editor.
+
+**3. Ci sono tutte le conversazioni?**
+- **Claude:** la PR 18 aggiunge quelle da ieri sera fino alle 10:06 di oggi, compresa questa. I messaggi successivi li aggiungo prima di unire.
+- **ChatGPT e Gemini:** ci sono i link, ma non riesco a leggerne il contenuto.
+- **Vecchio tema sugli antibiotici:** quelle chat non sono incluse, perché nel progetto non hai usato nulla di quel lavoro. È scritto nel README.
+
+**Mi servono due risposte:**
+1. Unisco la PR 18?
+2. Nelle quattro chat di Gemini c'è solo il lavoro sui testi alternativi? Se c'è altro, va dichiarato.
+
+**Non consegnare il PDF prima che la PR sia unita**: un link della riga 8 funziona solo dopo.
+
+*[attached: `project-work-draft_v3.pdf`, `project-work-draft_v3.pptx`, `2026-12-28-final-check.md`]*
+
+**Sara (10:11:41):**
+
+1. si
+2. solo quel lavoro
+
 ## Part 2 · Thread «Esportare le conversazioni con Claude», 27 December 2026
 
 **Claude (23:20:33):**
@@ -248,3 +274,27 @@ il repository è completo? sono stati inseriti tutti i file? sono state inserite
 Comincio confrontando il PDF finale e il contenuto del repository con le richieste del prof.
 
 *[10:06:00: internal message between two Claude sessions, text not included]*
+
+**Claude (10:10:03):**
+
+**Scrivimi "vai" e unisco al repository gli ultimi file ([PR 18](https://github.com/saralorussoo/dataviz-project/pull/18)).** Poi la bozza è pronta da consegnare, con un solo punto ancora da confermare: la licenza GHSL.
+
+**1. Il file è pronto?**
+Sì, ma usa la nuova versione **v3** qui sotto, non la v2. Ci sono tutte le sezioni nell'ordine giusto e i 4 esercizi obbligatori.
+- **Cosa ho corretto:** nell'Appendice A mancava l'aiuto di Claude per l'Esercizio 1. Il prof boccia chi usa l'AI senza dichiararlo, quindi l'ho aggiunto alla riga 8, insieme al controllo di oggi. Rileggi quella riga (slide 16): il resto è uguale.
+- **Cosa manca:** la conferma della licenza GHSL (i dati sulla popolazione). Il sito ufficiale è fuori servizio anche oggi. Nella bozza può restare "da confermare", perché il prof accetta parti non finite se sono segnalate.
+
+**2. Il repository è completo?**
+Sì: dati, trasformazioni, notebook, grafici, fonti, permesso ed esercizi ci sono tutti. Ho lasciato fuori apposta la tabella NASA che non usi, i due schizzi con lo sfondo di pixers e l'email originale con il nome dell'editor. Nella PR 18 ho anche sistemato alcune descrizioni non aggiornate.
+
+**3. Ci sono tutte le conversazioni con l'AI?**
+Quasi: mancavano quelle dopo le 23:16 di ieri.
+- **Claude:** le ho aggiunte nella PR 18, compreso l'inizio di questa, fino alle 10:06 di oggi. Prima di unire aggiungo anche i messaggi successivi. Ho nascosto il testo dell'email del prof.
+- **ChatGPT e Gemini:** ci sono i link, ma da qui non riesco ad aprirli. Se nelle chat di Gemini c'è altro oltre ai testi alternativi, dimmelo, perché va dichiarato.
+- **Vecchio tema (antibiotici):** quelle chat non sono nell'elenco, perché nel progetto non hai usato niente di quel lavoro. L'ho scritto nel README.
+
+**Non consegnare il PDF prima del "vai"**: un link nella riga 8 funziona solo dopo.
+
+*[attached: `project-work-draft_v3.pdf`, `project-work-draft_v3.pptx`, `2026-12-28-final-check.md`]*
+
+*[10:11:45: internal message between two Claude sessions, text not included]*
